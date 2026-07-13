@@ -6,10 +6,10 @@ scene.unit_settings.system = 'METRIC'
 scene.unit_settings.scale_length = 1.0
 scene.unit_settings.length_unit = 'METERS'
 
-# Cuarto de vigilancia de la Biblioteca Central: 5 x 7 m
-# (Proyecto_Memoria_Definitivo_3_Dias_Terror_Intenso.txt, seccion 10.1)
-# Conectado detras de Recepcion (SM_RecepcionBlockout_Library_A), cuya
-# pared trasera esta en Y=15.5 con hueco de 1.20 m centrado en X=0.
+# Reconstruye SM_VigilanciaBlockout_Library_A con la pared trasera abierta
+# hacia la Coleccion Restringida (antes estaba cerrada, "sin salida
+# definida"). Mismo layout que el original, con Wall_Back reemplazada por
+# dos jambas + dintel.
 
 ROOM_W = 5.0
 ROOM_D = 7.0
@@ -18,7 +18,8 @@ WALL_THICK = 0.15
 WALL_H = 4.5
 
 RECEPCION_BACK_Y = 15.5
-FRONT_DOOR_W = 1.20  # coincide con el hueco de recepcion
+FRONT_DOOR_W = 1.20
+BACK_DOOR_W = 1.80  # hacia coleccion restringida, mas ancha (paso de estanterias)
 
 ROOM_CENTER_Y = RECEPCION_BACK_Y + ROOM_D / 2.0
 
@@ -37,10 +38,8 @@ half_w = ROOM_W / 2.0
 front_y = RECEPCION_BACK_Y
 back_y = RECEPCION_BACK_Y + ROOM_D
 
-# piso
 add_box("Floor", ROOM_W, ROOM_D, FLOOR_THICK, (0.0, ROOM_CENTER_Y, -FLOOR_THICK / 2.0))
 
-# pared frontal (hacia recepcion), con hueco de FRONT_DOOR_W
 front_side_w = (ROOM_W - FRONT_DOOR_W) / 2.0
 add_box("Wall_Front_L", front_side_w, WALL_THICK, WALL_H,
         (-half_w + front_side_w / 2.0, front_y + WALL_THICK / 2.0, WALL_H / 2.0))
@@ -49,10 +48,15 @@ add_box("Wall_Front_R", front_side_w, WALL_THICK, WALL_H,
 add_box("Wall_Front_Header", FRONT_DOOR_W, WALL_THICK, WALL_H - 2.6,
         (0.0, front_y + WALL_THICK / 2.0, WALL_H - (WALL_H - 2.6) / 2.0))
 
-# pared trasera: cerrada por ahora (cuarto sin salida definida todavia)
-add_box("Wall_Back", ROOM_W, WALL_THICK, WALL_H, (0.0, back_y - WALL_THICK / 2.0, WALL_H / 2.0))
+# pared trasera, ahora con hueco hacia coleccion restringida
+back_side_w = (ROOM_W - BACK_DOOR_W) / 2.0
+add_box("Wall_Back_L", back_side_w, WALL_THICK, WALL_H,
+        (-half_w + back_side_w / 2.0, back_y - WALL_THICK / 2.0, WALL_H / 2.0))
+add_box("Wall_Back_R", back_side_w, WALL_THICK, WALL_H,
+        (half_w - back_side_w / 2.0, back_y - WALL_THICK / 2.0, WALL_H / 2.0))
+add_box("Wall_Back_Header", BACK_DOOR_W, WALL_THICK, WALL_H - 2.6,
+        (0.0, back_y - WALL_THICK / 2.0, WALL_H - (WALL_H - 2.6) / 2.0))
 
-# paredes laterales completas
 add_box("Wall_Left", WALL_THICK, ROOM_D, WALL_H,
         (-half_w + WALL_THICK / 2.0, ROOM_CENTER_Y, WALL_H / 2.0))
 add_box("Wall_Right", WALL_THICK, ROOM_D, WALL_H,
@@ -67,9 +71,6 @@ bpy.ops.object.join()
 mesh_obj = bpy.context.active_object
 mesh_obj.name = "SM_VigilanciaBlockout_Library_A"
 mesh_obj.data.name = "SM_VigilanciaBlockout_Library_A_Mesh"
-
-# pivote se deja en el origen del mundo, para mantener alineacion con las
-# demas salas ya colocadas.
 
 bpy.ops.object.mode_set(mode='EDIT')
 bpy.ops.mesh.select_all(action='SELECT')
@@ -116,4 +117,4 @@ bpy.ops.wm.save_as_mainfile(
 
 print("RESULT_NAME:", mesh_obj.name)
 print("RESULT_DIMS: X={:.3f} Y={:.3f} Z={:.3f}".format(*mesh_obj.dimensions))
-print("RESULT_CENTER_Y:", ROOM_CENTER_Y)
+print("RESULT_BACK_Y:", back_y)
