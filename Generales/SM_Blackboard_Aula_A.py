@@ -87,11 +87,12 @@ mesh_obj.data.materials.append(mat_frame)
 mesh_obj.data.materials.append(mat_board)
 
 mesh = mesh_obj.data
-board_min_y = FRAME_DEPTH
+board_min_y = FRAME_DEPTH + 0.002
+board_max_y = FRAME_DEPTH + BOARD_DEPTH + 0.002
 for poly in mesh.polygons:
     coords = [mesh.vertices[v].co for v in poly.vertices]
     cy = sum(c.y for c in coords) / len(coords)
-    if cy > board_min_y:
+    if board_min_y < cy < board_max_y:
         poly.material_index = 1
 
 bpy.ops.mesh.primitive_cube_add(size=1.0, location=(0.0, FRAME_DEPTH / 2.0, center_z))

@@ -31,7 +31,7 @@ DOOR_H = 2.60
 PANEL_W = 10.0
 PANEL_H = 8.0
 PANEL_BOTTOM_Z = 4.2
-PANEL_RECESS = 0.06
+PANEL_THICK = 0.10
 
 parts = []
 
@@ -58,10 +58,12 @@ add_box("Facade_R", side_w, FACADE_THICK, FACADE_H,
 add_box("Facade_Header", DOOR_W, FACADE_THICK, FACADE_H - DOOR_H,
         (0.0, 0.0, DOOR_H + (FACADE_H - DOOR_H) / 2.0))
 
-# panel marcador para el futuro relieve del Arbol del Conocimiento
-# (ligeramente hundido respecto a la cara frontal de la fachada)
-add_box("TreePanel_Placeholder", PANEL_W, FACADE_THICK - PANEL_RECESS, PANEL_H,
-        (0.0, PANEL_RECESS / 2.0, PANEL_BOTTOM_Z + PANEL_H / 2.0))
+# panel marcador para el futuro relieve del Arbol del Conocimiento: una
+# losa delgada que sobresale de la cara frontal de la fachada (no se
+# hunde hacia adentro, para no solapar volumen con el muro y para que
+# se vea claramente desde el frente)
+add_box("TreePanel_Placeholder", PANEL_W, PANEL_THICK, PANEL_H,
+        (0.0, FACADE_THICK / 2.0 + PANEL_THICK / 2.0, PANEL_BOTTOM_Z + PANEL_H / 2.0))
 
 bpy.ops.object.select_all(action='DESELECT')
 for p in parts:
@@ -102,14 +104,11 @@ mesh_obj.data.materials.append(mat_wall)
 mesh_obj.data.materials.append(mat_panel)
 
 mesh = mesh_obj.data
-panel_min_y = PANEL_RECESS / 2.0 - 0.01
+panel_min_y = FACADE_THICK / 2.0 - 0.001
 for poly in mesh.polygons:
     coords = [mesh.vertices[v].co for v in poly.vertices]
-    cx = sum(c.x for c in coords) / len(coords)
     cy = sum(c.y for c in coords) / len(coords)
-    cz = sum(c.z for c in coords) / len(coords)
-    if (abs(cx) < PANEL_W / 2.0 and cy > panel_min_y
-            and PANEL_BOTTOM_Z < cz < PANEL_BOTTOM_Z + PANEL_H):
+    if cy > panel_min_y:
         poly.material_index = 1
 
 # colision simple: 2 cajas para las columnas laterales de la fachada
