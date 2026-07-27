@@ -11,6 +11,9 @@ scene.unit_settings.length_unit = 'METERS'
 # Version 2: se agrega el hueco de la salida lateral en la pared derecha,
 # para conectar con ARC-LIB-004 (puerta de servicio). Cierra el
 # inventario de arquitectura de la Fase 1.
+# Version 3: MAIN_DOOR_W ensanchado de 2.20 a 3.72 m para que la puerta
+# principal (SM_Door_LibraryMain_A, v3) quepa con sus panos fijos del
+# mismo ancho que las hojas (pedido del usuario en revisarEdificios.txt).
 
 ROOM_W = 12.0
 ROOM_D = 15.0
@@ -18,7 +21,7 @@ FLOOR_THICK = 0.20
 WALL_THICK = 0.25
 WALL_H = 4.5
 
-MAIN_DOOR_W = 2.20
+MAIN_DOOR_W = 3.72
 INNER_DOOR_W = 1.80
 SIDE_DOOR_W = 1.10       # coincide con ARC-LIB-004 (puerta de servicio)
 SIDE_DOOR_Y = -4.0        # posicion a lo largo de la pared derecha (cerca del frente)

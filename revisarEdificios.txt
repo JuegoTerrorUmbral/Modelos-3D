@@ -21,8 +21,8 @@ Vestibulo:
 [check] SM_Desk_LibraryLobby_A.blend            - Mostrador de recepcion
 [check] SM_Bench_LibraryLobby_A.blend           - Bancas de espera
 [check] SM_DirectorySign_Library_A.blend        - Cartel/directorio del edificio
-[ ] SM_Door_LibraryMain_A.blend             - Puerta principal doble (v2: rehecha, ver nota abajo)
-[check] SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m)
+[ ] SM_Door_LibraryMain_A.blend             - Puerta principal doble (v3: panos fijos del mismo ancho que las hojas, ver nota abajo)
+[ ] SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m; hueco frontal ensanchado a 3.72 m por la puerta v3, ver nota abajo)
 
 Recepcion:
 [check] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
@@ -102,18 +102,21 @@ NOTAS SOBRE PROVISIONALES
   provisional por el usuario (diseno de poste en L, sin fecha de
   reemplazo todavia). Se deja como esta hasta nueva indicacion.
 
-- SM_Door_LibraryMain_A.blend (v2): rehecha por completo. Ahora son 3
-  objetos separados en el mismo .blend (SM_DoorFrame_LibraryMain_A +
-  SM_DoorLeaf_LibraryMain_A_L + SM_DoorLeaf_LibraryMain_A_R), como
-  pide la seccion 10 de la guia de dimensiones para piezas moviles.
-  El marco fijo incluye 2 panos fijos vidriados a los lados (0.14 m
-  cada uno). Las 2 hojas centrales suman 1.80 m de ancho util (dentro
-  del rango de "puerta doble", 1.80-2.40 m) y su pivote esta en el
-  canto exterior (junto al pano fijo de su lado, a nivel de piso), asi
-  que al abrir en Unreal giran "hacia los lados", plegandose contra el
-  pano fijo vecino. Todo el conjunto sigue midiendo 2.20 x 2.60 m, el
-  mismo hueco de siempre en SM_VestibuloBlockout_Library_A.blend (no
-  se toco ese blockout, ya aprobado).
+- SM_Door_LibraryMain_A.blend (v3): son 3 objetos separados en el
+  mismo .blend (SM_DoorFrame_LibraryMain_A + SM_DoorLeaf_LibraryMain_A_L
+  + SM_DoorLeaf_LibraryMain_A_R), como pide la seccion 10 de la guia
+  de dimensiones para piezas moviles. Pediste que los panos fijos
+  midieran lo mismo (alto y ancho) que las hojas que se mueven: ahora
+  los 2 panos fijos son de 0.90 x 2.60 m, igual que cada hoja. Eso
+  hizo crecer el ancho total de 2.20 a 3.72 m, asi que tambien se
+  ensancho el hueco frontal de SM_VestibuloBlockout_Library_A.blend
+  (MAIN_DOOR_W 2.20 -> 3.72 m) para que la puerta siga encajando exacto
+  en la pared; por eso ese blockout tambien volvio a [ ] arriba, aunque
+  el resto de sus paredes/hueco lateral no cambiaron. Las 2 hojas
+  centrales siguen sumando 1.80 m de ancho util (dentro del rango de
+  "puerta doble", 1.80-2.40 m) y su pivote sigue en el canto exterior
+  (junto al pano fijo de su lado, a nivel de piso), asi que al abrir en
+  Unreal giran "hacia los lados", plegandose contra el pano fijo vecino.
 
 - SM_Fountain_PlazaCentral_A.blend: el centro de la fuente esta vacio a
   proposito. Se probaron 5 conceptos de escultura central y ninguno
@@ -141,8 +144,9 @@ Total de .blend provisionales dentro de esos 30 (revisables, con nota):  4
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-SM_Door_LibraryMain_A.blend quedo en [ ] otra vez tras la v2 (ver nota
-arriba) para que la revises de nuevo. El resto de lo marcado [x] en tu
+SM_Door_LibraryMain_A.blend y SM_VestibuloBlockout_Library_A.blend
+quedaron en [ ] otra vez tras la v3 de la puerta (ver nota arriba) para
+que los revises de nuevo juntos. El resto de lo marcado [x] en tu
 ultima pasada ya quedo resuelto.
 
 Cuando termines de revisar todo, dime que hacer con lo marcado [x] y

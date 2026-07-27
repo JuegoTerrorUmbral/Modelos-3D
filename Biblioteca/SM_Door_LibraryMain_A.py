@@ -7,16 +7,18 @@ scene.unit_settings.scale_length = 1.0
 scene.unit_settings.length_unit = 'METERS'
 
 # Puerta principal doble de la Biblioteca (ARC-LIB-001).
-# Version 2, pedida en revisarEdificios.txt: "Debe de ser 2 panos fijos
-# a los lados de las puertas y las puertas abren hacia los lados".
-# Encaja exacto en el hueco de SM_VestibuloBlockout_Library_A.py
-# (MAIN_DOOR_W = 2.20 m, alto de hueco 2.60 m) sin tocar ese blockout
-# ya aprobado.
+# Version 3, pedida en revisarEdificios.txt: los panos fijos deben
+# medir lo mismo (alto y ancho) que las hojas que se mueven, no ser
+# mas angostos. Como el alto ya era el mismo (FRAME_H, sin cabezal),
+# el cambio real es PANEL_W = LEAF_W. Eso obliga a ensanchar el hueco:
+# el ancho total (FRAME_W) ya no es fijo en 2.20 m, se calcula solo a
+# partir de PANEL_W/MULLION_W/LEAF_W (ver SM_VestibuloBlockout_Library_A.py,
+# MAIN_DOOR_W debe coincidir con este valor).
 #
-# Layout en X (de -1.10 a 1.10, ancho total 2.20 m), de afuera hacia
-# el centro: Panel fijo | Junquillo | Hoja | Junquillo central | Hoja |
-# Junquillo | Panel fijo. Las 2 hojas centrales suman 1.80 m de ancho
-# util (limite inferior de "PUERTA DOBLE" en
+# Layout en X (simetrico respecto a X=0), de afuera hacia el centro:
+# Panel fijo | Junquillo | Hoja | Junquillo central | Hoja | Junquillo
+# | Panel fijo. Las 2 hojas centrales suman 1.80 m de ancho util
+# (limite inferior de "PUERTA DOBLE" en
 # Guia_Dimensiones_Blender_Unreal_Proyecto_Memoria.txt, seccion 3).
 #
 # Piezas moviles separadas (seccion 10 de la guia: "Todo objeto que se
@@ -26,11 +28,10 @@ scene.unit_settings.length_unit = 'METERS'
 # al rotar en Unreal abra "hacia los lados" (se pliega contra el pano
 # fijo vecino), tal como pide la nota de revision.
 
-FRAME_W = 2.20
 FRAME_H = 2.60
 FRAME_DEPTH = 0.10
 
-PANEL_W = 0.14
+PANEL_W = 0.90
 MULLION_W = 0.04
 LEAF_W = 0.90
 LEAF_THICK = 0.05
@@ -70,7 +71,7 @@ b1 = MULLION_W / 2.0
 b2 = b1 + LEAF_W
 b3 = b2 + MULLION_W
 b4 = b3 + PANEL_W
-assert abs(b4 - FRAME_W / 2.0) < 1e-6
+FRAME_W = b4 * 2.0
 
 # --- marco fijo: 2 panos + 3 junquillos ---
 frame_parts = []
