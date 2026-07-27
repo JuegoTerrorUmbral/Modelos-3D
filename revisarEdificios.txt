@@ -11,57 +11,57 @@ Cuando TODOS los .blend de este archivo tengan [check], se avisa para
 dejarlos listos para importar a Unreal (export FBX, colisiones finales, etc).
 No es necesario abrir Unreal para revisar: se revisa abriendo cada .blend en Blender.
 
-Actualizado: 2026-07-22.
+Actualizado: 2026-07-26.
 
 =====================================
 BIBLIOTECA CENTRAL
 =====================================
 
 Vestibulo:
-[ ] SM_Desk_LibraryLobby_A.blend            - Mostrador de recepcion
-[ ] SM_Bench_LibraryLobby_A.blend           - Bancas de espera
-[ ] SM_DirectorySign_Library_A.blend        - Cartel/directorio del edificio
-[ ] SM_Door_LibraryMain_A.blend             - Puerta principal doble
-[ ] SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m)
+[check] SM_Desk_LibraryLobby_A.blend            - Mostrador de recepcion
+[check] SM_Bench_LibraryLobby_A.blend           - Bancas de espera
+[check] SM_DirectorySign_Library_A.blend        - Cartel/directorio del edificio
+[ ] SM_Door_LibraryMain_A.blend             - Puerta principal doble (v2: rehecha, ver nota abajo)
+[check] SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m)
 
 Recepcion:
-[ ] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
-[ ] SM_Phone_LibraryReception_A.blend       - Telefono de recepcion
-[ ] SM_LogBook_LibraryReception_A.blend     - Libro de registro de entradas
-[ ] SM_RecepcionBlockout_Library_A.blend    - Blockout arquitectonico (6x8 m)
+[check] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
+[check] SM_Phone_LibraryReception_A.blend       - Telefono de recepcion
+[check] SM_LogBook_LibraryReception_A.blend     - Libro de registro de entradas
+[check] SM_RecepcionBlockout_Library_A.blend    - Blockout arquitectonico (6x8 m)
 
 Cuarto de vigilancia:
-[ ] SM_Desk_LibrarySurveillance_A.blend     - Escritorio de vigilancia
-[ ] SM_MonitorSet_LibrarySurveillance_A.blend - Set de 4 monitores
-[ ] SM_Console_LibrarySurveillance_A.blend  - Consola/panel de control
-[ ] SM_VigilanciaBlockout_Library_A.blend   - Blockout arquitectonico (5x7 m)
+[check] SM_Desk_LibrarySurveillance_A.blend     - Escritorio de vigilancia
+[check] SM_MonitorSet_LibrarySurveillance_A.blend - Set de 4 monitores
+[check] SM_Console_LibrarySurveillance_A.blend  - Consola/panel de control
+[check] SM_VigilanciaBlockout_Library_A.blend   - Blockout arquitectonico (5x7 m)
 
 Coleccion restringida:
-[ ] SM_Bookshelf_Library_A.blend            - Estanteria alta estandar (repetible)
-[ ] SM_BookRow_Library_A.blend              - Set de libros
-[ ] SM_Bookshelf_Door_A.blend               - Estanteria con mecanismo oculto (interactiva)
-[ ] SM_Hatch_Library_A.blend                - Compuerta oculta hacia el sotano
-[ ] SM_ColeccionRestringidaBlockout_Library_A.blend - Blockout arquitectonico (10x14 m)
+[check] SM_Bookshelf_Library_A.blend            - Estanteria alta estandar (repetible)
+[check] SM_BookRow_Library_A.blend              - Set de libros
+[check] SM_Bookshelf_Door_A.blend               - Estanteria con mecanismo oculto (interactiva)
+[check] SM_Hatch_Library_A.blend                - Compuerta oculta hacia el sotano
+[check] SM_ColeccionRestringidaBlockout_Library_A.blend - Blockout arquitectonico (10x14 m)
 
 Sotano 1:
-[ ] SM_HangingBulb_Library_A.blend          - Bombilla colgante vieja
-[ ] SM_MetalShelf_LibraryBasement_A.blend   - Estante de metal industrial
-[ ] SM_Manuscript_ForbiddenHistories_Library.blend - Manuscrito (hero asset)
-[ ] SM_Door_LibraryBasement_A.blend         - Puerta metalica pesada
-[ ] SM_Sotano1Blockout_Library_A.blend      - Blockout arquitectonico (45x35 m)
+[check] SM_HangingBulb_Library_A.blend          - Bombilla colgante vieja
+[check] SM_MetalShelf_LibraryBasement_A.blend   - Estante de metal industrial
+[check] SM_Manuscript_ForbiddenHistories_Library.blend - Manuscrito (hero asset)
+[check] SM_Door_LibraryBasement_A.blend         - Puerta metalica pesada
+[check] SM_Sotano1Blockout_Library_A.blend      - Blockout arquitectonico (45x35 m)
 
 Salida lateral:
-[ ] SM_Door_LibraryService_A.blend          - Puerta de servicio lateral
-[ ] SM_ExitSign_Library_A.blend             - Senalizacion de salida de emergencia
+[check] SM_Door_LibraryService_A.blend          - Puerta de servicio lateral
+[check] SM_ExitSign_Library_A.blend             - Senalizacion de salida de emergencia
 
 =====================================
 PLAZA CENTRAL
 =====================================
 
-[ ] SM_PlazaFloorBlockout_A.blend           - Piso base de la plaza (45x45 m)
-[ ] SM_Fountain_PlazaCentral_A.blend        - Fuente central (provisional: sin escultura central a proposito, ver nota abajo)
-[ ] SM_Bench_PlazaCentral_A.blend           - Bancas de la plaza
-[ ] SM_Lamppost_PlazaCentral_A.blend        - Farolas (poste en L)
+[check] SM_PlazaFloorBlockout_A.blend           - Piso base de la plaza (45x45 m)
+[check] SM_Fountain_PlazaCentral_A.blend        - Fuente central (provisional: sin escultura central a proposito, ver nota abajo)
+[check] SM_Bench_PlazaCentral_A.blend           - Bancas de la plaza
+[check] SM_Lamppost_PlazaCentral_A.blend        - Farolas (poste en L) (provisional, marcada por el usuario, ver nota abajo)
 
 NO REVISAR TODAVIA (reservado para modelado a mano):
 - SM_Tree_PlazaCentral_A.blend  -> arboles perimetrales; intento por script sin
@@ -73,20 +73,20 @@ ESTUDIOS GENERALES
 =====================================
 
 Vestibulo / circulacion:
-[ ] SM_VestibuloBlockout_Generales_A.blend  - Blockout del vestibulo (14x12 m)
-[ ] SM_Stairs_Generales_A.blend             - Escaleras principales en U (provisional: escalones tipo losa, ver nota abajo)
-[ ] SM_Facade_Generales_A.blend             - Fachada principal, 21x13.5 m (provisional: area del Arbol del Conocimiento es un panel placeholder sin talla, ver nota abajo)
+[check] SM_VestibuloBlockout_Generales_A.blend  - Blockout del vestibulo (14x12 m)
+[check] SM_Stairs_Generales_A.blend             - Escaleras principales en U (provisional: escalones tipo losa, ver nota abajo)
+[check] SM_Facade_Generales_A.blend             - Fachada principal, 21x13.5 m (provisional: area del Arbol del Conocimiento es un panel placeholder sin talla, ver nota abajo)
 
 Soda:
-[ ] SM_SodaBlockout_Generales_A.blend       - Blockout de la Soda (15x12 m)
-[ ] SM_DiningSet_Soda_A.blend                - Mesas y sillas de comedor
-[ ] SM_Counter_Soda_A.blend                  - Mostrador de cocina/caja
-[ ] SM_TraySet_Soda_A.blend                  - Bandejas de "personas ausentes"
+[check] SM_SodaBlockout_Generales_A.blend       - Blockout de la Soda (15x12 m)
+[check] SM_DiningSet_Soda_A.blend                - Mesas y sillas de comedor
+[check] SM_Counter_Soda_A.blend                  - Mostrador de cocina/caja
+[check] SM_TraySet_Soda_A.blend                  - Bandejas de "personas ausentes"
 
 Aula (cuarto piso):
-[ ] SM_AulaBlockout_Generales_A.blend       - Blockout del aula (8x10 m)
-[ ] SM_Desk_Teacher_Aula_A.blend             - Escritorio del profesor
-[ ] SM_Blackboard_Aula_A.blend               - Pizarra
+[check] SM_AulaBlockout_Generales_A.blend       - Blockout del aula (8x10 m)
+[check] SM_Desk_Teacher_Aula_A.blend             - Escritorio del profesor
+[check] SM_Blackboard_Aula_A.blend               - Pizarra
 
 NO REVISAR TODAVIA (reservado para modelado a mano):
 - Pupitre individual del aula (FUR-GEN-003) -> el usuario lo esta modelando a
@@ -97,6 +97,23 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- SM_Lamppost_PlazaCentral_A.blend: aprobada, pero marcada como
+  provisional por el usuario (diseno de poste en L, sin fecha de
+  reemplazo todavia). Se deja como esta hasta nueva indicacion.
+
+- SM_Door_LibraryMain_A.blend (v2): rehecha por completo. Ahora son 3
+  objetos separados en el mismo .blend (SM_DoorFrame_LibraryMain_A +
+  SM_DoorLeaf_LibraryMain_A_L + SM_DoorLeaf_LibraryMain_A_R), como
+  pide la seccion 10 de la guia de dimensiones para piezas moviles.
+  El marco fijo incluye 2 panos fijos vidriados a los lados (0.14 m
+  cada uno). Las 2 hojas centrales suman 1.80 m de ancho util (dentro
+  del rango de "puerta doble", 1.80-2.40 m) y su pivote esta en el
+  canto exterior (junto al pano fijo de su lado, a nivel de piso), asi
+  que al abrir en Unreal giran "hacia los lados", plegandose contra el
+  pano fijo vecino. Todo el conjunto sigue midiendo 2.20 x 2.60 m, el
+  mismo hueco de siempre en SM_VestibuloBlockout_Library_A.blend (no
+  se toco ese blockout, ya aprobado).
 
 - SM_Fountain_PlazaCentral_A.blend: el centro de la fuente esta vacio a
   proposito. Se probaron 5 conceptos de escultura central y ninguno
@@ -119,10 +136,14 @@ RESUMEN
 =====================================
 
 Total de .blend listos para revisar en este archivo: 30
-Total de .blend provisionales dentro de esos 30 (revisables, con nota):  3
-  (fuente, escaleras, fachada)
+Total de .blend provisionales dentro de esos 30 (revisables, con nota):  4
+  (fuente, escaleras, fachada, farola)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
+
+SM_Door_LibraryMain_A.blend quedo en [ ] otra vez tras la v2 (ver nota
+arriba) para que la revises de nuevo. El resto de lo marcado [x] en tu
+ultima pasada ya quedo resuelto.
 
 Cuando termines de revisar todo, dime que hacer con lo marcado [x] y
 cuando quieras que deje el lote aprobado listo para exportar a Unreal.
