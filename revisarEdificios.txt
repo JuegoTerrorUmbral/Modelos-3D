@@ -58,6 +58,12 @@ Salida lateral:
 [check] SM_Door_LibraryService_A.blend          - Puerta de servicio lateral
 [check] SM_ExitSign_Library_A.blend             - Senalizacion de salida de emergencia
 
+Ampliacion de Fase 1 (salas antes excluidas, ver nota abajo):
+[ ] SM_SalaLecturaBlockout_Library_A.blend      - Blockout sala de lectura (14x16 m, NUEVO)
+[ ] SM_SalaComputadorasBlockout_Library_A.blend - Blockout sala de computadoras (8x10 m, NUEVO)
+[ ] SM_SalaGrupalBlockout_Library_A.blend       - Blockout sala grupal, modulo repetible (4x5 m, NUEVO)
+[ ] SM_Sotano2Blockout_Library_A.blend          - Blockout Sotano 2 (35x30 m, NUEVO)
+
 =====================================
 PLAZA CENTRAL
 =====================================
@@ -101,6 +107,29 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Ampliacion de Fase 1 (4 blockouts NUEVOS: sala de lectura, sala de
+  computadoras, sala grupal, Sotano 2): elegiste ampliar el alcance
+  para incluir las salas que originalmente quedaron fuera. Solo
+  Sotano 2 tiene dimension oficial en el guion (35x30 m, seccion
+  10.1); las otras 3 no tienen dimension ni ubicacion oficial en
+  ningun documento, asi que eleji tamanos razonables:
+  - Sala de lectura: 14x16 m, puerta de 1.80 m.
+  - Sala de computadoras: 8x10 m, puerta de 1.20 m.
+  - Sala grupal: 4x5 m, puerta de 0.90 m. El guion habla de "salas
+    grupales" en plural sin decir cuantas, asi que esta es solo UN
+    modulo repetible (como las estanterias); si quieres mas copias,
+    se duplican en el nivel de Unreal, no hace falta que yo genere
+    variantes.
+  Las 3 (lectura, computadoras, grupal) tienen origen LOCAL propio:
+  todavia no existe un pasillo que las conecte con el resto de la
+  planta baja ya construida, asi que no tienen una posicion final
+  todavia dentro del edificio (mismo criterio ya usado para el aula
+  de Generales). Sotano 2 si esta en el sistema de coordenadas
+  compartido del edificio, apilado justo debajo del Sotano 1; el
+  guion no describe que hay ahi, asi que quedo vacio, sin mecanismo
+  de acceso definido entre los dos sotanos (solo un marcador de
+  referencia dentro del .blend, no exportado).
 
 - SM_Photo_Expositor_Library_A.blend y SM_DeathRecord_Library_A.blend
   (NUEVOS): el guion (Capitulo 1, seccion "Sotano") menciona
@@ -172,10 +201,12 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 42 (39 ya exportados y aprobados
-  + 3 nuevos pendientes de tu primera revision: SM_Chair_LibraryGuard_A,
-  SM_Photo_Expositor_Library_A, SM_DeathRecord_Library_A)
-Total de .blend provisionales dentro de esos 42 (revisables, con nota):  5
+Total de .blend en este archivo: 46 (39 ya exportados y aprobados
+  + 7 nuevos pendientes de tu primera revision: SM_Chair_LibraryGuard_A,
+  SM_Photo_Expositor_Library_A, SM_DeathRecord_Library_A,
+  SM_SalaLecturaBlockout_Library_A, SM_SalaComputadorasBlockout_Library_A,
+  SM_SalaGrupalBlockout_Library_A, SM_Sotano2Blockout_Library_A)
+Total de .blend provisionales dentro de esos 46 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
