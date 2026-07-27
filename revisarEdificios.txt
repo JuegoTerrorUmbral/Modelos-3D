@@ -138,16 +138,39 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend listos para revisar en este archivo: 30
-Total de .blend provisionales dentro de esos 30 (revisables, con nota):  4
+Total de .blend listos para revisar en este archivo: 39 (corregido; el
+  conteo anterior de 30 estaba mal)
+Total de .blend provisionales dentro de esos 39 (revisables, con nota):  4
   (fuente, escaleras, fachada, farola)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
 SM_Door_LibraryMain_A.blend y SM_VestibuloBlockout_Library_A.blend
 quedaron en [ ] otra vez tras la v3 de la puerta (ver nota arriba) para
-que los revises de nuevo juntos. El resto de lo marcado [x] en tu
-ultima pasada ya quedo resuelto.
+que los revises de nuevo juntos; ya los confirmaste bien y quedaron en
+[check]. Con eso los 39 quedaron en [check].
 
-Cuando termines de revisar todo, dime que hacer con lo marcado [x] y
-cuando quieras que deje el lote aprobado listo para exportar a Unreal.
+=====================================
+EXPORTADO A FBX (2026-07-26)
+=====================================
+
+Ya deje los 39 listos para importar a Unreal: cada .blend tiene ahora
+un .fbx junto a el, en la misma carpeta (Biblioteca/, Plaza/,
+Generales/), con el mismo nombre. Se exporto siguiendo
+Checklist_Objetos.txt seccion 28: solo mallas (sin camaras ni luces),
+sin animacion, transformaciones ya aplicadas, ejes por defecto de
+Blender (ya calibrados para Unreal). Las piezas moviles (como las 2
+hojas + marco de SM_Door_LibraryMain_A) y sus colisiones UCX_
+quedaron como objetos separados dentro del mismo .fbx, no fusionadas.
+Verificado reimportando 2 de los fbx en Blender para confirmar que los
+objetos y dimensiones sobrevivieron el viaje.
+
+No se toco Proyecto-Memory ni se importo nada dentro de Unreal
+todavia (eso sigue quedando como [UE] Pendiente de validacion, tal
+como marca Registro_Maestro_Activos_Proyecto_Memoria.txt); esto solo
+prepara los .fbx para cuando tu (o Codex) los traigan al proyecto de
+Unreal.
+
+Si mas adelante apruebas los provisionales (fuente, escaleras, fachada,
+farola) con su version definitiva, o el usuario termina los arboles y
+el pupitre a mano, avisame para exportar tambien esos .fbx.
