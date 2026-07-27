@@ -66,6 +66,11 @@ Ampliacion de Fase 1 (salas antes excluidas, ver nota abajo):
 (los 4 aprobados en bloque el 2026-07-26: son solo blockouts de
 arquitectura, sin mucho que revisar segun el usuario)
 
+Mobiliario nuevo para esas salas (NUEVO, ver nota abajo):
+[ ] SM_ReadingTableSet_Library_A.blend       - Mesa de lectura + 6 sillas (modulo repetible)
+[ ] SM_ComputerDesk_Library_A.blend          - Escritorio + monitor + silla (modulo repetible)
+[ ] SM_GroupTableSet_Library_A.blend         - Mesa + 4 sillas para la sala grupal
+
 =====================================
 PLAZA CENTRAL
 =====================================
@@ -109,6 +114,22 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Mobiliario nuevo de las 3 salas ampliadas (NUEVO): dijiste que
+  siguiera con el mobiliario despues de aprobar los blockouts.
+  - SM_ReadingTableSet_Library_A: mesa larga (2.40x0.90 m) + 6 sillas
+    (3 por lado). Modulo repetible, pensado para varias copias en la
+    sala de lectura (14x16 m).
+  - SM_ComputerDesk_Library_A: escritorio (0.90x0.55 m) + monitor
+    plano moderno + silla simple de 4 patas (sin apoyabrazos, para no
+    repetir el diseno de oficina de la silla de guarda). Modulo
+    repetible pensado para colocarse en filas en la sala de
+    computadoras (8x10 m).
+  - SM_GroupTableSet_Library_A: mesa cuadrada (1.20x1.20 m) + 4
+    sillas, dimensionada para la sala grupal (4x5 m).
+  Los 3 verificados por render antes de exportar (en el escritorio de
+  computadora aparecia una mancha oscura en la superficie que resulto
+  ser solo la sombra del monitor, no un defecto de geometria).
 
 - Ampliacion de Fase 1 (4 blockouts NUEVOS: sala de lectura, sala de
   computadoras, sala grupal, Sotano 2): elegiste ampliar el alcance
@@ -203,16 +224,16 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 46 - TODOS en [check] (2026-07-26).
-Total de .blend provisionales dentro de esos 46 (revisables, con nota):  5
+Total de .blend en este archivo: 49 (46 en [check] + 3 nuevos de
+  mobiliario pendientes de tu primera revision: SM_ReadingTableSet_Library_A,
+  SM_ComputerDesk_Library_A, SM_GroupTableSet_Library_A)
+Total de .blend provisionales dentro de esos 49 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-Confirmaste la silla, la foto y el registro. Con eso, los 46 .blend de
-este archivo estan en [check]. Los 46 ya tienen su .fbx exportado
-(verificado 1 a 1: 46 .blend, 46 .fbx, ninguno faltante), asi que del
-lado de Blender/Modelos-3D ya esta todo listo para importar a Unreal.
+Los 3 nuevos de mobiliario ya estan exportados a .fbx tambien (por
+consistencia con el resto), pero quedan en [ ] hasta que los revises.
 Lo unico que sigue pendiente es la importacion real dentro de
 Proyecto-Memory (fuera de mi alcance esta sesion) y los 2 items que
 modelas tu a mano (arboles, pupitre) mas los provisionales que falten
