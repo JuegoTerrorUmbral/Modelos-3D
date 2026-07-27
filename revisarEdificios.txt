@@ -21,8 +21,8 @@ Vestibulo:
 [check] SM_Desk_LibraryLobby_A.blend            - Mostrador de recepcion
 [check] SM_Bench_LibraryLobby_A.blend           - Bancas de espera
 [check] SM_DirectorySign_Library_A.blend        - Cartel/directorio del edificio
-[ ] SM_Door_LibraryMain_A.blend             - Puerta principal doble (v3: panos fijos del mismo ancho que las hojas, ver nota abajo)
-[ ] SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m; hueco frontal ensanchado a 3.72 m por la puerta v3, ver nota abajo)
+[check] SM_Door_LibraryMain_A.blend             - Puerta principal doble (v3: panos fijos del mismo ancho que las hojas)
+[check] SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m; hueco frontal ensanchado a 3.72 m por la puerta v3)
 
 Recepcion:
 [check] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
