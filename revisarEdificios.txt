@@ -26,7 +26,7 @@ Vestibulo:
 
 Recepcion:
 [check] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
-[ ] SM_Chair_LibraryGuard_A.blend            - Silla de guarda (NUEVO, ver nota abajo)
+[check ] SM_Chair_LibraryGuard_A.blend            - Silla de guarda (NUEVO, ver nota abajo)
 [check] SM_Phone_LibraryReception_A.blend       - Telefono de recepcion
 [check] SM_LogBook_LibraryReception_A.blend     - Libro de registro de entradas
 [check] SM_RecepcionBlockout_Library_A.blend    - Blockout arquitectonico (6x8 m)
@@ -51,6 +51,8 @@ Sotano 1:
 [check] SM_Manuscript_ForbiddenHistories_Library.blend - Manuscrito (hero asset)
 [check] SM_Door_LibraryBasement_A.blend         - Puerta metalica pesada
 [check] SM_Sotano1Blockout_Library_A.blend      - Blockout arquitectonico (45x35 m)
+[ ] SM_Photo_Expositor_Library_A.blend       - Fotografia del Expositor (NUEVO, ver nota abajo)
+[ ] SM_DeathRecord_Library_A.blend           - Registro de su muerte misteriosa (NUEVO, ver nota abajo)
 
 Salida lateral:
 [check] SM_Door_LibraryService_A.blend          - Puerta de servicio lateral
@@ -99,6 +101,22 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- SM_Photo_Expositor_Library_A.blend y SM_DeathRecord_Library_A.blend
+  (NUEVOS): el guion (Capitulo 1, seccion "Sotano") menciona
+  "Fotografia del Expositor" y "Registro de su muerte misteriosa"
+  entre los hallazgos del sotano, pero ninguno de los dos tenia
+  entrada en el registro maestro (nunca se habian modelado). Los
+  agregue como PRP-LIB-009 y PRP-LIB-010:
+  - Foto: tarjeta tipo foto antigua (9.5x13.5 cm) con borde de carton;
+    la superficie de la imagen usa un material placeholder morado
+    (M_PLACEHOLDER_PhotoExpositor), igual criterio que el relieve del
+    Arbol del Conocimiento: el contenido de la foto en si es arte
+    final, no geometria. Por eso queda [P] Provisional en el registro.
+  - Registro: carpeta/legajo cerrado tamano legal (24x32 cm), tapas +
+    bloque de paginas, sin talla de texto (tambien pendiente de arte
+    final, pero sin necesitar material placeholder ya que no depende
+    de una imagen especifica).
 
 - SM_Chair_LibraryGuard_A.blend (NUEVO): esta silla no estaba en la
   lista original. El registro maestro tenia FUR-LIB-004 y FUR-LIB-006
@@ -154,18 +172,19 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 40 (39 ya exportados a Unreal + 1
-  nuevo, SM_Chair_LibraryGuard_A, pendiente de tu revision)
-Total de .blend provisionales dentro de esos 40 (revisables, con nota):  4
-  (fuente, escaleras, fachada, farola)
+Total de .blend en este archivo: 42 (39 ya exportados y aprobados
+  + 3 nuevos pendientes de tu primera revision: SM_Chair_LibraryGuard_A,
+  SM_Photo_Expositor_Library_A, SM_DeathRecord_Library_A)
+Total de .blend provisionales dentro de esos 42 (revisables, con nota):  5
+  (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
 SM_Door_LibraryMain_A.blend y SM_VestibuloBlockout_Library_A.blend
 quedaron en [ ] otra vez tras la v3 de la puerta (ver nota arriba) para
 que los revises de nuevo juntos; ya los confirmaste bien y quedaron en
-[check]. SM_Chair_LibraryGuard_A.blend es nuevo (ver nota arriba) y
-queda en [ ] para tu primera revision.
+[check]. Los 3 nuevos (silla, foto, registro) quedan en [ ] para tu
+primera revision.
 
 =====================================
 EXPORTADO A FBX (2026-07-26)
@@ -173,11 +192,12 @@ EXPORTADO A FBX (2026-07-26)
 
 Ya deje los 39 aprobados listos para importar a Unreal: cada .blend
 tiene ahora un .fbx junto a el, en la misma carpeta (Biblioteca/,
-Plaza/, Generales/), con el mismo nombre. SM_Chair_LibraryGuard_A.blend
-(la silla nueva, ver nota arriba) tambien se exporto a .fbx de una vez
-por consistencia, aunque todavia esta en [ ] esperando tu primera
-revision; si le pides cambios, se regenera y se vuelve a exportar sin
-problema. Se exporto siguiendo
+Plaza/, Generales/), con el mismo nombre. Los 3 nuevos
+(SM_Chair_LibraryGuard_A, SM_Photo_Expositor_Library_A,
+SM_DeathRecord_Library_A) tambien se exportaron a .fbx de una vez por
+consistencia, aunque todavia estan en [ ] esperando tu primera
+revision; si le pides cambios a alguno, se regenera y se vuelve a
+exportar sin problema. Se exporto siguiendo
 Checklist_Objetos.txt seccion 28: solo mallas (sin camaras ni luces),
 sin animacion, transformaciones ya aplicadas, ejes por defecto de
 Blender (ya calibrados para Unreal). Las piezas moviles (como las 2
