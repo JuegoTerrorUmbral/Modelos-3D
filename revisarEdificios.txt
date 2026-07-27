@@ -59,10 +59,12 @@ Salida lateral:
 [check] SM_ExitSign_Library_A.blend             - Senalizacion de salida de emergencia
 
 Ampliacion de Fase 1 (salas antes excluidas, ver nota abajo):
-[ ] SM_SalaLecturaBlockout_Library_A.blend      - Blockout sala de lectura (14x16 m, NUEVO)
-[ ] SM_SalaComputadorasBlockout_Library_A.blend - Blockout sala de computadoras (8x10 m, NUEVO)
-[ ] SM_SalaGrupalBlockout_Library_A.blend       - Blockout sala grupal, modulo repetible (4x5 m, NUEVO)
-[ ] SM_Sotano2Blockout_Library_A.blend          - Blockout Sotano 2 (35x30 m, NUEVO)
+[check] SM_SalaLecturaBlockout_Library_A.blend      - Blockout sala de lectura (14x16 m)
+[check] SM_SalaComputadorasBlockout_Library_A.blend - Blockout sala de computadoras (8x10 m)
+[check] SM_SalaGrupalBlockout_Library_A.blend       - Blockout sala grupal, modulo repetible (4x5 m)
+[check] SM_Sotano2Blockout_Library_A.blend          - Blockout Sotano 2 (35x30 m)
+(los 4 aprobados en bloque el 2026-07-26: son solo blockouts de
+arquitectura, sin mucho que revisar segun el usuario)
 
 =====================================
 PLAZA CENTRAL
@@ -201,21 +203,19 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 46 (39 ya exportados y aprobados
-  + 7 nuevos pendientes de tu primera revision: SM_Chair_LibraryGuard_A,
-  SM_Photo_Expositor_Library_A, SM_DeathRecord_Library_A,
-  SM_SalaLecturaBlockout_Library_A, SM_SalaComputadorasBlockout_Library_A,
-  SM_SalaGrupalBlockout_Library_A, SM_Sotano2Blockout_Library_A)
+Total de .blend en este archivo: 46 (43 aprobados + 3 pendientes de tu
+  primera revision: SM_Chair_LibraryGuard_A, SM_Photo_Expositor_Library_A,
+  SM_DeathRecord_Library_A)
 Total de .blend provisionales dentro de esos 46 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-SM_Door_LibraryMain_A.blend y SM_VestibuloBlockout_Library_A.blend
-quedaron en [ ] otra vez tras la v3 de la puerta (ver nota arriba) para
-que los revises de nuevo juntos; ya los confirmaste bien y quedaron en
-[check]. Los 3 nuevos (silla, foto, registro) quedan en [ ] para tu
-primera revision.
+Los 4 blockouts de la ampliacion de Fase 1 (lectura, computadoras,
+grupal, Sotano 2) ya quedaron en [check], aprobados en bloque por
+pedido tuyo (son solo arquitectura, sin mucho que revisar). Solo
+quedan pendientes de tu primera revision: la silla, la foto y el
+registro.
 
 =====================================
 EXPORTADO A FBX (2026-07-26)
