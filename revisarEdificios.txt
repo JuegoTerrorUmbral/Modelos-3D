@@ -26,12 +26,14 @@ Vestibulo:
 
 Recepcion:
 [check] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
+[ ] SM_Chair_LibraryGuard_A.blend            - Silla de guarda (NUEVO, ver nota abajo)
 [check] SM_Phone_LibraryReception_A.blend       - Telefono de recepcion
 [check] SM_LogBook_LibraryReception_A.blend     - Libro de registro de entradas
 [check] SM_RecepcionBlockout_Library_A.blend    - Blockout arquitectonico (6x8 m)
 
 Cuarto de vigilancia:
 [check] SM_Desk_LibrarySurveillance_A.blend     - Escritorio de vigilancia
+(usa la misma SM_Chair_LibraryGuard_A.blend de arriba para la silla, no hay archivo separado)
 [check] SM_MonitorSet_LibrarySurveillance_A.blend - Set de 4 monitores
 [check] SM_Console_LibrarySurveillance_A.blend  - Consola/panel de control
 [check] SM_VigilanciaBlockout_Library_A.blend   - Blockout arquitectonico (5x7 m)
@@ -98,6 +100,20 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
 NOTAS SOBRE PROVISIONALES
 =====================================
 
+- SM_Chair_LibraryGuard_A.blend (NUEVO): esta silla no estaba en la
+  lista original. El registro maestro tenia FUR-LIB-004 y FUR-LIB-006
+  como [D] Descartado desde el 2026-07-12: un intento anterior se
+  elimino del repositorio por haber usado como referencia visual dos
+  fotos de producto externas (sila.jpg, ruedas.jpg) que no se querian
+  en la trazabilidad del proyecto. Como seguia pendiente "rehacerse
+  sin esa referencia" y encaja en "terminar todos los edificios,
+  objetos y estructuras que hagan falta", la modele de nuevo solo con
+  primitivas (sin ninguna imagen de referencia): silla de oficina de 4
+  patas fijas (sin ruedas, para no repetir el problema anterior), con
+  apoyabrazos, 0.58 x 0.56 x 0.955 m (dentro del rango "SILLA DE
+  OFICINA" de la guia de dimensiones). Se usa tanto en Recepcion como
+  en el Cuarto de vigilancia (mismo archivo, sin duplicar).
+
 - SM_Lamppost_PlazaCentral_A.blend: aprobada, pero marcada como
   provisional por el usuario (diseno de poste en L, sin fecha de
   reemplazo todavia). Se deja como esta hasta nueva indicacion.
@@ -138,9 +154,9 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend listos para revisar en este archivo: 39 (corregido; el
-  conteo anterior de 30 estaba mal)
-Total de .blend provisionales dentro de esos 39 (revisables, con nota):  4
+Total de .blend en este archivo: 40 (39 ya exportados a Unreal + 1
+  nuevo, SM_Chair_LibraryGuard_A, pendiente de tu revision)
+Total de .blend provisionales dentro de esos 40 (revisables, con nota):  4
   (fuente, escaleras, fachada, farola)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
@@ -148,15 +164,20 @@ Pendientes fuera de este archivo (modelado a mano por el usuario): 2
 SM_Door_LibraryMain_A.blend y SM_VestibuloBlockout_Library_A.blend
 quedaron en [ ] otra vez tras la v3 de la puerta (ver nota arriba) para
 que los revises de nuevo juntos; ya los confirmaste bien y quedaron en
-[check]. Con eso los 39 quedaron en [check].
+[check]. SM_Chair_LibraryGuard_A.blend es nuevo (ver nota arriba) y
+queda en [ ] para tu primera revision.
 
 =====================================
 EXPORTADO A FBX (2026-07-26)
 =====================================
 
-Ya deje los 39 listos para importar a Unreal: cada .blend tiene ahora
-un .fbx junto a el, en la misma carpeta (Biblioteca/, Plaza/,
-Generales/), con el mismo nombre. Se exporto siguiendo
+Ya deje los 39 aprobados listos para importar a Unreal: cada .blend
+tiene ahora un .fbx junto a el, en la misma carpeta (Biblioteca/,
+Plaza/, Generales/), con el mismo nombre. SM_Chair_LibraryGuard_A.blend
+(la silla nueva, ver nota arriba) tambien se exporto a .fbx de una vez
+por consistencia, aunque todavia esta en [ ] esperando tu primera
+revision; si le pides cambios, se regenera y se vuelve a exportar sin
+problema. Se exporto siguiendo
 Checklist_Objetos.txt seccion 28: solo mallas (sin camaras ni luces),
 sin animacion, transformaciones ya aplicadas, ejes por defecto de
 Blender (ya calibrados para Unreal). Las piezas moviles (como las 2
