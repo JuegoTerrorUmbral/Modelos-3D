@@ -51,8 +51,8 @@ Sotano 1:
 [check] SM_Manuscript_ForbiddenHistories_Library.blend - Manuscrito (hero asset)
 [check] SM_Door_LibraryBasement_A.blend         - Puerta metalica pesada
 [check] SM_Sotano1Blockout_Library_A.blend      - Blockout arquitectonico (45x35 m)
-[ ] SM_Photo_Expositor_Library_A.blend       - Fotografia del Expositor (NUEVO, ver nota abajo)
-[ ] SM_DeathRecord_Library_A.blend           - Registro de su muerte misteriosa (NUEVO, ver nota abajo)
+[check] SM_Photo_Expositor_Library_A.blend       - Fotografia del Expositor (NUEVO, ver nota abajo)
+[check] SM_DeathRecord_Library_A.blend           - Registro de su muerte misteriosa (NUEVO, ver nota abajo)
 
 Salida lateral:
 [check] SM_Door_LibraryService_A.blend          - Puerta de servicio lateral
@@ -203,32 +203,29 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 46 (43 aprobados + 3 pendientes de tu
-  primera revision: SM_Chair_LibraryGuard_A, SM_Photo_Expositor_Library_A,
-  SM_DeathRecord_Library_A)
+Total de .blend en este archivo: 46 - TODOS en [check] (2026-07-26).
 Total de .blend provisionales dentro de esos 46 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-Los 4 blockouts de la ampliacion de Fase 1 (lectura, computadoras,
-grupal, Sotano 2) ya quedaron en [check], aprobados en bloque por
-pedido tuyo (son solo arquitectura, sin mucho que revisar). Solo
-quedan pendientes de tu primera revision: la silla, la foto y el
-registro.
+Confirmaste la silla, la foto y el registro. Con eso, los 46 .blend de
+este archivo estan en [check]. Los 46 ya tienen su .fbx exportado
+(verificado 1 a 1: 46 .blend, 46 .fbx, ninguno faltante), asi que del
+lado de Blender/Modelos-3D ya esta todo listo para importar a Unreal.
+Lo unico que sigue pendiente es la importacion real dentro de
+Proyecto-Memory (fuera de mi alcance esta sesion) y los 2 items que
+modelas tu a mano (arboles, pupitre) mas los provisionales que falten
+de pasada de arte final.
 
 =====================================
 EXPORTADO A FBX (2026-07-26)
 =====================================
 
-Ya deje los 39 aprobados listos para importar a Unreal: cada .blend
-tiene ahora un .fbx junto a el, en la misma carpeta (Biblioteca/,
-Plaza/, Generales/), con el mismo nombre. Los 3 nuevos
-(SM_Chair_LibraryGuard_A, SM_Photo_Expositor_Library_A,
-SM_DeathRecord_Library_A) tambien se exportaron a .fbx de una vez por
-consistencia, aunque todavia estan en [ ] esperando tu primera
-revision; si le pides cambios a alguno, se regenera y se vuelve a
-exportar sin problema. Se exporto siguiendo
+Ya deje los 46 listos para importar a Unreal: cada .blend tiene ahora
+un .fbx junto a el, en la misma carpeta (Biblioteca/, Plaza/,
+Generales/), con el mismo nombre (verificado 1 a 1, ninguno falta).
+Se exporto siguiendo
 Checklist_Objetos.txt seccion 28: solo mallas (sin camaras ni luces),
 sin animacion, transformaciones ya aplicadas, ejes por defecto de
 Blender (ya calibrados para Unreal). Las piezas moviles (como las 2
