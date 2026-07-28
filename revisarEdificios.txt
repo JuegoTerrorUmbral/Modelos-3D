@@ -130,8 +130,35 @@ Props (NUEVO, ver nota abajo):
 [ ] SM_Alarm_Educacion_A.blend                 - Alarma de pared (CORREGIDO: la luz pintaba tambien la campana, ver nota)
 
 =====================================
+MANTENIMIENTO (NUEVO, Capitulo 4 -- cierra la Noche 1)
+=====================================
+
+[ ] SM_TallerBlockout_Mantenimiento_A.blend      - Blockout del taller (20x20 m, puerta industrial 4x4 m)
+[ ] SM_BodegaBlockout_Mantenimiento_A.blend      - Blockout de la bodega (10x15 m)
+[ ] SM_GarajeBlockout_Mantenimiento_A.blend      - Blockout del garaje (12x15 m, puerta industrial 4x4 m)
+[ ] SM_CuartoLlavesBlockout_Mantenimiento_A.blend - Blockout del cuarto de llaves (5x8 m)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Edificio de Mantenimiento, completo (NUEVO, Capitulo 4): seccion
+  10.4 del guion (40x25 m). A diferencia de los demas edificios, este
+  SI da su altura de techo exacta (7 m, nave industrial de un solo
+  nivel, no "cuatro pisos"). Es el ultimo capitulo antes de "AMANECER
+  1" (fin de la Noche 1) -- con esto, Biblioteca + Plaza y Generales +
+  Educacion + Mantenimiento cubren toda la Noche 1 del guion.
+  - SM_TallerBlockout_Mantenimiento_A: 20x20 m, puerta industrial de
+    4x4 m (Guia_Dimensiones: "PUERTA INDUSTRIAL" 3.50-5.00 m).
+  - SM_GarajeBlockout_Mantenimiento_A: 12x15 m, tambien puerta
+    industrial de 4x4 m (aqui "Vehiculos se encienden").
+  - SM_BodegaBlockout_Mantenimiento_A: 10x15 m, puerta de 1.50 m.
+  - SM_CuartoLlavesBlockout_Mantenimiento_A: 5x8 m, puerta de 0.90 m
+    (donde el Tecnico Nocturno entrega la llave antigua).
+  Las 4 con origen local propio (sin plano de planta todavia) y
+  techo de 7 m. Verificadas por render antes de exportar. Sin
+  mobiliario ni vehiculos/personajes todavia (Tecnico Nocturno,
+  Vigilante sin ojos, Guarda protector -- son NPCs).
 
 - Edificio de Educacion, primer lote (NUEVO, Capitulo 3): me pediste
   avanzar varias cosas sin pedir permiso, asi que empece un edificio
@@ -303,22 +330,22 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 59 (53 en [check] + 6 nuevos del
-  edificio de Educacion pendientes de tu primera revision:
-  SM_AulaBlockout_Educacion_A, SM_ArchivoBlockout_Educacion_A,
-  SM_LabPedagogicoBlockout_Educacion_A,
-  SM_CorridorParanormalBlockout_Educacion_A, SM_Map_Educacion_A,
-  SM_Alarm_Educacion_A)
-Total de .blend provisionales dentro de esos 59 (revisables, con nota):  5
+Total de .blend en este archivo: 63 (53 en [check] + 6 de Educacion +
+  4 de Mantenimiento, todos pendientes de tu primera revision)
+Total de .blend provisionales dentro de esos 63 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-Los 4 nuevos ya estan exportados a .fbx tambien, pero quedan en [ ]
-hasta que los revises. Lo unico que sigue pendiente es la
-importacion real dentro de Proyecto-Memory (fuera de mi alcance esta
-sesion) y los 2 items que modelas tu a mano (arboles, pupitre) mas los
-provisionales que falten de pasada de arte final.
+Todos los nuevos (Educacion + Mantenimiento) ya estan exportados a
+.fbx tambien, pero quedan en [ ] hasta que los revises. Con
+Mantenimiento completo, ya esta modelada toda la arquitectura de la
+Noche 1 del guion (Biblioteca, Plaza y Generales, Educacion,
+Mantenimiento -- termina en "AMANECER 1"). Lo unico que sigue
+pendiente es la importacion real dentro de Proyecto-Memory (fuera de
+mi alcance esta sesion), los 2 items que modelas tu a mano (arboles,
+pupitre), los provisionales que falten de pasada de arte final, y
+mobiliario/vehiculos/personajes que todavia no se han hecho.
 
 =====================================
 EXPORTADO A FBX (2026-07-26)
