@@ -79,7 +79,7 @@ PLAZA CENTRAL
 [check] SM_Fountain_PlazaCentral_A.blend        - Fuente central (provisional: sin escultura central a proposito, ver nota abajo)
 [check] SM_Bench_PlazaCentral_A.blend           - Bancas de la plaza
 [check] SM_Lamppost_PlazaCentral_A.blend        - Farolas (poste en L) (provisional, marcada por el usuario, ver nota abajo)
-[ ] SM_Flashlight_Plaza_A.blend                 - Linterna que entrega el guarda (NUEVO, ver nota abajo)
+[ check] SM_Flashlight_Plaza_A.blend                 - Linterna que entrega el guarda (NUEVO, ver nota abajo)
 
 NO REVISAR TODAVIA (reservado para modelado a mano):
 - SM_Tree_PlazaCentral_A.blend  -> arboles perimetrales; intento por script sin
@@ -94,15 +94,15 @@ Vestibulo / circulacion:
 [check] SM_VestibuloBlockout_Generales_A.blend  - Blockout del vestibulo (14x12 m)
 [check] SM_Stairs_Generales_A.blend             - Escaleras principales en U (provisional: escalones tipo losa, ver nota abajo)
 [check] SM_Facade_Generales_A.blend             - Fachada principal, 21x13.5 m (provisional: area del Arbol del Conocimiento es un panel placeholder sin talla, ver nota abajo)
-[ ] SM_Mirror_Generales_A.blend               - Espejo con mensajes (NUEVO, ver nota abajo)
+[check] SM_Mirror_Generales_A.blend               - Espejo con mensajes (NUEVO, ver nota abajo)
 
 Soda:
 [check] SM_SodaBlockout_Generales_A.blend       - Blockout de la Soda (15x12 m)
 [check] SM_DiningSet_Soda_A.blend                - Mesas y sillas de comedor
 [check] SM_Counter_Soda_A.blend                  - Mostrador de cocina/caja
 [check] SM_TraySet_Soda_A.blend                  - Bandejas de "personas ausentes"
-[ ] SM_Receipt_Soda_A.blend                  - Recibo de Nicolas, 1974 (NUEVO, ver nota abajo)
-[ ] SM_OrderSpeaker_Soda_A.blend              - Altavoz con pedidos (NUEVO, ver nota abajo)
+[check] SM_Receipt_Soda_A.blend                  - Recibo de Nicolas, 1974 (NUEVO, ver nota abajo)
+[check] SM_OrderSpeaker_Soda_A.blend              - Altavoz con pedidos (NUEVO, ver nota abajo)
 
 Aula (cuarto piso):
 [check] SM_AulaBlockout_Generales_A.blend       - Blockout del aula (8x10 m)
@@ -116,8 +116,42 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
   que el resto.
 
 =====================================
+EDUCACION (NUEVO, Capitulo 3)
+=====================================
+
+Primer lote de arquitectura de este edificio (ver nota abajo):
+[ ] SM_AulaBlockout_Educacion_A.blend            - Blockout de un aula (8x9 m)
+[ ] SM_ArchivoBlockout_Educacion_A.blend         - Blockout del archivo (8x12 m)
+[ ] SM_LabPedagogicoBlockout_Educacion_A.blend   - Blockout del laboratorio pedagogico (10x12 m)
+[ ] SM_CorridorParanormalBlockout_Educacion_A.blend - Pasillo paranormal en estado normal (2.20x15 m, abierto en los extremos)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Edificio de Educacion, primer lote (NUEVO, Capitulo 3): me pediste
+  avanzar varias cosas sin pedir permiso, asi que empece un edificio
+  nuevo. Resulta que el guion SI tiene dimensiones oficiales para
+  todos los edificios del campus (seccion 10 completa, no solo
+  Biblioteca/Plaza/Generales) -- no lo habia revisado tan a fondo
+  antes. Para Educacion (seccion 10.3: planta 50x35 m, cuatro pisos):
+  - SM_AulaBlockout_Educacion_A: aula, 8x9 m, puerta de 1.20 m.
+  - SM_ArchivoBlockout_Educacion_A: archivo, 8x12 m, puerta de 1.20 m.
+  - SM_LabPedagogicoBlockout_Educacion_A: laboratorio pedagogico,
+    10x12 m, puerta de 1.50 m (mas ancha, para equipo).
+  - SM_CorridorParanormalBlockout_Educacion_A: el "pasillo paranormal"
+    del Capitulo 3 (evento "Pasillo infinito"), 2.20x15 m en su
+    estado normal. Solo piso + 2 paredes, SIN tapas en los extremos a
+    proposito, para que se pueda repetir/alargar en Unreal; el efecto
+    paranormal en si es logica/VFX, no geometria.
+  Las 4 con origen local propio (el edificio no tiene plano de planta
+  ni pasillos todavia, mismo criterio que el aula de Generales).
+  Altura de piso 4.0 m (mas bajo que los 4.5 m de Biblioteca/Generales,
+  edificio mas utilitario). Verificadas por render antes de exportar.
+  No incluye mobiliario todavia (solo arquitectura, como se hizo con
+  Generales al principio) ni personajes (Profesora de la Silla,
+  Estudiantes de practica, Nina de la Tiza, Corredor del Pasillo --
+  esos son NPCs, fuera de lo que puedo hacer con este pipeline).
 
 - Props del Capitulo 2 sin registrar (NUEVOS): audite Plaza y
   Generales igual que hice antes con la Biblioteca, comparando el
@@ -254,10 +288,12 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 53 (49 en [check] + 4 nuevos del
-  Capitulo 2 pendientes de tu primera revision: SM_Flashlight_Plaza_A,
-  SM_Receipt_Soda_A, SM_OrderSpeaker_Soda_A, SM_Mirror_Generales_A)
-Total de .blend provisionales dentro de esos 53 (revisables, con nota):  5
+Total de .blend en este archivo: 57 (53 en [check] + 4 nuevos del
+  edificio de Educacion pendientes de tu primera revision:
+  SM_AulaBlockout_Educacion_A, SM_ArchivoBlockout_Educacion_A,
+  SM_LabPedagogicoBlockout_Educacion_A,
+  SM_CorridorParanormalBlockout_Educacion_A)
+Total de .blend provisionales dentro de esos 57 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
