@@ -68,7 +68,7 @@ arquitectura, sin mucho que revisar segun el usuario)
 
 Mobiliario nuevo para esas salas:
 [check] SM_ReadingTableSet_Library_A.blend       - Mesa de lectura + 6 sillas (modulo repetible)
-[ ] SM_ComputerDesk_Library_A.blend          - Escritorio + monitor + silla (CORREGIDO, ver nota abajo: silla ya mira al escritorio)
+[check] SM_ComputerDesk_Library_A.blend          - Escritorio + monitor + silla (CORREGIDO, ver nota abajo: silla ya mira al escritorio)
 [check] SM_GroupTableSet_Library_A.blend         - Mesa + 4 sillas para la sala grupal
 
 =====================================
@@ -131,13 +131,12 @@ NOTAS SOBRE PROVISIONALES
   computadora aparecia una mancha oscura en la superficie que resulto
   ser solo la sombra del monitor, no un defecto de geometria).
 
-- SM_ComputerDesk_Library_A.blend (CORREGIDO): marcaste que la silla
-  miraba para el lado equivocado. Era una rotacion de 180 grados de
-  mas en el script (el respaldo ya se habia construido del lado
-  correcto, lejos del escritorio; la rotacion sobrante la volteaba).
-  Se quito esa rotacion y se verifico por render que ahora la silla
-  queda de cara al escritorio/monitor. Vuelve a quedar en [ ] para que
-  la confirmes.
+- SM_ComputerDesk_Library_A.blend (CORREGIDO y confirmado): marcaste
+  que la silla miraba para el lado equivocado. Era una rotacion de
+  180 grados de mas en el script (el respaldo ya se habia construido
+  del lado correcto, lejos del escritorio; la rotacion sobrante la
+  volteaba). Se quito esa rotacion, se verifico por render y ya lo
+  confirmaste.
 
 - Ampliacion de Fase 1 (4 blockouts NUEVOS: sala de lectura, sala de
   computadoras, sala grupal, Sotano 2): elegiste ampliar el alcance
@@ -232,20 +231,16 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 49 (46 en [check] + 3 nuevos de
-  mobiliario pendientes de tu primera revision: SM_ReadingTableSet_Library_A,
-  SM_ComputerDesk_Library_A, SM_GroupTableSet_Library_A)
+Total de .blend en este archivo: 49 - TODOS en [check] (2026-07-27).
 Total de .blend provisionales dentro de esos 49 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-Los 3 nuevos de mobiliario ya estan exportados a .fbx tambien (por
-consistencia con el resto), pero quedan en [ ] hasta que los revises.
-Lo unico que sigue pendiente es la importacion real dentro de
-Proyecto-Memory (fuera de mi alcance esta sesion) y los 2 items que
-modelas tu a mano (arboles, pupitre) mas los provisionales que falten
-de pasada de arte final.
+Los 49 ya tienen su .fbx exportado. Lo unico que sigue pendiente es la
+importacion real dentro de Proyecto-Memory (fuera de mi alcance esta
+sesion) y los 2 items que modelas tu a mano (arboles, pupitre) mas los
+provisionales que falten de pasada de arte final.
 
 =====================================
 EXPORTADO A FBX (2026-07-26)
