@@ -79,6 +79,7 @@ PLAZA CENTRAL
 [check] SM_Fountain_PlazaCentral_A.blend        - Fuente central (provisional: sin escultura central a proposito, ver nota abajo)
 [check] SM_Bench_PlazaCentral_A.blend           - Bancas de la plaza
 [check] SM_Lamppost_PlazaCentral_A.blend        - Farolas (poste en L) (provisional, marcada por el usuario, ver nota abajo)
+[ ] SM_Flashlight_Plaza_A.blend                 - Linterna que entrega el guarda (NUEVO, ver nota abajo)
 
 NO REVISAR TODAVIA (reservado para modelado a mano):
 - SM_Tree_PlazaCentral_A.blend  -> arboles perimetrales; intento por script sin
@@ -93,12 +94,15 @@ Vestibulo / circulacion:
 [check] SM_VestibuloBlockout_Generales_A.blend  - Blockout del vestibulo (14x12 m)
 [check] SM_Stairs_Generales_A.blend             - Escaleras principales en U (provisional: escalones tipo losa, ver nota abajo)
 [check] SM_Facade_Generales_A.blend             - Fachada principal, 21x13.5 m (provisional: area del Arbol del Conocimiento es un panel placeholder sin talla, ver nota abajo)
+[ ] SM_Mirror_Generales_A.blend               - Espejo con mensajes (NUEVO, ver nota abajo)
 
 Soda:
 [check] SM_SodaBlockout_Generales_A.blend       - Blockout de la Soda (15x12 m)
 [check] SM_DiningSet_Soda_A.blend                - Mesas y sillas de comedor
 [check] SM_Counter_Soda_A.blend                  - Mostrador de cocina/caja
 [check] SM_TraySet_Soda_A.blend                  - Bandejas de "personas ausentes"
+[ ] SM_Receipt_Soda_A.blend                  - Recibo de Nicolas, 1974 (NUEVO, ver nota abajo)
+[ ] SM_OrderSpeaker_Soda_A.blend              - Altavoz con pedidos (NUEVO, ver nota abajo)
 
 Aula (cuarto piso):
 [check] SM_AulaBlockout_Generales_A.blend       - Blockout del aula (8x10 m)
@@ -114,6 +118,25 @@ NO REVISAR TODAVIA (reservado para modelado a mano):
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Props del Capitulo 2 sin registrar (NUEVOS): audite Plaza y
+  Generales igual que hice antes con la Biblioteca, comparando el
+  guion contra el registro maestro, y encontre 4 props mencionados en
+  el guion que nunca se habian modelado:
+  - SM_Flashlight_Plaza_A: linterna que el guarda protector entrega
+    ("El guarda protector entrega linternas"). Cuerpo + cabezal +
+    lente, ~17 cm.
+  - SM_Receipt_Soda_A: "Recibo de Nicolas fechado en 1974" en la
+    Soda. Tarjeta de papel simple, sin talla de texto/fecha (arte
+    final via textura).
+  - SM_OrderSpeaker_Soda_A: "Altavoz con pedidos" de la Soda. Panel
+    tipo intercomunicador con rejilla y microfono, para pared o
+    mostrador.
+  - SM_Mirror_Generales_A: "Espejo con mensajes". Solo se modela el
+    espejo (marco + vidrio reflectante); el efecto de que aparezcan
+    mensajes es material/VFX de Unreal, no geometria, mismo criterio
+    que el fluido oscuro del sotano (Capitulo 1).
+  Los 4 verificados por render antes de exportar.
 
 - Mobiliario nuevo de las 3 salas ampliadas (NUEVO): dijiste que
   siguiera con el mobiliario despues de aprobar los blockouts.
@@ -231,13 +254,16 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 49 - TODOS en [check] (2026-07-27).
-Total de .blend provisionales dentro de esos 49 (revisables, con nota):  5
+Total de .blend en este archivo: 53 (49 en [check] + 4 nuevos del
+  Capitulo 2 pendientes de tu primera revision: SM_Flashlight_Plaza_A,
+  SM_Receipt_Soda_A, SM_OrderSpeaker_Soda_A, SM_Mirror_Generales_A)
+Total de .blend provisionales dentro de esos 53 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
-Los 49 ya tienen su .fbx exportado. Lo unico que sigue pendiente es la
+Los 4 nuevos ya estan exportados a .fbx tambien, pero quedan en [ ]
+hasta que los revises. Lo unico que sigue pendiente es la
 importacion real dentro de Proyecto-Memory (fuera de mi alcance esta
 sesion) y los 2 items que modelas tu a mano (arboles, pupitre) mas los
 provisionales que falten de pasada de arte final.
