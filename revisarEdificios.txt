@@ -66,10 +66,10 @@ Ampliacion de Fase 1 (salas antes excluidas, ver nota abajo):
 (los 4 aprobados en bloque el 2026-07-26: son solo blockouts de
 arquitectura, sin mucho que revisar segun el usuario)
 
-Mobiliario nuevo para esas salas (NUEVO, ver nota abajo):
-[ ] SM_ReadingTableSet_Library_A.blend       - Mesa de lectura + 6 sillas (modulo repetible)
-[ ] SM_ComputerDesk_Library_A.blend          - Escritorio + monitor + silla (modulo repetible)
-[ ] SM_GroupTableSet_Library_A.blend         - Mesa + 4 sillas para la sala grupal
+Mobiliario nuevo para esas salas:
+[check] SM_ReadingTableSet_Library_A.blend       - Mesa de lectura + 6 sillas (modulo repetible)
+[ ] SM_ComputerDesk_Library_A.blend          - Escritorio + monitor + silla (CORREGIDO, ver nota abajo: silla ya mira al escritorio)
+[check] SM_GroupTableSet_Library_A.blend         - Mesa + 4 sillas para la sala grupal
 
 =====================================
 PLAZA CENTRAL
@@ -130,6 +130,14 @@ NOTAS SOBRE PROVISIONALES
   Los 3 verificados por render antes de exportar (en el escritorio de
   computadora aparecia una mancha oscura en la superficie que resulto
   ser solo la sombra del monitor, no un defecto de geometria).
+
+- SM_ComputerDesk_Library_A.blend (CORREGIDO): marcaste que la silla
+  miraba para el lado equivocado. Era una rotacion de 180 grados de
+  mas en el script (el respaldo ya se habia construido del lado
+  correcto, lejos del escritorio; la rotacion sobrante la volteaba).
+  Se quito esa rotacion y se verifico por render que ahora la silla
+  queda de cara al escritorio/monitor. Vuelve a quedar en [ ] para que
+  la confirmes.
 
 - Ampliacion de Fase 1 (4 blockouts NUEVOS: sala de lectura, sala de
   computadoras, sala grupal, Sotano 2): elegiste ampliar el alcance

@@ -1,5 +1,4 @@
 import bpy
-import math
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -84,7 +83,10 @@ bpy.context.view_layer.objects.active = chair_parts[0]
 bpy.ops.object.join()
 chair = bpy.context.active_object
 chair.name = "Chair"
-chair.rotation_euler[2] = math.radians(180.0)
+# el respaldo ya se construyo en +Y (lejos del escritorio, que esta en
+# Y=0); sin rotacion, la silla ya queda de cara al escritorio/monitor.
+# (Fix: antes tenia una rotacion de 180 grados de mas, que la dejaba
+# viendo para el otro lado, tal como lo detecto el usuario al revisar.)
 bpy.context.scene.cursor.location = (0.0, 0.0, 0.0)
 bpy.ops.object.origin_set(type='ORIGIN_CURSOR')
 bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
