@@ -125,6 +125,10 @@ Primer lote de arquitectura de este edificio (ver nota abajo):
 [ ] SM_LabPedagogicoBlockout_Educacion_A.blend   - Blockout del laboratorio pedagogico (10x12 m)
 [ ] SM_CorridorParanormalBlockout_Educacion_A.blend - Pasillo paranormal en estado normal (2.20x15 m, abierto en los extremos)
 
+Props (NUEVO, ver nota abajo):
+[ ] SM_Map_Educacion_A.blend                  - Mapa hacia Mantenimiento e Ingenieria (pista del capitulo)
+[ ] SM_Alarm_Educacion_A.blend                 - Alarma de pared (CORREGIDO: la luz pintaba tambien la campana, ver nota)
+
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
@@ -152,6 +156,17 @@ NOTAS SOBRE PROVISIONALES
   Generales al principio) ni personajes (Profesora de la Silla,
   Estudiantes de practica, Nina de la Tiza, Corredor del Pasillo --
   esos son NPCs, fuera de lo que puedo hacer con este pipeline).
+
+- SM_Map_Educacion_A.blend y SM_Alarm_Educacion_A.blend (NUEVOS,
+  Capitulo 3): el guion menciona un "Mapa hacia Mantenimiento e
+  Ingenieria" (la pista del final del capitulo) y una "Alarma" entre
+  los eventos; ninguno estaba modelado. El mapa es un panel enmarcado
+  con material placeholder (el dibujo real es arte final). La alarma
+  es caja + campana + luz. En la primera version de la alarma, la
+  cara frontal de la campana quedaba pintada del color de la luz por
+  un umbral mal puesto en el script (mismo tipo de bug que ya tuve
+  antes con el asiento de la silla y la fachada); lo detecte por
+  render antes de exportar y lo corregi ajustando el umbral.
 
 - Props del Capitulo 2 sin registrar (NUEVOS): audite Plaza y
   Generales igual que hice antes con la Biblioteca, comparando el
@@ -288,12 +303,13 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 57 (53 en [check] + 4 nuevos del
+Total de .blend en este archivo: 59 (53 en [check] + 6 nuevos del
   edificio de Educacion pendientes de tu primera revision:
   SM_AulaBlockout_Educacion_A, SM_ArchivoBlockout_Educacion_A,
   SM_LabPedagogicoBlockout_Educacion_A,
-  SM_CorridorParanormalBlockout_Educacion_A)
-Total de .blend provisionales dentro de esos 57 (revisables, con nota):  5
+  SM_CorridorParanormalBlockout_Educacion_A, SM_Map_Educacion_A,
+  SM_Alarm_Educacion_A)
+Total de .blend provisionales dentro de esos 59 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
