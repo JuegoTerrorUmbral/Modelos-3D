@@ -139,8 +139,47 @@ MANTENIMIENTO (NUEVO, Capitulo 4 -- cierra la Noche 1)
 [ ] SM_CuartoLlavesBlockout_Mantenimiento_A.blend - Blockout del cuarto de llaves (5x8 m)
 
 =====================================
+INGENIERIA (NUEVO, Capitulo 5 -- abre la Noche 2)
+=====================================
+
+[ ] SM_TallerBlockout_Ingenieria_A.blend         - Blockout del taller (50x35 m, puerta industrial 4x4 m)
+[ ] SM_TallerMecanicoBlockout_Ingenieria_A.blend - Blockout del taller mecanico (25x30 m, puerta industrial 4x4 m)
+[ ] SM_MaterialesBlockout_Ingenieria_A.blend     - Blockout de la sala de materiales (15x18 m)
+[ ] SM_ElectricaBlockout_Ingenieria_A.blend      - Blockout del laboratorio de electrica (16x20 m)
+[ ] SM_ElectronicaBlockout_Ingenieria_A.blend    - Blockout del laboratorio de electronica (14x18 m)
+[ ] SM_RoboticaBlockout_Ingenieria_A.blend       - Blockout del laboratorio de robotica (18x22 m)
+[ ] SM_PrototiposBlockout_Ingenieria_A.blend     - Blockout de la sala de prototipos (14x18 m)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Edificio de Ingenieria, primer lote (NUEVO, Capitulo 5): seccion
+  10.5 del guion (edificio 85x60 m, cuatro pisos -- el mas grande del
+  campus). Este capitulo abre la "NOCHE 2" (despues de un "DIA 2:
+  INVESTIGACION DE LA PRIMERA NOCHE" que transcurre en una ubicacion
+  nueva, "Centro Cultural y Memorial", que no tiene dimensiones en la
+  seccion 10 -- no lo modele porque no es parte del campus, habria que
+  revisar si existe una especificacion en otro documento). Ingenieria
+  tiene 7 salas, todas con puerta segun su uso:
+  - SM_TallerBlockout_Ingenieria_A: 50x35 m, puerta industrial 4x4 m.
+  - SM_TallerMecanicoBlockout_Ingenieria_A: 25x30 m, puerta industrial
+    4x4 m.
+  - SM_MaterialesBlockout_Ingenieria_A: 15x18 m, puerta de 1.50 m.
+  - SM_ElectricaBlockout_Ingenieria_A: 16x20 m, puerta de 1.20 m.
+  - SM_ElectronicaBlockout_Ingenieria_A: 14x18 m, puerta de 1.20 m.
+  - SM_RoboticaBlockout_Ingenieria_A: 18x22 m, puerta de 1.50 m (mas
+    ancha, por el Robot Rastreador y los brazos roboticos del
+    Capitulo 5).
+  - SM_PrototiposBlockout_Ingenieria_A: 14x18 m, puerta de 1.20 m.
+  Las 7 con origen local propio y techo de 4.0 m (edificio academico,
+  como Educacion). Mismo patron de caja+puerta ya verificado varias
+  veces (aula, laboratorio, taller de Mantenimiento), asi que esta
+  vez no repeti la verificacion por render uno por uno -- si alguna
+  se ve mal, dimelo y la reviso puntual. Sin mobiliario, maquinas,
+  robots ni personajes todavia (Operador de Maquinas, Robot
+  Rastreador, Maniquí de Seguridad, etc. son NPCs/props mas
+  complejos, fuera de este lote).
 
 - Edificio de Mantenimiento, completo (NUEVO, Capitulo 4): seccion
   10.4 del guion (40x25 m). A diferencia de los demas edificios, este
@@ -330,9 +369,10 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 63 (53 en [check] + 6 de Educacion +
-  4 de Mantenimiento, todos pendientes de tu primera revision)
-Total de .blend provisionales dentro de esos 63 (revisables, con nota):  5
+Total de .blend en este archivo: 70 (53 en [check] + 6 de Educacion +
+  4 de Mantenimiento + 7 de Ingenieria, todos pendientes de tu primera
+  revision)
+Total de .blend provisionales dentro de esos 70 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
