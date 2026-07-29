@@ -182,6 +182,16 @@ CIENCIAS (NUEVO, Capitulo 6)
 [ ] SM_QuimicaBlockout_Ciencias_A.blend          - Blockout del laboratorio de quimica (14x18 m)
 [ ] SM_BiologiaBlockout_Ciencias_A.blend         - Blockout del laboratorio de biologia (15x20 m)
 [ ] SM_HerbarioBlockout_Ciencias_A.blend         - Blockout del herbario (10x14 m)
+[ ] SM_GreenhouseTable_Ciencias_A.blend          - Mesa de siembra con 5 macetas y plantas (invernadero)
+[ ] SM_PipeSystem_Ciencias_A.blend               - Sistema de tuberias de riego en pared (invernadero)
+[ ] SM_PendulumStand_Ciencias_A.blend            - Soporte de pendulo de demostracion (fisica)
+[ ] SM_PrismStand_Ciencias_A.blend               - Soporte con prisma optico (optica)
+[ ] SM_LabTable_Ciencias_A.blend                 - Mesa de laboratorio con lavabo y grifo (generica)
+[ ] SM_FumeHood_Ciencias_A.blend                 - Campana de extraccion (quimica)
+[ ] SM_ChemCabinet_Ciencias_A.blend              - Gabinete de quimicos con panel de advertencia (quimica)
+[ ] SM_Microscope_Ciencias_A.blend               - Microscopio de laboratorio (biologia)
+[ ] SM_SpecimenCabinet_Ciencias_A.blend          - Vitrina de especimenes con frascos (biologia)
+[ ] SM_HerbariumShelf_Ciencias_A.blend           - Estanteria de secado con bandejas (herbario)
 
 =====================================
 AUTOBUS (NUEVO, Capitulo 7)
@@ -629,13 +639,14 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 139 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 149 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
-  Autobus/Medicina/Psicologia + 21 de Informatica/Artes/Auditorio
-  Central/Historia/Derecho/Gimnasio + 8 de Residencias/Rectoria + 3 de
-  Soda (edificio independiente) + 2 de Centro Cultural y Memorial + 3
-  elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
-  todo pendiente de tu primera revision)
+  Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
+  de Ciencias + 21 de Informatica/Artes/Auditorio Central/Historia/
+  Derecho/Gimnasio + 8 de Residencias/Rectoria + 3 de Soda (edificio
+  independiente) + 2 de Centro Cultural y Memorial + 3 elementos
+  nuevos dentro del Gimnasio (cancha, piscina, graderias), todo
+  pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
