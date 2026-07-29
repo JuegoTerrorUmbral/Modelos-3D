@@ -129,6 +129,13 @@ Props (NUEVO, ver nota abajo):
 [ ] SM_Map_Educacion_A.blend                  - Mapa hacia Mantenimiento e Ingenieria (pista del capitulo)
 [ ] SM_Alarm_Educacion_A.blend                 - Alarma de pared (CORREGIDO: la luz pintaba tambien la campana, ver nota)
 
+Mobiliario del aula/archivo/laboratorio (NUEVO, ver nota abajo):
+[ ] SM_Desk_Teacher_Educacion_A.blend          - Escritorio del profesor
+[ ] SM_Blackboard_Educacion_A.blend            - Pizarra
+[ ] SM_StudentDesk_Educacion_A.blend           - Pupitre simple + silla (modulo repetible)
+[ ] SM_FilingCabinet_Educacion_A.blend         - Archivero de 4 gavetas
+[ ] SM_LabTable_Educacion_A.blend              - Mesa de laboratorio + 2 banquitos (modulo repetible)
+
 =====================================
 MANTENIMIENTO (NUEVO, Capitulo 4 -- cierra la Noche 1)
 =====================================
@@ -137,6 +144,12 @@ MANTENIMIENTO (NUEVO, Capitulo 4 -- cierra la Noche 1)
 [ ] SM_BodegaBlockout_Mantenimiento_A.blend      - Blockout de la bodega (10x15 m)
 [ ] SM_GarajeBlockout_Mantenimiento_A.blend      - Blockout del garaje (12x15 m, puerta industrial 4x4 m)
 [ ] SM_CuartoLlavesBlockout_Mantenimiento_A.blend - Blockout del cuarto de llaves (5x8 m)
+
+Mobiliario/equipo (NUEVO, ver nota abajo):
+[ ] SM_Workbench_Mantenimiento_A.blend          - Banco de trabajo (taller, modulo repetible)
+[ ] SM_StorageShelf_Mantenimiento_A.blend       - Estanteria metalica (bodega, modulo repetible)
+[ ] SM_KeyCabinet_Mantenimiento_A.blend         - Gabinete de llaves de pared (cuarto de llaves)
+[ ] SM_UtilityCart_Mantenimiento_A.blend        - Vehiculo utilitario tipo carrito (garaje)
 
 =====================================
 INGENIERIA (NUEVO, Capitulo 5 -- abre la Noche 2)
@@ -150,9 +163,45 @@ INGENIERIA (NUEVO, Capitulo 5 -- abre la Noche 2)
 [ ] SM_RoboticaBlockout_Ingenieria_A.blend       - Blockout del laboratorio de robotica (18x22 m)
 [ ] SM_PrototiposBlockout_Ingenieria_A.blend     - Blockout de la sala de prototipos (14x18 m)
 
+Mobiliario/equipo (NUEVO, ver nota abajo):
+[ ] SM_Workbench_Ingenieria_A.blend             - Banco de trabajo (taller, modulo repetible)
+[ ] SM_MechanicBench_Ingenieria_A.blend         - Banco del taller mecanico (modulo repetible)
+[ ] SM_StorageShelf_Ingenieria_A.blend          - Estanteria metalica (sala de materiales, modulo repetible)
+[ ] SM_ElectricalPanel_Ingenieria_A.blend       - Panel electrico de pared (laboratorio de electrica)
+[ ] SM_ElectronicsBench_Ingenieria_A.blend      - Mesa de electronica con osciloscopio (laboratorio de electronica)
+[ ] SM_RoboticArm_Ingenieria_A.blend            - Brazo robotico fijo en L (laboratorio de robotica)
+[ ] SM_PrototypeTable_Ingenieria_A.blend        - Mesa de prototipos (sala de prototipos)
+
 =====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Mobiliario/equipo de Educacion, Mantenimiento e Ingenieria (NUEVO,
+  16 activos): pediste terminar todo el mobiliario/equipo de los 3
+  edificios nuevos. Reutilice disenos ya comprobados donde tenia
+  sentido (banco de trabajo, estanteria metalica) en vez de inventar
+  uno distinto por sala:
+  - Educacion: escritorio de profesor y pizarra (mismo diseno que
+    Generales), pupitre simple + silla SIN brazo en voladizo (a
+    proposito distinto del pupitre de Generales que sigue reservado
+    para que lo hagas tu a mano), archivero de 4 gavetas, mesa de
+    laboratorio + 2 banquitos.
+  - Mantenimiento: banco de trabajo con pizarra de herramientas,
+    estanteria metalica, gabinete de llaves de pared, y un vehiculo
+    utilitario tipo carrito para el garaje (el escenario de
+    "Vehiculos se encienden" del Capitulo 4).
+  - Ingenieria: banco de trabajo y banco de taller mecanico (mismo
+    diseno del de Mantenimiento), estanteria metalica, panel
+    electrico de pared, mesa de electronica con osciloscopio (pantalla
+    en placeholder), brazo robotico fijo en L (sin articulaciones
+    anguladas, para evitar bugs de geometria; escenario del acertijo
+    "Secuencia de brazos roboticos"), y mesa de prototipos con 3
+    formas placeholder.
+  Verifique por render los 4 mas nuevos/riesgosos (el carrito, el
+  brazo robotico, el banco de trabajo, el archivero) antes de
+  exportar todo el lote; los demas reutilizan patrones ya probados
+  varias veces en el proyecto. Todos con colision simple y
+  materiales basicos, listos para ambientar las salas.
 
 - Edificio de Ingenieria, primer lote (NUEVO, Capitulo 5): seccion
   10.5 del guion (edificio 85x60 m, cuatro pisos -- el mas grande del
@@ -369,10 +418,11 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 70 (53 en [check] + 6 de Educacion +
-  4 de Mantenimiento + 7 de Ingenieria, todos pendientes de tu primera
-  revision)
-Total de .blend provisionales dentro de esos 70 (revisables, con nota):  5
+Total de .blend en este archivo: 86 (53 en [check] + 11 de Educacion +
+  8 de Mantenimiento + 14 de Ingenieria -- arquitectura + mobiliario/
+  equipo completo de los 3 edificios nuevos, todo pendiente de tu
+  primera revision)
+Total de .blend provisionales dentro de esos 86 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
