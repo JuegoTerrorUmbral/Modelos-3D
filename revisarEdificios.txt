@@ -209,8 +209,83 @@ PSICOLOGIA (NUEVO, Capitulo 9 -- cierra la Noche 2)
 [ ] SM_ArchivoBlockout_Psicologia_A.blend        - Blockout del archivo (8x10 m)
 
 =====================================
+INFORMATICA (NUEVO, Capitulo 10 -- abre la Noche 3)
+=====================================
+
+[ ] SM_LaboratoriosBlockout_Informatica_A.blend  - Blockout de laboratorios (12x16 m)
+[ ] SM_ServidoresBlockout_Informatica_A.blend    - Blockout de la sala de servidores (15x20 m)
+[ ] SM_MonitoreoBlockout_Informatica_A.blend     - Blockout de la sala de monitoreo (12x14 m)
+
+=====================================
+ARTES (NUEVO, Capitulo 11)
+=====================================
+
+[ ] SM_TeatroExperimentalBlockout_Artes_A.blend  - Blockout del teatro experimental (30x35 m)
+[ ] SM_EscenarioBlockout_Artes_A.blend           - Blockout del escenario (18x12 m)
+[ ] SM_GaleriaBlockout_Artes_A.blend             - Blockout de la galeria (15x20 m)
+[ ] SM_EsculturaBlockout_Artes_A.blend           - Blockout del taller de escultura (15x18 m)
+
+=====================================
+AUDITORIO CENTRAL (NUEVO, Capitulo 12)
+=====================================
+
+[ ] SM_SalaBlockout_AuditorioCentral_A.blend     - Blockout de la sala principal (30x32 m)
+[ ] SM_EscenarioBlockout_AuditorioCentral_A.blend - Blockout del escenario (18x12 m)
+
+=====================================
+HISTORIA (NUEVO, Capitulo 13)
+=====================================
+
+[ ] SM_HemerotecaBlockout_Historia_A.blend       - Blockout de la hemeroteca (15x18 m)
+[ ] SM_MapotecaBlockout_Historia_A.blend         - Blockout de la mapoteca (12x15 m)
+[ ] SM_ArchivoFotograficoBlockout_Historia_A.blend - Blockout del archivo fotografico (10x12 m)
+[ ] SM_MuseoBlockout_Historia_A.blend            - Blockout del museo (15x20 m)
+
+=====================================
+DERECHO Y ADMINISTRACION (NUEVO, Capitulo 13)
+=====================================
+
+[ ] SM_SalaJuicioBlockout_Derecho_A.blend        - Blockout de la sala de juicio (14x18 m)
+[ ] SM_ArchivoBlockout_Derecho_A.blend           - Blockout del archivo (15x20 m)
+[ ] SM_ConsejoBlockout_Derecho_A.blend           - Blockout de la sala del Consejo (12x16 m)
+[ ] SM_BovedaBlockout_Derecho_A.blend            - Blockout de la boveda (8x12 m)
+
+=====================================
+GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
+=====================================
+
+[ ] SM_GimnasioBlockout_Gimnasio_A.blend         - Blockout de la nave principal (65x45 m, puerta industrial)
+[ ] SM_PiscinaCubiertaBlockout_Gimnasio_A.blend  - Blockout de la nave de la piscina cubierta (40x25 m, puerta industrial)
+[ ] SM_VestidoresBlockout_Gimnasio_A.blend       - Blockout de los vestidores (10x12 m)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Noche 3 completa (NUEVO, 20 activos): seguiste pidiendo que
+  continuara disenando. Complete la arquitectura de los 6 edificios/
+  capitulos de la Noche 3 (Informatica, Artes, Auditorio Central,
+  Historia, Derecho y Administracion, Gimnasio -- termina en
+  "AMANECER 3"), con dimensiones oficiales de la seccion 10 del guion:
+  - Informatica: laboratorios, servidores, monitoreo.
+  - Artes: teatro experimental, escenario, galeria, taller de
+    escultura.
+  - Auditorio Central: sala principal (techo de 4.5 m, sala grande de
+    eventos, no 4.0 m estandar) + escenario.
+  - Historia: hemeroteca, mapoteca, archivo fotografico, museo.
+  - Derecho y Administracion: sala de juicio, archivo, sala del
+    Consejo, boveda (con puerta simple por ahora; una puerta blindada
+    especifica queda pendiente si se necesita despues).
+  - Gimnasio: solo se modelaron las 3 naves/cuartos con paredes
+    propias (nave principal, nave de la piscina cubierta, vestidores,
+    con techo de 7 m en las 2 naves grandes, como Mantenimiento). La
+    cancha, la piscina (basin hundido) y las graderias son elementos
+    DENTRO de esas naves, no cuartos con puerta propia -- quedan
+    pendientes como piezas/pisos especiales aparte, no las inclui en
+    este lote para no forzarlas en el mismo molde de caja+puerta.
+  Mismo patron ya verificado muchas veces en el proyecto; no repeti
+  render individual por unidad esta vez. Sin mobiliario ni personajes
+  todavia en estos 6 edificios.
 
 - Resto de la Noche 2 (NUEVO, 16 activos): dijiste que siguiera
   disenando sin esperar tu revision. Complete la arquitectura de
@@ -485,11 +560,12 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 102 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 122 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
-  Autobus/Medicina/Psicologia (solo arquitectura por ahora), todo
-  pendiente de tu primera revision)
-Total de .blend provisionales dentro de esos 102 (revisables, con nota):  5
+  Autobus/Medicina/Psicologia + 20 de Informatica/Artes/Auditorio
+  Central/Historia/Derecho/Gimnasio (solo arquitectura estos ultimos
+  36), todo pendiente de tu primera revision)
+Total de .blend provisionales dentro de esos 122 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
