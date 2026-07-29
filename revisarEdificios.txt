@@ -259,8 +259,47 @@ GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
 [ ] SM_VestidoresBlockout_Gimnasio_A.blend       - Blockout de los vestidores (10x12 m)
 
 =====================================
+RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
+=====================================
+
+[ ] SM_HabitacionIndividualBlockout_Residencias_A.blend - Blockout de habitacion individual (3.5x4.5 m, modulo repetible)
+[ ] SM_HabitacionDobleBlockout_Residencias_A.blend      - Blockout de habitacion doble (4.5x5 m, modulo repetible)
+[ ] SM_CocinaBlockout_Residencias_A.blend               - Blockout de la cocina comun (8x10 m)
+[ ] SM_SalaBlockout_Residencias_A.blend                 - Blockout de la sala comun (10x12 m)
+[ ] SM_LavanderiaBlockout_Residencias_A.blend           - Blockout de la lavanderia (6x8 m)
+
+=====================================
+RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
+=====================================
+
+[ ] SM_NucleoBlockout_Rectoria_A.blend           - Blockout del Nucleo (35x35 m, techo de 10 m)
+[ ] SM_TorreBlockout_Rectoria_A.blend            - Blockout de la Torre (10x10 m de base, 40 m de alto)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Residencias y Rectoria/Torre (NUEVO, 7 activos, Capitulos 15 y 17):
+  seguiste pidiendo que continuara. Nota importante: entre estos dos
+  capitulos va el Capitulo 16 (Biblioteca Subterranea), que resulta
+  ser el mismo Sotano 2 de la Biblioteca que ya se habia modelado
+  (SM_Sotano2Blockout_Library_A.blend, ARC-LIB-013) -- no hacia falta
+  nada nuevo ahi, solo la nota para que sepas que ya esta cubierto.
+  - Residencias (seccion 10.16, Capitulo 15): habitacion individual y
+    doble (modulos repetibles), cocina, sala, lavanderia. Techo de
+    3.2 m (Guia_Dimensiones: "Residencias: 3.20 a 3.60 m", mas bajo
+    que los 4.0 m de los edificios academicos).
+  - Rectoria y Torre (seccion 10.17, Capitulo 17, el climax del
+    guion): el Nucleo (35x35 m, techo de 10 m -sala de doble/triple
+    altura, escenario de los "Ocho Nodos") y la Torre (base de 10x10 m
+    -sin especificar en el guion, elegi una base razonable-, 40 m de
+    alto, un solo tramo vertical sin dividir en pisos). El guion no
+    da un desglose de salas para el resto del edificio de Rectoria (4
+    pisos + 2 sotanos genericos), asi que por ahora solo estan estas
+    2 piezas especificas.
+  Verifique por render el Nucleo y la Torre (las piezas mas atipicas
+  de este lote) antes de exportar. Sin mobiliario ni personajes
+  todavia.
 
 - Noche 3 completa (NUEVO, 20 activos): seguiste pidiendo que
   continuara disenando. Complete la arquitectura de los 6 edificios/
@@ -560,12 +599,13 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 122 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 129 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia + 20 de Informatica/Artes/Auditorio
-  Central/Historia/Derecho/Gimnasio (solo arquitectura estos ultimos
-  36), todo pendiente de tu primera revision)
-Total de .blend provisionales dentro de esos 122 (revisables, con nota):  5
+  Central/Historia/Derecho/Gimnasio + 7 de Residencias/Rectoria (solo
+  arquitectura estos ultimos 43), todo pendiente de tu primera
+  revision)
+Total de .blend provisionales dentro de esos 129 (revisables, con nota):  5
   (fuente, escaleras, fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
