@@ -199,6 +199,7 @@ AUTOBUS (NUEVO, Capitulo 7)
 
 [ ] SM_BusStopBlockout_Exteriores_A.blend        - Parada principal (plataforma 25x5 m + refugio con banca)
 [ ] SM_Bus_Exteriores_A.blend                    - Autobus interno (10x2.50x3.15 m)
+[ ] SM_BusSeatRow_Exteriores_A.blend             - Fila de asientos del interior del autobus (banca de 2, modulo repetible)
 
 =====================================
 MEDICINA (NUEVO, Capitulo 8)
@@ -208,6 +209,13 @@ MEDICINA (NUEVO, Capitulo 8)
 [ ] SM_LaboratoriosBlockout_Medicina_A.blend     - Blockout de laboratorios (12x16 m)
 [ ] SM_SimulacionBlockout_Medicina_A.blend       - Blockout de la sala de simulacion (10x12 m)
 [ ] SM_AuditorioBlockout_Medicina_A.blend        - Blockout del auditorio (18x22 m)
+[ ] SM_LabTable_Medicina_A.blend                 - Mesa de laboratorio con bandeja de tubos de muestra
+[ ] SM_Centrifuge_Medicina_A.blend               - Centrifuga de laboratorio
+[ ] SM_SimulationBed_Medicina_A.blend            - Camilla/cama de simulacion con ruedas
+[ ] SM_Mannequin_Medicina_A.blend                - Maniqui de entrenamiento medico, tumbado
+[ ] SM_MedicalMonitor_Medicina_A.blend           - Monitor de signos vitales sobre poste con ruedas
+[ ] SM_AuditoriumSeatRow_Medicina_A.blend        - Fila de butacas del auditorio de Medicina (4 asientos)
+[ ] SM_Elevator_Medicina_A.blend                 - Cabina de ascensor con panel de 3 botones (puerta separada)
 
 =====================================
 PSICOLOGIA (NUEVO, Capitulo 9 -- cierra la Noche 2)
@@ -639,14 +647,14 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 149 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 157 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
-  de Ciencias + 21 de Informatica/Artes/Auditorio Central/Historia/
-  Derecho/Gimnasio + 8 de Residencias/Rectoria + 3 de Soda (edificio
-  independiente) + 2 de Centro Cultural y Memorial + 3 elementos
-  nuevos dentro del Gimnasio (cancha, piscina, graderias), todo
-  pendiente de tu primera revision)
+  de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 21
+  de Informatica/Artes/Auditorio Central/Historia/Derecho/Gimnasio + 8
+  de Residencias/Rectoria + 3 de Soda (edificio independiente) + 2 de
+  Centro Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio
+  (cancha, piscina, graderias), todo pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
