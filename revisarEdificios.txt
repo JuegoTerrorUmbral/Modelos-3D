@@ -224,6 +224,7 @@ ARTES (NUEVO, Capitulo 11)
 [ ] SM_EscenarioBlockout_Artes_A.blend           - Blockout del escenario (18x12 m)
 [ ] SM_GaleriaBlockout_Artes_A.blend             - Blockout de la galeria (15x20 m)
 [ ] SM_EsculturaBlockout_Artes_A.blend           - Blockout del taller de escultura (15x18 m)
+[ ] SM_FountainArtes_A.blend                     - Fuente de Artes, 10 m de diametro (provisional, ver nota abajo)
 
 =====================================
 AUDITORIO CENTRAL (NUEVO, Capitulo 12)
@@ -257,6 +258,9 @@ GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
 [ ] SM_GimnasioBlockout_Gimnasio_A.blend         - Blockout de la nave principal (65x45 m, puerta industrial)
 [ ] SM_PiscinaCubiertaBlockout_Gimnasio_A.blend  - Blockout de la nave de la piscina cubierta (40x25 m, puerta industrial)
 [ ] SM_VestidoresBlockout_Gimnasio_A.blend       - Blockout de los vestidores (10x12 m)
+[ ] SM_CanchaFloor_Gimnasio_A.blend              - Piso marcado de la cancha, dentro de la nave principal (40x20 m)
+[ ] SM_Piscina_Gimnasio_A.blend                  - Piscina con basin hundido y superficie de agua (25x12.5 m, 1.80 m de profundo)
+[ ] SM_Graderias_Gimnasio_A.blend                - Graderias de 6 escalones (40x10 m)
 
 =====================================
 RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
@@ -267,6 +271,7 @@ RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
 [ ] SM_CocinaBlockout_Residencias_A.blend               - Blockout de la cocina comun (8x10 m)
 [ ] SM_SalaBlockout_Residencias_A.blend                 - Blockout de la sala comun (10x12 m)
 [ ] SM_LavanderiaBlockout_Residencias_A.blend           - Blockout de la lavanderia (6x8 m)
+[ ] SM_FountainResidencial_A.blend                      - Fuente Residencial, 10 m de diametro (provisional, ver nota abajo)
 
 =====================================
 RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
@@ -276,8 +281,33 @@ RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
 [ ] SM_TorreBlockout_Rectoria_A.blend            - Blockout de la Torre (10x10 m de base, 40 m de alto)
 
 =====================================
+SODA (EDIFICIO INDEPENDIENTE, NUEVO -- seccion 10.14)
+=====================================
+
+[ ] SM_ComedorBlockout_Soda_A.blend              - Blockout del comedor (20x18 m)
+[ ] SM_CocinaBlockout_Soda_A.blend               - Blockout de la cocina (10x12 m)
+[ ] SM_BodegaBlockout_Soda_A.blend               - Blockout de la bodega (6x8 m)
+
+=====================================
+CENTRO CULTURAL Y MEMORIAL (NUEVO -- seccion 10.18, Capitulo 12 / Dia 3)
+=====================================
+
+[ ] SM_SalaInvestigacionBlockout_CentroCultural_A.blend - Blockout de la sala de investigacion diurna (12x10 m)
+[ ] SM_PlazaMemorialFloorBlockout_A.blend               - Piso de la plaza memorial (25x20 m)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
+
+- Fuente de Artes y Fuente Residencial (NUEVO, 2 activos): mismo diseno
+  de anillo hueco que la fuente central de la Plaza (SM_Fountain_PlazaCentral_A),
+  sin escultura/detalle central a proposito, pendiente de pasada de arte
+  final. La "entrada oculta" mencionada en la seccion 11 para la fuente
+  residencial es un mecanismo de gameplay pendiente en Unreal, no geometria.
+
+- Cancha, Piscina y Graderias del Gimnasio (NUEVO, 3 activos): son
+  elementos DENTRO de las naves ya modeladas del Gimnasio (no cuartos con
+  puerta propia), por eso no llevan blockout de paredes propio.
 
 - Residencias y Rectoria/Torre (NUEVO, 7 activos, Capitulos 15 y 17):
   seguiste pidiendo que continuara. Nota importante: entre estos dos
@@ -599,14 +629,16 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 129 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 139 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
-  Autobus/Medicina/Psicologia + 20 de Informatica/Artes/Auditorio
-  Central/Historia/Derecho/Gimnasio + 7 de Residencias/Rectoria (solo
-  arquitectura estos ultimos 43), todo pendiente de tu primera
-  revision)
-Total de .blend provisionales dentro de esos 129 (revisables, con nota):  5
-  (fuente, escaleras, fachada, farola, foto del Expositor)
+  Autobus/Medicina/Psicologia + 21 de Informatica/Artes/Auditorio
+  Central/Historia/Derecho/Gimnasio + 8 de Residencias/Rectoria + 3 de
+  Soda (edificio independiente) + 2 de Centro Cultural y Memorial + 3
+  elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
+  todo pendiente de tu primera revision)
+Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
+  (fuente central, fuente de Artes, fuente Residencial, escaleras,
+  fachada, farola, foto del Expositor)
 Pendientes fuera de este archivo (modelado a mano por el usuario): 2
   (arboles de la plaza, pupitre del aula)
 
