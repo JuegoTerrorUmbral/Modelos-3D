@@ -225,6 +225,10 @@ PSICOLOGIA (NUEVO, Capitulo 9 -- cierra la Noche 2)
 [ ] SM_CamaraGesellBlockout_Psicologia_A.blend   - Blockout de la Camara de Gesell (7x9 m)
 [ ] SM_PercepcionBlockout_Psicologia_A.blend     - Blockout del laboratorio de percepcion (10x14 m)
 [ ] SM_ArchivoBlockout_Psicologia_A.blend        - Blockout del archivo (8x10 m)
+[ ] SM_InterviewTable_Psicologia_A.blend         - Mesa de entrevistas con carpeta de documentos
+[ ] SM_OneWayMirror_Psicologia_A.blend           - Espejo unidireccional empotrado (Camara de Gesell)
+[ ] SM_ReactionTestStation_Psicologia_A.blend    - Consola de pruebas de percepcion y reflejos
+[ ] SM_RecordingCamera_Psicologia_A.blend        - Camara de video sobre tripode
 
 =====================================
 INFORMATICA (NUEVO, Capitulo 10 -- abre la Noche 3)
@@ -647,14 +651,15 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 157 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 161 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
-  de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 21
-  de Informatica/Artes/Auditorio Central/Historia/Derecho/Gimnasio + 8
-  de Residencias/Rectoria + 3 de Soda (edificio independiente) + 2 de
-  Centro Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio
-  (cancha, piscina, graderias), todo pendiente de tu primera revision)
+  de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
+  mobiliario/equipo de Psicologia + 21 de Informatica/Artes/Auditorio
+  Central/Historia/Derecho/Gimnasio + 8 de Residencias/Rectoria + 3 de
+  Soda (edificio independiente) + 2 de Centro Cultural y Memorial + 3
+  elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
+  todo pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
