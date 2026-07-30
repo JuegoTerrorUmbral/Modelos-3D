@@ -127,7 +127,7 @@ collision_obj.display_type = 'WIRE'
 collision_obj.hide_render = True
 
 bpy.ops.wm.save_as_mainfile(
-    filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Plaza\\SM_BusStopBlockout_Exteriores_A.blend")
+    filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Exteriores\\SM_BusStopBlockout_Exteriores_A.blend")
 
 print("RESULT_NAME:", mesh_obj.name)
 print("RESULT_DIMS: X={:.3f} Y={:.3f} Z={:.3f}".format(*mesh_obj.dimensions))

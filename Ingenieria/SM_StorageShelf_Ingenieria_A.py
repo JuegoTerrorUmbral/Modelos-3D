@@ -10,6 +10,9 @@ scene.unit_settings.length_unit = 'METERS'
 # (FUR-ING-003). Mismo diseno que SM_StorageShelf_Mantenimiento_A.py,
 # renombrada para la zona ING. Modulo repetible para la sala de
 # 15x18 m.
+# CORREGIDO (revision de usuario): se agrego una tapa superior a nivel
+# de los postes (antes quedaba abierta por arriba, con el ultimo
+# estante mas abajo que la punta de los postes).
 
 SHELF_W = 1.20
 SHELF_D = 0.45
@@ -39,6 +42,7 @@ for sx, sy in ((-1, -1), (-1, 1), (1, -1), (1, 1)):
 for i in range(N_SHELVES):
     z = (i + 1) * SHELF_H / (N_SHELVES + 1)
     add_box("Shelf_{}".format(i), SHELF_W, SHELF_D, BOARD_THICK, (0.0, 0.0, z))
+add_box("TopLid", SHELF_W, SHELF_D, BOARD_THICK, (0.0, 0.0, SHELF_H - BOARD_THICK / 2.0))
 
 bpy.ops.object.select_all(action='DESELECT')
 for p in parts:
@@ -81,6 +85,22 @@ collision_obj.hide_render = True
 
 bpy.ops.wm.save_as_mainfile(
     filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Ingenieria\\SM_StorageShelf_Ingenieria_A.blend")
+
+bpy.ops.object.select_all(action='DESELECT')
+for obj in bpy.data.objects:
+    if obj.name.startswith("SM_") or obj.name.startswith("UCX_"):
+        obj.select_set(True)
+bpy.ops.export_scene.fbx(
+    filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Ingenieria\\SM_StorageShelf_Ingenieria_A.fbx",
+    use_selection=True,
+    global_scale=1.0,
+    apply_unit_scale=True,
+    apply_scale_options='FBX_SCALE_NONE',
+    object_types={'MESH'},
+    mesh_smooth_type='FACE',
+    add_leaf_bones=False,
+    bake_anim=False,
+)
 
 print("RESULT_NAME:", mesh_obj.name)
 print("RESULT_DIMS: X={:.3f} Y={:.3f} Z={:.3f}".format(*mesh_obj.dimensions))

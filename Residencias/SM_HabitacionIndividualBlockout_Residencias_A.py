@@ -14,6 +14,12 @@ scene.unit_settings.length_unit = 'METERS'
 # repetible.
 # Origen local propio: el edificio no tiene plano de planta todavia
 # (mismo criterio ya usado en el resto del campus).
+#
+# CORREGIDO (revision de usuario): se agrega un nicho de bano privado
+# con ducha en la esquina trasera-derecha (pared propia + puerta
+# interior), sin cambiar el footprint exterior de la habitacion.
+# SM_BathroomSet_Residencias_A esta dimensionado para entrar en este
+# nicho (1.6 x 1.8 m).
 
 ROOM_W = 3.5
 ROOM_D = 4.5
@@ -23,6 +29,12 @@ WALL_H = 3.2
 
 DOOR_W = 0.9
 DOOR_H = 2.4
+
+BATH_W = 1.6
+BATH_D = 1.8
+PARTITION_THICK = 0.12
+INNER_DOOR_W = 0.8
+INNER_DOOR_H = 2.1
 
 parts = []
 
@@ -53,6 +65,21 @@ add_box("Wall_Front_Header", DOOR_W, WALL_THICK, WALL_H - DOOR_H,
 add_box("Wall_Back", ROOM_W, WALL_THICK, WALL_H, (0.0, half_d - WALL_THICK / 2.0, WALL_H / 2.0))
 add_box("Wall_Left", WALL_THICK, ROOM_D, WALL_H, (-half_w + WALL_THICK / 2.0, 0.0, WALL_H / 2.0))
 add_box("Wall_Right", WALL_THICK, ROOM_D, WALL_H, (half_w - WALL_THICK / 2.0, 0.0, WALL_H / 2.0))
+
+# --- nicho de bano privado, esquina trasera-derecha ---
+inner_x_max = half_w - WALL_THICK
+inner_y_max = half_d - WALL_THICK
+nook_x0 = inner_x_max - BATH_W
+nook_y0 = inner_y_max - BATH_D
+
+add_box("Bath_Wall_Side", PARTITION_THICK, BATH_D + PARTITION_THICK, WALL_H,
+        (nook_x0, (nook_y0 + inner_y_max) / 2.0, WALL_H / 2.0))
+
+front_solid_w = BATH_W - INNER_DOOR_W
+add_box("Bath_Wall_Front_Solid", front_solid_w, PARTITION_THICK, WALL_H,
+        (inner_x_max - front_solid_w / 2.0, nook_y0, WALL_H / 2.0))
+add_box("Bath_Wall_Front_Header", INNER_DOOR_W, PARTITION_THICK, WALL_H - INNER_DOOR_H,
+        (nook_x0 + INNER_DOOR_W / 2.0, nook_y0, WALL_H - (WALL_H - INNER_DOOR_H) / 2.0))
 
 bpy.ops.object.select_all(action='DESELECT')
 for p in parts:
@@ -109,6 +136,22 @@ col_floor.hide_render = True
 
 bpy.ops.wm.save_as_mainfile(
     filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Residencias\\SM_HabitacionIndividualBlockout_Residencias_A.blend")
+
+bpy.ops.object.select_all(action='DESELECT')
+for obj in bpy.data.objects:
+    if obj.name.startswith("SM_") or obj.name.startswith("UCX_"):
+        obj.select_set(True)
+bpy.ops.export_scene.fbx(
+    filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Residencias\\SM_HabitacionIndividualBlockout_Residencias_A.fbx",
+    use_selection=True,
+    global_scale=1.0,
+    apply_unit_scale=True,
+    apply_scale_options='FBX_SCALE_NONE',
+    object_types={'MESH'},
+    mesh_smooth_type='FACE',
+    add_leaf_bones=False,
+    bake_anim=False,
+)
 
 print("RESULT_NAME:", mesh_obj.name)
 print("RESULT_DIMS: X={:.3f} Y={:.3f} Z={:.3f}".format(*mesh_obj.dimensions))
