@@ -358,6 +358,17 @@ CENTRO CULTURAL Y MEMORIAL (NUEVO -- seccion 10.18, Capitulo 12 / Dia 3)
 [ ] SM_InvestigationTable_CentroCultural_A.blend        - Mesa de investigacion con 8 pilas de documentos (Ocho Nodos)
 
 =====================================
+CALLES Y EXTERIORES DEL CAMPUS (NUEVO -- seccion 11 del guion)
+=====================================
+
+[ ] SM_AvenidaSegment_Exteriores_A.blend         - Segmento recto de avenida con linea central pintada (7.5x20 m)
+[ ] SM_AceraSegment_Exteriores_A.blend           - Segmento de acera de concreto con juntas de losa (2.75x20 m)
+[ ] SM_CalleSecundariaSegment_Exteriores_A.blend - Segmento de calle secundaria de asfalto (5.5x20 m)
+[ ] SM_SenderoSegment_Exteriores_A.blend         - Segmento de sendero peatonal (2.5x15 m)
+[ ] SM_QuebradaSegment_Exteriores_A.blend        - Segmento de cauce de quebrada con taludes y agua (30 m de largo)
+[ ] SM_ParkingLotSmall_Exteriores_A.blend        - Parqueo pequeno con lineas de espacios (25x30 m)
+
+=====================================
 NOTAS SOBRE PROVISIONALES
 =====================================
 
@@ -370,6 +381,13 @@ NOTAS SOBRE PROVISIONALES
 - Cancha, Piscina y Graderias del Gimnasio (NUEVO, 3 activos): son
   elementos DENTRO de las naves ya modeladas del Gimnasio (no cuartos con
   puerta propia), por eso no llevan blockout de paredes propio.
+
+- Calles y exteriores (NUEVO, 6 activos, seccion 11 del guion): el guion
+  no tiene un plano con posiciones exactas del campus, solo anchos, asi
+  que se modelaron como segmentos rectos modulares repetibles (mismo
+  criterio que el pavimento de la Plaza Central), listos para acomodarse
+  segun el layout final en Unreal. Los parqueos mediano (45x55 m) y
+  grande (70x90 m) quedan pendientes, no eran narrativamente urgentes.
 
 - Residencias y Rectoria/Torre (NUEVO, 7 activos, Capitulos 15 y 17):
   seguiste pidiendo que continuara. Nota importante: entre estos dos
@@ -691,7 +709,7 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 201 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 207 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
@@ -701,12 +719,12 @@ Total de .blend en este archivo: 201 (53 en [check] + 33 de Educacion/
   Derecho + 5 de mobiliario/equipo del Gimnasio + 8 de mobiliario/
   equipo de Residencias + 4 props del climax del Nucleo (Rectoria) + 3
   props de escenas diurnas "DIA" (memorial, mesa de radio, mesa de
-  investigacion, Centro Cultural) + 21 de Informatica/Artes/Auditorio
-  Central/Historia/Derecho/Gimnasio (arquitectura) + 8 de Residencias/
-  Rectoria (arquitectura) + 3 de Soda (edificio independiente) + 2 de
-  Centro Cultural y Memorial (arquitectura) + 3 elementos nuevos dentro
-  del Gimnasio (cancha, piscina, graderias), todo pendiente de tu
-  primera revision)
+  investigacion, Centro Cultural) + 6 de calles y exteriores del campus
+  + 21 de Informatica/Artes/Auditorio Central/Historia/Derecho/Gimnasio
+  (arquitectura) + 8 de Residencias/Rectoria (arquitectura) + 3 de Soda
+  (edificio independiente) + 2 de Centro Cultural y Memorial
+  (arquitectura) + 3 elementos nuevos dentro del Gimnasio (cancha,
+  piscina, graderias), todo pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
