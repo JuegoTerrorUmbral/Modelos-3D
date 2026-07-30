@@ -303,6 +303,11 @@ GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
 [ ] SM_CanchaFloor_Gimnasio_A.blend              - Piso marcado de la cancha, dentro de la nave principal (40x20 m)
 [ ] SM_Piscina_Gimnasio_A.blend                  - Piscina con basin hundido y superficie de agua (25x12.5 m, 1.80 m de profundo)
 [ ] SM_Graderias_Gimnasio_A.blend                - Graderias de 6 escalones (40x10 m)
+[ ] SM_LockerRow_Gimnasio_A.blend                 - Fila de 6 casilleros con puertas alternas y rejillas
+[ ] SM_Bench_Gimnasio_A.blend                     - Banca de vestidores
+[ ] SM_LifeguardChair_Gimnasio_A.blend            - Silla de salvavidas con escalera lateral
+[ ] SM_PoolLadder_Gimnasio_A.blend                - Escalera metalica de la piscina
+[ ] SM_SportsEquipmentRack_Gimnasio_A.blend       - Rack de equipo deportivo con pelotas y conos
 
 =====================================
 RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
@@ -671,18 +676,21 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 181 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 186 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
   mobiliario/equipo de Psicologia + 4 de mobiliario/equipo de
   Informatica + 6 de mobiliario/equipo de Artes + 3 de mobiliario/
   equipo de Auditorio Central + 7 de mobiliario/equipo de Historia y
-  Derecho + 21 de Informatica/Artes/Auditorio Central/Historia/Derecho/
-  Gimnasio (arquitectura) + 8 de Residencias/Rectoria + 3 de Soda
-  (edificio independiente) + 2 de Centro Cultural y Memorial + 3
-  elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
-  todo pendiente de tu primera revision)
+  Derecho + 5 de mobiliario/equipo del Gimnasio + 21 de Informatica/
+  Artes/Auditorio Central/Historia/Derecho/Gimnasio (arquitectura) + 8
+  de Residencias/Rectoria + 3 de Soda (edificio independiente) + 2 de
+  Centro Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio
+  (cancha, piscina, graderias), todo pendiente de tu primera revision.
+  Con esto, todo el mobiliario/equipo de la Noche 3 del guion queda
+  completo (Informatica, Artes, Auditorio Central, Historia, Derecho,
+  Gimnasio))
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
