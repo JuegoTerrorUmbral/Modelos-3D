@@ -319,6 +319,14 @@ RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
 [ ] SM_SalaBlockout_Residencias_A.blend                 - Blockout de la sala comun (10x12 m)
 [ ] SM_LavanderiaBlockout_Residencias_A.blend           - Blockout de la lavanderia (6x8 m)
 [ ] SM_FountainResidencial_A.blend                      - Fuente Residencial, 10 m de diametro (provisional, ver nota abajo)
+[ ] SM_Bed_Individual_Residencias_A.blend               - Cama individual con almohada
+[ ] SM_Bed_Doble_Residencias_A.blend                    - Cama doble con 2 almohadas
+[ ] SM_Nightstand_Residencias_A.blend                   - Mesa de noche con lampara
+[ ] SM_Wardrobe_Residencias_A.blend                     - Armario de 2 puertas
+[ ] SM_KitchenCounter_Residencias_A.blend               - Mueble de cocina con estufa de 2 hornillas
+[ ] SM_Sofa_Residencias_A.blend                         - Sofa de 3 plazas
+[ ] SM_WashingMachine_Residencias_A.blend               - Lavadora con puerta circular de vidrio
+[ ] SM_DoorNameplate_Residencias_A.blend                - Placa de nombre de puerta, repetible
 
 =====================================
 RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
@@ -676,21 +684,21 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 186 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 194 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
   mobiliario/equipo de Psicologia + 4 de mobiliario/equipo de
   Informatica + 6 de mobiliario/equipo de Artes + 3 de mobiliario/
   equipo de Auditorio Central + 7 de mobiliario/equipo de Historia y
-  Derecho + 5 de mobiliario/equipo del Gimnasio + 21 de Informatica/
-  Artes/Auditorio Central/Historia/Derecho/Gimnasio (arquitectura) + 8
-  de Residencias/Rectoria + 3 de Soda (edificio independiente) + 2 de
-  Centro Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio
-  (cancha, piscina, graderias), todo pendiente de tu primera revision.
-  Con esto, todo el mobiliario/equipo de la Noche 3 del guion queda
-  completo (Informatica, Artes, Auditorio Central, Historia, Derecho,
-  Gimnasio))
+  Derecho + 5 de mobiliario/equipo del Gimnasio + 8 de mobiliario/
+  equipo de Residencias + 21 de Informatica/Artes/Auditorio Central/
+  Historia/Derecho/Gimnasio (arquitectura) + 8 de Residencias/Rectoria
+  (arquitectura) + 3 de Soda (edificio independiente) + 2 de Centro
+  Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio (cancha,
+  piscina, graderias), todo pendiente de tu primera revision. Con
+  esto, todo el mobiliario/equipo de la Noche 3 queda completo y
+  Residencias (Noche 4) tambien)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
