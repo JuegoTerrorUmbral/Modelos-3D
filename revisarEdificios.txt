@@ -346,6 +346,7 @@ SODA (EDIFICIO INDEPENDIENTE, NUEVO -- seccion 10.14)
 [ ] SM_ComedorBlockout_Soda_A.blend              - Blockout del comedor (20x18 m)
 [ ] SM_CocinaBlockout_Soda_A.blend               - Blockout de la cocina (10x12 m)
 [ ] SM_BodegaBlockout_Soda_A.blend               - Blockout de la bodega (6x8 m)
+[ ] SM_IndustrialKitchenCounter_Soda_A.blend     - Linea de cocina industrial con 4 hornillas, campana y olla
 
 =====================================
 CENTRO CULTURAL Y MEMORIAL (NUEVO -- seccion 10.18, Capitulo 12 / Dia 3)
@@ -381,6 +382,10 @@ NOTAS SOBRE PROVISIONALES
 - Cancha, Piscina y Graderias del Gimnasio (NUEVO, 3 activos): son
   elementos DENTRO de las naves ya modeladas del Gimnasio (no cuartos con
   puerta propia), por eso no llevan blockout de paredes propio.
+
+- Soda independiente (NUEVO, 1 activo): el comedor reutiliza
+  SM_DiningSet_Soda_A (Generales, varias instancias) y la bodega
+  reutiliza SM_StorageShelf_Mantenimiento_A, sin duplicar.
 
 - Calles y exteriores (NUEVO, 6 activos, seccion 11 del guion): el guion
   no tiene un plano con posiciones exactas del campus, solo anchos, asi
@@ -709,7 +714,7 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 207 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 208 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
@@ -720,7 +725,8 @@ Total de .blend en este archivo: 207 (53 en [check] + 33 de Educacion/
   equipo de Residencias + 4 props del climax del Nucleo (Rectoria) + 3
   props de escenas diurnas "DIA" (memorial, mesa de radio, mesa de
   investigacion, Centro Cultural) + 6 de calles y exteriores del campus
-  + 21 de Informatica/Artes/Auditorio Central/Historia/Derecho/Gimnasio
+  + 1 de mobiliario/equipo de la Soda independiente + 21 de Informatica/
+  Artes/Auditorio Central/Historia/Derecho/Gimnasio
   (arquitectura) + 8 de Residencias/Rectoria (arquitectura) + 3 de Soda
   (edificio independiente) + 2 de Centro Cultural y Memorial
   (arquitectura) + 3 elementos nuevos dentro del Gimnasio (cancha,
