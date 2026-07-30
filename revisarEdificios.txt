@@ -334,6 +334,10 @@ RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
 
 [ ] SM_NucleoBlockout_Rectoria_A.blend           - Blockout del Nucleo (35x35 m, techo de 10 m)
 [ ] SM_TorreBlockout_Rectoria_A.blend            - Blockout de la Torre (10x10 m de base, 40 m de alto)
+[ ] SM_Terminal_Rectoria_A.blend                 - Terminal/nodo vertical repetible (uno de los "ocho terminales")
+[ ] SM_ProtectionConsole_Rectoria_A.blend        - Consola central de proteccion
+[ ] SM_CableBundle_Rectoria_A.blend              - Haz de cables con abrazaderas, modulo repetible
+[ ] SM_SensorRing_Rectoria_A.blend               - Anillo de sensores alrededor de Nicolas
 
 =====================================
 SODA (EDIFICIO INDEPENDIENTE, NUEVO -- seccion 10.14)
@@ -349,6 +353,9 @@ CENTRO CULTURAL Y MEMORIAL (NUEVO -- seccion 10.18, Capitulo 12 / Dia 3)
 
 [ ] SM_SalaInvestigacionBlockout_CentroCultural_A.blend - Blockout de la sala de investigacion diurna (12x10 m)
 [ ] SM_PlazaMemorialFloorBlockout_A.blend               - Piso de la plaza memorial (25x20 m)
+[ ] SM_MemorialMonument_CentroCultural_A.blend          - Monumento del memorial con superficie de nombres
+[ ] SM_RadioWorkbench_CentroCultural_A.blend            - Mesa con radio, detector, baterias y linterna UV
+[ ] SM_InvestigationTable_CentroCultural_A.blend        - Mesa de investigacion con 8 pilas de documentos (Ocho Nodos)
 
 =====================================
 NOTAS SOBRE PROVISIONALES
@@ -684,7 +691,7 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 194 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 201 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
@@ -692,13 +699,14 @@ Total de .blend en este archivo: 194 (53 en [check] + 33 de Educacion/
   Informatica + 6 de mobiliario/equipo de Artes + 3 de mobiliario/
   equipo de Auditorio Central + 7 de mobiliario/equipo de Historia y
   Derecho + 5 de mobiliario/equipo del Gimnasio + 8 de mobiliario/
-  equipo de Residencias + 21 de Informatica/Artes/Auditorio Central/
-  Historia/Derecho/Gimnasio (arquitectura) + 8 de Residencias/Rectoria
-  (arquitectura) + 3 de Soda (edificio independiente) + 2 de Centro
-  Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio (cancha,
-  piscina, graderias), todo pendiente de tu primera revision. Con
-  esto, todo el mobiliario/equipo de la Noche 3 queda completo y
-  Residencias (Noche 4) tambien)
+  equipo de Residencias + 4 props del climax del Nucleo (Rectoria) + 3
+  props de escenas diurnas "DIA" (memorial, mesa de radio, mesa de
+  investigacion, Centro Cultural) + 21 de Informatica/Artes/Auditorio
+  Central/Historia/Derecho/Gimnasio (arquitectura) + 8 de Residencias/
+  Rectoria (arquitectura) + 3 de Soda (edificio independiente) + 2 de
+  Centro Cultural y Memorial (arquitectura) + 3 elementos nuevos dentro
+  del Gimnasio (cancha, piscina, graderias), todo pendiente de tu
+  primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
