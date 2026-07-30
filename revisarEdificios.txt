@@ -251,6 +251,12 @@ ARTES (NUEVO, Capitulo 11)
 [ ] SM_GaleriaBlockout_Artes_A.blend             - Blockout de la galeria (15x20 m)
 [ ] SM_EsculturaBlockout_Artes_A.blend           - Blockout del taller de escultura (15x18 m)
 [ ] SM_FountainArtes_A.blend                     - Fuente de Artes, 10 m de diametro (provisional, ver nota abajo)
+[ ] SM_MannequinActor_Artes_A.blend              - Maniqui/estatua humana de pie, repetible
+[ ] SM_TheaterSeatRow_Artes_A.blend               - Fila de butacas de teatro (5 asientos)
+[ ] SM_StageLightRig_Artes_A.blend                - Rig de luces de escenario (truss con 4 focos)
+[ ] SM_GalleryPedestal_Artes_A.blend              - Pedestal de galeria con escultura abstracta
+[ ] SM_Painting_Artes_A.blend                     - Cuadro de pared con lienzo placeholder
+[ ] SM_SculpturePedestal_Artes_A.blend            - Pedestal de trabajo con bloque de piedra sin tallar
 
 =====================================
 AUDITORIO CENTRAL (NUEVO, Capitulo 12)
@@ -655,16 +661,16 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 165 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 171 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
   mobiliario/equipo de Psicologia + 4 de mobiliario/equipo de
-  Informatica + 21 de Informatica/Artes/Auditorio Central/Historia/
-  Derecho/Gimnasio (arquitectura) + 8 de Residencias/Rectoria + 3 de
-  Soda (edificio independiente) + 2 de Centro Cultural y Memorial + 3
-  elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
-  todo pendiente de tu primera revision)
+  Informatica + 6 de mobiliario/equipo de Artes + 21 de Informatica/
+  Artes/Auditorio Central/Historia/Derecho/Gimnasio (arquitectura) + 8
+  de Residencias/Rectoria + 3 de Soda (edificio independiente) + 2 de
+  Centro Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio
+  (cancha, piscina, graderias), todo pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
