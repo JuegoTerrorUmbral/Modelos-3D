@@ -276,6 +276,9 @@ HISTORIA (NUEVO, Capitulo 13)
 [ ] SM_MapotecaBlockout_Historia_A.blend         - Blockout de la mapoteca (12x15 m)
 [ ] SM_ArchivoFotograficoBlockout_Historia_A.blend - Blockout del archivo fotografico (10x12 m)
 [ ] SM_MuseoBlockout_Historia_A.blend            - Blockout del museo (15x20 m)
+[ ] SM_NewspaperRack_Historia_A.blend            - Estanteria de periodicos encuadernados (con "periodico futuro")
+[ ] SM_MapTable_Historia_A.blend                 - Mueble de mapas con gavetas planas
+[ ] SM_MuseumDisplayCase_Historia_A.blend        - Vitrina de evidencia con objeto placeholder
 
 =====================================
 DERECHO Y ADMINISTRACION (NUEVO, Capitulo 13)
@@ -285,6 +288,10 @@ DERECHO Y ADMINISTRACION (NUEVO, Capitulo 13)
 [ ] SM_ArchivoBlockout_Derecho_A.blend           - Blockout del archivo (15x20 m)
 [ ] SM_ConsejoBlockout_Derecho_A.blend           - Blockout de la sala del Consejo (12x16 m)
 [ ] SM_BovedaBlockout_Derecho_A.blend            - Blockout de la boveda (8x12 m)
+[ ] SM_JudgeBench_Derecho_A.blend                - Estrado del juez
+[ ] SM_WitnessStand_Derecho_A.blend              - Estrado de testigos
+[ ] SM_CouncilTable_Derecho_A.blend              - Mesa de reuniones del Consejo con carpetas
+[ ] SM_VaultDoor_Derecho_A.blend                 - Puerta blindada de la boveda con rueda de manija
 
 =====================================
 GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
@@ -664,17 +671,18 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 174 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 181 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
   mobiliario/equipo de Psicologia + 4 de mobiliario/equipo de
   Informatica + 6 de mobiliario/equipo de Artes + 3 de mobiliario/
-  equipo de Auditorio Central + 21 de Informatica/Artes/Auditorio
-  Central/Historia/Derecho/Gimnasio (arquitectura) + 8 de Residencias/
-  Rectoria + 3 de Soda (edificio independiente) + 2 de Centro Cultural
-  y Memorial + 3 elementos nuevos dentro del Gimnasio (cancha, piscina,
-  graderias), todo pendiente de tu primera revision)
+  equipo de Auditorio Central + 7 de mobiliario/equipo de Historia y
+  Derecho + 21 de Informatica/Artes/Auditorio Central/Historia/Derecho/
+  Gimnasio (arquitectura) + 8 de Residencias/Rectoria + 3 de Soda
+  (edificio independiente) + 2 de Centro Cultural y Memorial + 3
+  elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
+  todo pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
