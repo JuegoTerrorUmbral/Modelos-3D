@@ -201,10 +201,9 @@ CIENCIAS (NUEVO, Capitulo 6)
 AUTOBUS (NUEVO, Capitulo 7)
 =====================================
 
-[ ] SM_BusStopBlockout_Exteriores_A.blend        - Parada principal (plataforma 25x5 m + refugio con banca)
-[ ] SM_Bus_Exteriores_A.blend                    - Autobus interno (10x2.50x3.15 m)
-[ ] SM_BusSeatRow_Exteriores_A.blend             - Fila de asientos del interior del autobus (banca de 2, modulo repetible)
-
+[check] SM_BusStopBlockout_Exteriores_A.blend        - Parada principal (plataforma 25x5 m + refugio con banca)
+[check] SM_Bus_Exteriores_A.blend                    - Autobus interno (10x2.50x3.15 m)
+[ ] SM_BusSeatRow_Exteriores_A.blend             - Fila de asientos del interior del autobus (banca de 2, modulo repetible; CORREGIDO: se quito el divisor/apoyabrazos central, ver nota abajo -- vuelve a revision)
 (CORREGIDO: estaban guardados por error en Modelos-3D/Plaza/ en vez de
 Modelos-3D/Exteriores/ -- por eso no aparecian ahi. Se movieron los 3
 a Modelos-3D/Exteriores/, que es donde corresponden segun su propio
@@ -323,8 +322,8 @@ GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
 RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
 =====================================
 
-[ ] SM_HabitacionIndividualBlockout_Residencias_A.blend - Blockout de habitacion individual (3.5x4.5 m, modulo repetible; CORREGIDO: se le agrego un nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
-[ ] SM_HabitacionDobleBlockout_Residencias_A.blend      - Blockout de habitacion doble (4.5x5 m, modulo repetible; CORREGIDO: se le agrego el mismo nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
+[check] SM_HabitacionIndividualBlockout_Residencias_A.blend - Blockout de habitacion individual (3.5x4.5 m, modulo repetible; CORREGIDO: se le agrego un nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
+[check] SM_HabitacionDobleBlockout_Residencias_A.blend      - Blockout de habitacion doble (4.5x5 m, modulo repetible; CORREGIDO: se le agrego el mismo nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
 [check] SM_CocinaBlockout_Residencias_A.blend               - Blockout de la cocina comun (8x10 m)
 [check] SM_SalaBlockout_Residencias_A.blend                 - Blockout de la sala comun (10x12 m)
 [check] SM_LavanderiaBlockout_Residencias_A.blend          - Blockout de la lavanderia (6x8 m)
@@ -339,9 +338,9 @@ con el detalle completo de la correccion.)
 [check] SM_Sofa_Residencias_A.blend                         - Sofa de 3 plazas
 [check] SM_WashingMachine_Residencias_A.blend               - Lavadora con puerta circular de vidrio
 [check] SM_DoorNameplate_Residencias_A.blend                - Placa de nombre de puerta, repetible
-[ ] SM_StudyDesk_Residencias_A.blend                    - Escritorio con silla de estudio (NUEVO, ver nota abajo)
-[ ] SM_OverheadCabinet_Residencias_A.blend              - Armario aereo de pared, encima de la cama (NUEVO, ver nota abajo)
-[ ] SM_BathroomSet_Residencias_A.blend                  - Ducha de esquina + inodoro + lavamanos (NUEVO, ver nota abajo)
+[check] SM_StudyDesk_Residencias_A.blend                    - Escritorio con silla de estudio (NUEVO, ver nota abajo)
+[check] SM_OverheadCabinet_Residencias_A.blend              - Armario aereo de pared, encima de la cama (NUEVO, ver nota abajo)
+[check] SM_BathroomSet_Residencias_A.blend                  - Ducha de esquina + inodoro + lavamanos (NUEVO, ver nota abajo)
 
 =====================================
 RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
@@ -389,6 +388,14 @@ Descartado) por si se retoman mas adelante.
 =====================================
 NOTAS SOBRE CORRECCIONES (revision del 2026-07-30)
 =====================================
+
+- SM_BusSeatRow_Exteriores_A.blend: rechazaste la version con un
+  "ArmDivider" (una pieza baja de 0.05x0.45x0.12 m en el centro del
+  cojin, a modo de apoyabrazos/divisor entre los 2 lugares): "los
+  bancos no deben de tener nada en el medio, debe de ser un solo
+  sillon". Se elimino esa pieza; ahora el cojin y el respaldo son
+  continuos, sin nada en el medio. Verificado por render. Vuelve a
+  [ ] para que lo revises de nuevo.
 
 - Habitaciones de Residencias, correccion completa: rechazaste
   SM_Bed_Doble_Residencias_A ("no deben de ser dobles, deben de ser
@@ -794,15 +801,15 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Estado tras tu revision del 2026-07-30:
+Estado tras tu segunda revision del 2026-07-30:
 - Total de .blend en este archivo: 203
-- Aprobados [check]: 195
-- Pendientes de revision [ ]: 8
-  (los 3 del Autobus, movidos a Exteriores/; los 2 blockouts de
-  Residencias, corregidos con el nicho de bano; y los 3 activos nuevos
-  de Residencias: SM_StudyDesk, SM_OverheadCabinet, SM_BathroomSet)
-- Rechazados [x] sin resolver: 0 (el unico rechazo, la cama doble de
-  Residencias, ya se corrigio -- ver notas arriba)
+- Aprobados [check]: 202
+- Pendientes de revision [ ]: 1
+  (SM_BusSeatRow_Exteriores_A, corregido -- se le quito el divisor
+  central, vuelve a revision)
+- Rechazados [x] sin resolver: 0 (los 2 rechazos de esta ronda -- la
+  cama doble de Residencias y el divisor del asiento del autobus -- ya
+  se corrigieron, ver notas arriba)
 - Eliminados por pedido tuyo en esta revision: 9
   (SM_StudentDesk_Educacion_A, SM_Bed_Doble_Residencias_A, y los 8 de
   Calles y Exteriores del campus)

@@ -8,10 +8,12 @@ scene.unit_settings.length_unit = 'METERS'
 
 # Fila de asientos del interior del autobus (Capitulo 7: "pasajeros
 # progresivos", "pasajero del ultimo asiento", persecucion por el
-# pasillo). Banca para 2 personas con respaldo y divisor central bajo.
-# Modulo repetible a lo largo del pasillo del autobus
-# (SM_Bus_Exteriores_A). Pivote en el piso, centrado en el frente del
-# asiento.
+# pasillo). Banca para 2 personas, cojin y respaldo continuos, SIN
+# nada en el medio (CORREGIDO: el usuario rechazo la version con un
+# divisor/apoyabrazos central -- "los bancos no deben de tener nada en
+# el medio, debe de ser un solo sillon"). Modulo repetible a lo largo
+# del pasillo del autobus (SM_Bus_Exteriores_A). Pivote en el piso,
+# centrado en el frente del asiento.
 
 SEAT_W = 0.90
 SEAT_D = 0.50
@@ -41,9 +43,6 @@ for lx in (-SEAT_W / 2.0 + 0.03, SEAT_W / 2.0 - 0.03):
 
 back_z = seat_top_z + BACK_H / 2.0
 add_box("Backrest", SEAT_W, BACK_THICK, BACK_H, (0.0, -SEAT_D / 2.0 + BACK_THICK / 2.0, back_z), parts)
-
-divider_h = 0.12
-add_box("ArmDivider", 0.05, SEAT_D - 0.05, divider_h, (0.0, 0.0, seat_top_z + divider_h / 2.0), parts)
 
 bpy.ops.object.select_all(action='DESELECT')
 for p in parts:
@@ -104,6 +103,22 @@ collision_obj.hide_render = True
 
 bpy.ops.wm.save_as_mainfile(
     filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Exteriores\\SM_BusSeatRow_Exteriores_A.blend")
+
+bpy.ops.object.select_all(action='DESELECT')
+for obj in bpy.data.objects:
+    if obj.name.startswith("SM_") or obj.name.startswith("UCX_"):
+        obj.select_set(True)
+bpy.ops.export_scene.fbx(
+    filepath="C:\\Users\\jeffa\\Desktop\\Proyecto\\Modelos-3D\\Exteriores\\SM_BusSeatRow_Exteriores_A.fbx",
+    use_selection=True,
+    global_scale=1.0,
+    apply_unit_scale=True,
+    apply_scale_options='FBX_SCALE_NONE',
+    object_types={'MESH'},
+    mesh_smooth_type='FACE',
+    add_leaf_bones=False,
+    bake_anim=False,
+)
 
 print("RESULT_NAME:", mesh_obj.name)
 print("RESULT_DIMS: X={:.3f} Y={:.3f} Z={:.3f}".format(*mesh_obj.dimensions))
