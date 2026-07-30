@@ -368,6 +368,8 @@ CALLES Y EXTERIORES DEL CAMPUS (NUEVO -- seccion 11 del guion)
 [ ] SM_SenderoSegment_Exteriores_A.blend         - Segmento de sendero peatonal (2.5x15 m)
 [ ] SM_QuebradaSegment_Exteriores_A.blend        - Segmento de cauce de quebrada con taludes y agua (30 m de largo)
 [ ] SM_ParkingLotSmall_Exteriores_A.blend        - Parqueo pequeno con lineas de espacios (25x30 m)
+[ ] SM_ParkingLotMedium_Exteriores_A.blend       - Parqueo mediano con lineas de espacios (45x55 m)
+[ ] SM_ParkingLotLarge_Exteriores_A.blend        - Parqueo grande con lineas de espacios (70x90 m)
 
 =====================================
 NOTAS SOBRE PROVISIONALES
@@ -387,12 +389,12 @@ NOTAS SOBRE PROVISIONALES
   SM_DiningSet_Soda_A (Generales, varias instancias) y la bodega
   reutiliza SM_StorageShelf_Mantenimiento_A, sin duplicar.
 
-- Calles y exteriores (NUEVO, 6 activos, seccion 11 del guion): el guion
+- Calles y exteriores (NUEVO, 8 activos, seccion 11 del guion): el guion
   no tiene un plano con posiciones exactas del campus, solo anchos, asi
   que se modelaron como segmentos rectos modulares repetibles (mismo
   criterio que el pavimento de la Plaza Central), listos para acomodarse
-  segun el layout final en Unreal. Los parqueos mediano (45x55 m) y
-  grande (70x90 m) quedan pendientes, no eran narrativamente urgentes.
+  segun el layout final en Unreal. Incluye los 3 tamanos de parqueo
+  (pequeno, mediano, grande).
 
 - Residencias y Rectoria/Torre (NUEVO, 7 activos, Capitulos 15 y 17):
   seguiste pidiendo que continuara. Nota importante: entre estos dos
@@ -714,7 +716,7 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 208 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 210 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
@@ -724,7 +726,7 @@ Total de .blend en este archivo: 208 (53 en [check] + 33 de Educacion/
   Derecho + 5 de mobiliario/equipo del Gimnasio + 8 de mobiliario/
   equipo de Residencias + 4 props del climax del Nucleo (Rectoria) + 3
   props de escenas diurnas "DIA" (memorial, mesa de radio, mesa de
-  investigacion, Centro Cultural) + 6 de calles y exteriores del campus
+  investigacion, Centro Cultural) + 8 de calles y exteriores del campus
   + 1 de mobiliario/equipo de la Soda independiente + 21 de Informatica/
   Artes/Auditorio Central/Historia/Derecho/Gimnasio
   (arquitectura) + 8 de Residencias/Rectoria (arquitectura) + 3 de Soda
