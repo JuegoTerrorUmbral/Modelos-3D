@@ -264,6 +264,9 @@ AUDITORIO CENTRAL (NUEVO, Capitulo 12)
 
 [ ] SM_SalaBlockout_AuditorioCentral_A.blend     - Blockout de la sala principal (30x32 m)
 [ ] SM_EscenarioBlockout_AuditorioCentral_A.blend - Blockout del escenario (18x12 m)
+[ ] SM_AuditoriumSeatRow_AuditorioCentral_A.blend - Fila de butacas de la Sala (6 asientos)
+[ ] SM_Podium_AuditorioCentral_A.blend            - Podio/atril del Escenario
+[ ] SM_DecisionSign_AuditorioCentral_A.blend      - Cartel de pie con panel en blanco
 
 =====================================
 HISTORIA (NUEVO, Capitulo 13)
@@ -661,16 +664,17 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 171 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 174 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
   mobiliario/equipo de Psicologia + 4 de mobiliario/equipo de
-  Informatica + 6 de mobiliario/equipo de Artes + 21 de Informatica/
-  Artes/Auditorio Central/Historia/Derecho/Gimnasio (arquitectura) + 8
-  de Residencias/Rectoria + 3 de Soda (edificio independiente) + 2 de
-  Centro Cultural y Memorial + 3 elementos nuevos dentro del Gimnasio
-  (cancha, piscina, graderias), todo pendiente de tu primera revision)
+  Informatica + 6 de mobiliario/equipo de Artes + 3 de mobiliario/
+  equipo de Auditorio Central + 21 de Informatica/Artes/Auditorio
+  Central/Historia/Derecho/Gimnasio (arquitectura) + 8 de Residencias/
+  Rectoria + 3 de Soda (edificio independiente) + 2 de Centro Cultural
+  y Memorial + 3 elementos nuevos dentro del Gimnasio (cancha, piscina,
+  graderias), todo pendiente de tu primera revision)
 Total de .blend provisionales dentro de esos 139 (revisables, con nota):  7
   (fuente central, fuente de Artes, fuente Residencial, escaleras,
   fachada, farola, foto del Expositor)
