@@ -237,6 +237,10 @@ INFORMATICA (NUEVO, Capitulo 10 -- abre la Noche 3)
 [ ] SM_LaboratoriosBlockout_Informatica_A.blend  - Blockout de laboratorios (12x16 m)
 [ ] SM_ServidoresBlockout_Informatica_A.blend    - Blockout de la sala de servidores (15x20 m)
 [ ] SM_MonitoreoBlockout_Informatica_A.blend     - Blockout de la sala de monitoreo (12x14 m)
+[ ] SM_ComputerDesk_Informatica_A.blend          - Escritorio de computadora con monitor, teclado y torre
+[ ] SM_ServerRack_Informatica_A.blend            - Rack de servidores con luces indicadoras
+[ ] SM_MonitorWall_Informatica_A.blend           - Muro de 6 monitores de vigilancia
+[ ] SM_SecurityCamera_Informatica_A.blend        - Camara de seguridad de techo
 
 =====================================
 ARTES (NUEVO, Capitulo 11)
@@ -651,12 +655,13 @@ NOTAS SOBRE PROVISIONALES
 RESUMEN
 =====================================
 
-Total de .blend en este archivo: 161 (53 en [check] + 33 de Educacion/
+Total de .blend en este archivo: 165 (53 en [check] + 33 de Educacion/
   Mantenimiento/Ingenieria (arquitectura + mobiliario) + 16 de Ciencias/
   Autobus/Medicina/Psicologia (arquitectura) + 10 de mobiliario/equipo
   de Ciencias + 8 de mobiliario/equipo de Medicina y del autobus + 4 de
-  mobiliario/equipo de Psicologia + 21 de Informatica/Artes/Auditorio
-  Central/Historia/Derecho/Gimnasio + 8 de Residencias/Rectoria + 3 de
+  mobiliario/equipo de Psicologia + 4 de mobiliario/equipo de
+  Informatica + 21 de Informatica/Artes/Auditorio Central/Historia/
+  Derecho/Gimnasio (arquitectura) + 8 de Residencias/Rectoria + 3 de
   Soda (edificio independiente) + 2 de Centro Cultural y Memorial + 3
   elementos nuevos dentro del Gimnasio (cancha, piscina, graderias),
   todo pendiente de tu primera revision)
