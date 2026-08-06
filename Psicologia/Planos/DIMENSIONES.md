@@ -59,9 +59,9 @@ Todas las medidas en **metros**.
 | N0 | ENTREVISTAS 1 | 5.00 | 9.00 | jugable |
 | N0 | ENTREVISTAS 2 | 5.00 | 9.00 | jugable |
 | N0 | ENTREVISTAS 3 | 5.00 | 9.00 | jugable |
-| N0 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N0 | CAMARA DE GESELL | 9.00 | 9.00 | jugable |
-| N0 | SALA DE OBSERVACION | 11.65 | 9.00 | jugable |
+| N0 | SALA DE OBSERVACION | 9.85 | 9.00 | jugable |
 | N0 | PASILLO SECUNDARIO  2.50 m | — | 2.50 | circulacion |
 | N0 | PERCEPCION | 14.00 | 9.80 | jugable |
 | N0 | ARCHIVO | 10.00 | 9.80 | jugable |
@@ -74,9 +74,9 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | LAB. DE CONDUCTA | 12.00 | 9.00 | jugable |
 | N1 | LAB. DE COGNICION | 12.00 | 9.00 | jugable |
-| N1 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N1 | BANOS | 8.00 | 9.00 | jugable |
-| N1 | DEPOSITO | 3.80 | 9.00 | no jugable |
+| N1 | DEPOSITO | 2.00 | 9.00 | no jugable |
 | N1 | PASILLO SECUNDARIO  2.50 m | — | 2.50 | circulacion |
 | N1 | SALA DE GRUPOS | 12.00 | 9.80 | jugable |
 | N1 | SALA DE TERAPIA 1 | 8.00 | 9.80 | jugable |
@@ -90,9 +90,9 @@ Todas las medidas en **metros**.
 | N2 | OFICINA 1 | 4.00 | 9.00 | jugable |
 | N2 | OFICINA 2 | 4.00 | 9.00 | jugable |
 | N2 | OFICINA 3 | 4.00 | 9.00 | jugable |
-| N2 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N2 | BANOS | 8.00 | 9.00 | jugable |
-| N2 | SECRETARIA | 15.65 | 9.00 | jugable |
+| N2 | SECRETARIA | 13.85 | 9.00 | jugable |
 | N2 | PASILLO SECUNDARIO  2.50 m | — | 2.50 | circulacion |
 | N2 | ARCHIVO CLINICO | 12.00 | 9.80 | no jugable |
 | N2 | SALA DE TESIS | 10.00 | 9.80 | jugable |

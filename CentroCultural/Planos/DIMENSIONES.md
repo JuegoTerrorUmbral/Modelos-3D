@@ -56,14 +56,14 @@ Todas las medidas en **metros**.
 | N0 | PASILLO  2.50 m | — | 2.50 | circulacion |
 | N0 | SALA DE INVESTIGACION | 12.00 | 8.60 | jugable |
 | N0 | SALA DE MEMORIA | 10.00 | 8.60 | jugable |
-| N0 | NUCLEO | 6.00 | 8.60 | nucleo |
+| N0 | NUCLEO | 7.60 | 8.60 | nucleo |
 | N1 | ARCHIVO DOCUMENTAL | 12.00 | 8.00 | jugable |
 | N1 | SALA DE CONSULTA | 8.00 | 8.00 | jugable |
 | N1 | BANOS | 9.10 | 8.00 | jugable |
 | N1 | PASILLO  2.50 m | — | 2.50 | circulacion |
 | N1 | TALLER DE MEMORIA | 12.00 | 8.60 | jugable |
 | N1 | OFICINA | 5.00 | 8.60 | jugable |
-| N1 | NUCLEO | 6.00 | 8.60 | nucleo |
+| N1 | NUCLEO | 7.60 | 8.60 | nucleo |
 
 ## 6. Conversión rápida a Unreal
 

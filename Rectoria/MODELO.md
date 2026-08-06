@@ -4,12 +4,12 @@ Envolvente arquitectonica generada desde `Planos/rectoria_planos.py`.
 
 | Nivel | Lamina | Cota | Altura | Envolvente | Cajas | Caras |
 |---|---|---:|---:|---:|---:|---:|
-| `S2` | SOTANO 2 | -9.00 | 4.50 | 30.00 × 24.00 | 41 | 246 |
-| `S1` | SOTANO 1 | -4.50 | 4.50 | 40.00 × 32.00 | 83 | 498 |
-| `N0` | PLANTA BAJA | +0.00 | 4.50 | 50.00 × 40.00 | 183 | 1098 |
-| `N1` | PISO 1 | +4.50 | 4.50 | 50.00 × 40.00 | 180 | 1080 |
-| `N2` | PISO 2 | +9.00 | 4.50 | 50.00 × 40.00 | 180 | 1080 |
-| `N3` | PISO 3 | +13.50 | 4.50 | 50.00 × 40.00 | 183 | 1098 |
+| `S2` | SOTANO 2 | -9.00 | 4.50 | 30.00 × 24.00 | 42 | 252 |
+| `S1` | SOTANO 1 | -4.50 | 4.50 | 40.00 × 32.00 | 57 | 342 |
+| `N0` | PLANTA BAJA | +0.00 | 4.50 | 50.00 × 40.00 | 181 | 1086 |
+| `N1` | PISO 1 | +4.50 | 4.50 | 50.00 × 40.00 | 184 | 1104 |
+| `N2` | PISO 2 | +9.00 | 4.50 | 50.00 × 40.00 | 181 | 1086 |
+| `N3` | PISO 3 | +13.50 | 4.50 | 50.00 × 40.00 | 184 | 1104 |
 | `NT` | CUBIERTA | +18.00 | 0.00 | 50.00 × 40.00 | 24 | 144 |
 
 Archivo: `SM_Building_Rectorate_A.blend` · un FBX por nivel (`SM_Building_Rectorate_<nivel>_A.fbx`).
@@ -51,13 +51,18 @@ el plano, cambia en el `.blend` sin tocar nada mas.
   no centrado en ella, para que la dimension exterior sea exactamente
   la de la Guia §17 y la cara interior caiga en I0 = 0.30 como usan los
   propios planos.
-- **Escaleras.** El plano fija donde esta la escalera y cuanto mide de
-  ancho, no el numero de contrahuellas. Manda la Guia §5: contrahuella
-  0.17 y huella 0.30. Con eso sale el numero de peldanos y la longitud
-  del tramo: si cabe recto en el cajon dibujado va recto, y si no se
-  pliega en dos tramos con descanso, que es lo que un cajon de 2.20 ×
-  6.90 m para 4.50 m de altura significa en un plano. Cada tramo queda
-  anotado abajo con su medida real.
+- **Escaleras.** Van en dos tramos con descanso, y el plano ya trae el
+  reparto exacto: el modelo no deduce nada, coloca los peldanos. El
+  cajon lo dimensiona la altura de piso con los valores de la Guia §5
+  (huella 0.30, contrahuella 0.17, descanso 2.20), no al reves; un
+  tramo recto para 4.50 m necesitaria 7.80 m de desarrollo y ningun
+  nucleo tiene ese fondo. Cada tramo queda anotado abajo con su medida
+  real.
+- **Sin escalera de servicio.** Una segunda escalera reglamentaria pide
+  3.20 m de ancho mas, que el nucleo no tiene. Antes se dibujaba en un
+  cajon de 1.70 × 3.40 m, donde solo cabia con 0.18 m de huella: eso no
+  es una escalera. La principal y los ascensores conectan todos los
+  niveles.
 - **Casa de maquinas.** El plano de techo la anota en sus notas pero
   solo la Biblioteca la dibuja; en el resto se deduce del nucleo del
   ultimo piso, con 0.60 m de margen.
@@ -102,12 +107,9 @@ pasan la comprobacion.
 
 - `S2` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
 - `S1` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
-- `S1` — ESC. SERV.: 26 contrahuellas de 0.173, huella 0.192, tramo de 0.80 m de ancho
-- `S1` — AVISO ESC. SERV.: huella comprimida a 0.192 m (la Guia pide 0.28-0.32): el cajon de 1.70 x 3.60 m es corto para 4.50 m de altura
-- `S1` — AVISO ESC. SERV.: tramos de 0.80 m de ancho (la Guia pide 1.50 en escalera secundaria): el cajon mide 1.70 m
 - `N0` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
 - `N1` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
 - `N2` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
 - `N3` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
-- `NT` — casa de maquinas 8.30 x 24.20 sobre el nucleo
+- `NT` — casa de maquinas 10.40 x 7.30 sobre el nucleo
 - `NT` — torre de 40.00 m: 10.00 x 10.00 m de +18.00 a +40.00 (fondo supuesto)

@@ -60,9 +60,9 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N0 | QUIMICA | 14.00 | 18.00 | jugable |
 | N0 | OPTICA | 12.00 | 18.00 | jugable |
-| N0 | NUCLEO | 9.00 | 18.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 18.00 | nucleo |
 | N0 | FISICA | 14.00 | 18.00 | jugable |
-| N0 | PREPARACION | 24.80 | 18.00 | jugable |
+| N0 | PREPARACION | 24.00 | 18.00 | jugable |
 | N0 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N0 | INVERNADERO | 25.00 | 18.00 | jugable |
 | N0 | HERBARIO | 10.00 | 18.00 | jugable |
@@ -76,9 +76,9 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N1 | AULA 1 | 12.00 | 16.00 | jugable |
 | N1 | AULA 2 | 12.00 | 16.00 | jugable |
-| N1 | NUCLEO | 9.00 | 16.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 16.00 | nucleo |
 | N1 | AULA 3 | 12.00 | 16.00 | jugable |
-| N1 | SALA DE COMPUTO | 28.80 | 16.00 | jugable |
+| N1 | SALA DE COMPUTO | 28.00 | 16.00 | jugable |
 | N1 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N1 | LAB. BIOLOGIA 1 | 20.00 | 18.30 | jugable |
 | N1 | LAB. BIOLOGIA 2 | 18.00 | 18.30 | jugable |
@@ -92,9 +92,9 @@ Todas las medidas en **metros**.
 | N2 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N2 | DEPARTAMENTO DE FISICA | 16.00 | 16.00 | jugable |
 | N2 | DEPARTAMENTO DE QUIMICA | 16.00 | 16.00 | jugable |
-| N2 | NUCLEO | 9.00 | 16.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 16.00 | nucleo |
 | N2 | DEPARTAMENTO DE BIOLOGIA | 16.00 | 16.00 | jugable |
-| N2 | SECRETARIA | 16.80 | 16.00 | jugable |
+| N2 | SECRETARIA | 16.00 | 16.00 | jugable |
 | N2 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N2 | OFICINA 1 | 4.00 | 18.30 | jugable |
 | N2 | OFICINA 2 | 4.00 | 18.30 | jugable |
@@ -112,9 +112,9 @@ Todas las medidas en **metros**.
 | N3 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N3 | AULA DE POSGRADO | 16.00 | 16.00 | jugable |
 | N3 | SALA DE TESIS | 14.00 | 16.00 | jugable |
-| N3 | NUCLEO | 9.00 | 16.00 | nucleo |
+| N3 | NUCLEO | 9.80 | 16.00 | nucleo |
 | N3 | SEMINARIO | 14.00 | 16.00 | jugable |
-| N3 | BIBLIOTECA CIENTIFICA | 20.80 | 16.00 | jugable |
+| N3 | BIBLIOTECA CIENTIFICA | 20.00 | 16.00 | jugable |
 | N3 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N3 | OBSERVATORIO | 18.00 | 18.30 | jugable |
 | N3 | LAB. DE POSGRADO | 18.00 | 18.30 | jugable |

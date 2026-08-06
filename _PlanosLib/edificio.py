@@ -17,7 +17,9 @@ Pasillo-> franja de circulacion; las salas vecinas abren su puerta hacia ella.
 
 import math
 
-from planos_lib import (Plano, DXF, JUGABLE, NO_JUGABLE, CIRCULACION, VERTICAL)
+from planos_lib import (Plano, DXF, JUGABLE, NO_JUGABLE, CIRCULACION, VERTICAL,
+                        ANC_PRINCIPAL, ASC_ANCHO, ASC_FONDO, OJO,
+                        ancho_nucleo, tramos)
 
 ME_DEF = 0.30
 MI_DEF = 0.15
@@ -53,10 +55,21 @@ def Pasillo(ancho, nombre=None):
 
 
 class Nucleo(Sala):
-    """Marca la posicion del nucleo de circulacion dentro de una franja."""
+    """Marca la posicion del nucleo de circulacion dentro de una franja.
 
-    def __init__(self, ancho=8.00, escalera=True, ascensores=2,
-                 servicio=True, nombre="NUCLEO"):
+    `ancho` es un MINIMO: si lo que el nucleo tiene que contener no cabe, se
+    ensancha. Una escalera principal de dos tramos de 2.20 m (cajon de 4.60) y
+    dos ascensores de 2.00 m en fila piden 9.80 m. Con los 8.00 m que se
+    declaraban antes la escalera salia de 0.18 m de huella, que no es una
+    escalera.
+
+    `servicio` ya no dibuja nada: una escalera de servicio reglamentaria pide
+    otros 3.20 m de ancho que ningun nucleo del campus tiene.
+    """
+
+    def __init__(self, ancho=0.0, escalera=True, ascensores=2,
+                 servicio=False, nombre="NUCLEO"):
+        ancho = max(ancho or 0.0, ancho_nucleo(ascensores if escalera else 0))
         Sala.__init__(self, nombre, ancho, uso="vertical")
         self.escalera = escalera
         self.ascensores = ascensores
@@ -320,21 +333,32 @@ class Edificio(object):
             x += mi / 2.0
 
     def _nucleo(self, p, n, x, y, a, alto, mi):
+        """Escalera principal de dos tramos + banco de ascensores.
+
+        El cajon de la escalera lo dimensiona la altura de piso, no al reves:
+        0.30 de huella y 0.17 de contrahuella (Guia sec. 5) obligan a dos
+        tramos con descanso, porque un tramo recto para 4.50 m necesita 7.80 m
+        de desarrollo y ningun nucleo tiene ese fondo.
+
+        Reparto: escalera al oeste contra el muro norte, ascensores en fila al
+        este, y el vestibulo delante de los ascensores en forma de L, que es
+        por donde se entra desde el pasillo sur.
+        """
         p.sala(x, y, a, alto, "", uso="vertical")
-        cx = x + 0.3
+        _, n1, n2, _, fondo, desc = tramos(self.h_piso, alto - 0.60)
+        ew = 2 * ANC_PRINCIPAL + OJO
+        ey = y + alto - 0.30 - fondo
+
         if n.escalera:
-            anc = min(2.20, a * 0.32)
-            p.escalera(cx, y + 0.3, anc, alto - 0.6, sube="n",
-                       etiqueta="ESC. PRINCIPAL 2.20")
-            cx += anc + 0.5
+            p.escalera_doble(x + 0.30, ey, ew, fondo, ANC_PRINCIPAL, desc,
+                             n1, n2, sube="n",
+                             etiqueta="ESC. PRINCIPAL %.2f" % ANC_PRINCIPAL)
+        cx = x + 0.30 + ew + 0.40
         for i in range(n.ascensores):
-            p.ascensor(cx, y + alto * 0.42, 2.10, min(3.10, alto * 0.5),
+            p.ascensor(cx, y + alto - 0.30 - ASC_FONDO, ASC_ANCHO, ASC_FONDO,
                        "ASC %d" % (i + 1))
-            cx += 2.30
-        if n.servicio and (x + a - cx) > 1.9:
-            p.escalera(cx, y + 0.4, 1.70, min(3.60, alto * 0.42), sube="s",
-                       etiqueta="ESC. SERV.")
-        p.texto("textos", x + a / 2.0, y + alto - 1.3, n.nombre, size=2.1,
+            cx += ASC_ANCHO + OJO
+        p.texto("textos", x + a / 2.0, y + 0.9, n.nombre, size=2.1,
                 weight="700", fill="#2b5f8f")
 
     def _puertas(self, p, bandas, I0, I1, mi):

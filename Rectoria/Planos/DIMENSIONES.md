@@ -73,8 +73,8 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N0 | SALON DE ACTOS | 20.00 | 25.10 | jugable |
 | N0 | SALA DE PROTOCOLO | 10.00 | 25.10 | jugable |
-| N0 | NUCLEO | 8.00 | 25.10 | nucleo |
-| N0 | CUARTO TECNICO | 10.95 | 25.10 | no jugable |
+| N0 | NUCLEO | 9.80 | 25.10 | nucleo |
+| N0 | CUARTO TECNICO | 9.15 | 25.10 | no jugable |
 | N1 | REGISTRO | 14.00 | 12.00 | jugable |
 | N1 | TESORERIA | 12.00 | 12.00 | jugable |
 | N1 | RECURSOS HUMANOS | 12.00 | 12.00 | jugable |
@@ -82,8 +82,8 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | VACIO SOBRE EL SALON | 20.00 | 23.60 | no jugable |
 | N1 | CONTABILIDAD | 12.00 | 23.60 | jugable |
-| N1 | NUCLEO | 8.00 | 23.60 | nucleo |
-| N1 | ARCHIVO | 8.95 | 23.60 | no jugable |
+| N1 | NUCLEO | 9.80 | 23.60 | nucleo |
+| N1 | ARCHIVO | 7.15 | 23.60 | no jugable |
 | N2 | VICERRECTORIA ACADEMICA | 14.00 | 12.00 | jugable |
 | N2 | VICERRECTORIA DE INVESTIGACION | 14.00 | 12.00 | jugable |
 | N2 | SECRETARIA | 10.00 | 12.00 | jugable |
@@ -91,8 +91,8 @@ Todas las medidas en **metros**.
 | N2 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N2 | SALA DE CONSEJO UNIVERSITARIO | 20.00 | 23.60 | jugable |
 | N2 | ANTESALA | 8.00 | 23.60 | jugable |
-| N2 | NUCLEO | 8.00 | 23.60 | nucleo |
-| N2 | ARCHIVO DE CONSEJO | 12.95 | 23.60 | no jugable |
+| N2 | NUCLEO | 9.80 | 23.60 | nucleo |
+| N2 | ARCHIVO DE CONSEJO | 11.15 | 23.60 | no jugable |
 | N3 | DESPACHO DEL RECTOR | 16.00 | 12.00 | jugable |
 | N3 | SALA DE JUNTAS | 14.00 | 12.00 | jugable |
 | N3 | SECRETARIA GENERAL | 10.00 | 12.00 | jugable |
@@ -100,8 +100,8 @@ Todas las medidas en **metros**.
 | N3 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N3 | SALA DE PROTECCION | 14.00 | 23.60 | jugable |
 | N3 | SALA DE CONTROL | 12.00 | 23.60 | jugable |
-| N3 | NUCLEO | 8.00 | 23.60 | nucleo |
-| N3 | CUARTO DE EQUIPOS | 14.95 | 23.60 | no jugable |
+| N3 | NUCLEO | 9.80 | 23.60 | nucleo |
+| N3 | CUARTO DE EQUIPOS | 13.15 | 23.60 | no jugable |
 
 ## 6. Conversión rápida a Unreal
 

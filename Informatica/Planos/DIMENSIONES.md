@@ -69,9 +69,9 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N0 | LABORATORIO 1 | 12.00 | 16.00 | jugable |
 | N0 | LABORATORIO 2 | 12.00 | 16.00 | jugable |
-| N0 | NUCLEO | 8.00 | 16.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 16.00 | nucleo |
 | N0 | LABORATORIO 3 | 12.00 | 16.00 | jugable |
-| N0 | SOPORTE TECNICO | 9.80 | 16.00 | jugable |
+| N0 | SOPORTE TECNICO | 8.00 | 16.00 | jugable |
 | N0 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N0 | AULA 1 | 12.00 | 6.80 | jugable |
 | N0 | AULA 2 | 12.00 | 6.80 | jugable |
@@ -84,9 +84,9 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | LABORATORIO 4 | 12.00 | 16.00 | jugable |
 | N1 | LABORATORIO 5 | 12.00 | 16.00 | jugable |
-| N1 | NUCLEO | 8.00 | 16.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 16.00 | nucleo |
 | N1 | LABORATORIO 6 | 12.00 | 16.00 | jugable |
-| N1 | SALA DE PROFESORES | 9.80 | 16.00 | jugable |
+| N1 | SALA DE PROFESORES | 8.00 | 16.00 | jugable |
 | N1 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N1 | AULA 3 | 12.00 | 6.80 | jugable |
 | N1 | AULA 4 | 12.00 | 6.80 | jugable |
@@ -99,9 +99,9 @@ Todas las medidas en **metros**.
 | N2 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N2 | DEPARTAMENTO A | 12.00 | 12.00 | jugable |
 | N2 | DEPARTAMENTO B | 12.00 | 12.00 | jugable |
-| N2 | NUCLEO | 8.00 | 12.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 12.00 | nucleo |
 | N2 | SECRETARIA | 8.00 | 12.00 | jugable |
-| N2 | SALA DE REUNIONES | 13.80 | 12.00 | jugable |
+| N2 | SALA DE REUNIONES | 12.00 | 12.00 | jugable |
 | N2 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N2 | OFICINA 1 | 4.00 | 6.80 | jugable |
 | N2 | OFICINA 2 | 4.00 | 6.80 | jugable |
@@ -116,9 +116,9 @@ Todas las medidas en **metros**.
 | N3 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N3 | AULA DE POSGRADO | 14.00 | 12.00 | jugable |
 | N3 | SALA DE TESIS | 12.00 | 12.00 | jugable |
-| N3 | NUCLEO | 8.00 | 12.00 | nucleo |
+| N3 | NUCLEO | 9.80 | 12.00 | nucleo |
 | N3 | BANOS | 8.00 | 12.00 | jugable |
-| N3 | BIBLIOTECA TECNICA | 11.80 | 12.00 | jugable |
+| N3 | BIBLIOTECA TECNICA | 10.00 | 12.00 | jugable |
 | N3 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N3 | SALA DE SEMINARIOS | 16.00 | 8.80 | jugable |
 | N3 | LAB. DE POSGRADO | 16.00 | 8.80 | jugable |

@@ -156,67 +156,50 @@ def cortar(m, aberturas, z0, alto, cajas, mat):
 
 
 def escalones(e, z0, alto, cajas, mat):
-    """Resuelve la escalera dentro del cajon que dibuja el plano.
+    """Construye la escalera de dos tramos que define el plano.
 
-    El plano fija DONDE esta la escalera y cuanto mide de ancho; no fija el
-    numero de contrahuellas. Manda la Guia sec. 5: contrahuella 0.17 y huella
-    0.30. Con eso sale el numero de peldanos, y de ahi la longitud del tramo:
-
-      - si el tramo recto cabe en el cajon, va recto;
-      - si no cabe, se pliega en dos tramos con descanso al fondo, que es lo
-        que un cajon de 2.20 x 6.90 para 4.50 m de altura significa en un
-        plano de arquitectura.
+    El plano ya trae el reparto exacto (n1, n2, ancho de tramo, ojo y
+    descanso), asi que aqui no se deduce nada: se colocan los peldanos.
+    Cada peldano es un bloque macizo desde el suelo inferior hasta su huella,
+    que es como se modela una escalera de obra.
 
     Devuelve (n, huella, contrahuella, ancho de tramo, avisos).
     """
     x, y, w, h = e["x"], e["y"], e["w"], e["h"]
-    n = max(2, int(round(alto / 0.17)))
+    anc, ojo, desc = e["anc"], e["ojo"], e["descanso"]
+    n1, n2 = e["n1"], e["n2"]
+    n = n1 + n2
     contra = alto / float(n)
+    run = h - desc
+    huella = run / float(n1)
     base = z0
     avisos = []
-
-    def bloque(u0, u1, v0, v1, za, zb):
-        """u = eje transversal (x), v = eje del recorrido (y)."""
-        if e["hacia"] > 0:
-            cajas.append((x + u0, y + v0, za, x + u1, y + v1, zb, mat))
-        else:
-            cajas.append((x + u0, y + h - v1, za, x + u1, y + h - v0, zb, mat))
-
-    if n * HUELLA <= h + 1e-6:                       # ---- tramo recto ----
-        for i in range(n):
-            bloque(0.0, w, i * HUELLA, (i + 1) * HUELLA,
-                   base, base + (i + 1) * contra)
-        return n, HUELLA, contra, w, avisos
-
-    # ---- dos tramos con descanso ----
-    n1 = n // 2
-    n2 = n - n1
-    fw = (w - 0.10) / 2.0
-    huella = HUELLA
-    desc = h - n1 * huella
-    if desc < 1.10:
-        desc = max(1.10, fw)
-        huella = (h - desc) / float(n1)
+    if not (0.155 <= contra <= 0.185):
+        avisos.append("contrahuella de %.3f m (la Guia pide 0.16-0.18) para "
+                      "%.2f m de altura en %d peldanos" % (contra, alto, n))
     if huella < 0.28:
         avisos.append("huella comprimida a %.3f m (la Guia pide 0.28-0.32): "
-                      "el cajon de %.2f x %.2f m es corto para %.2f m de "
-                      "altura" % (huella, w, h, alto))
-    if fw < 1.00:
-        avisos.append("tramos de %.2f m de ancho (la Guia pide 1.50 en "
-                      "escalera secundaria): el cajon mide %.2f m"
-                      % (fw, w))
+                      "el cajon de %.2f x %.2f m se queda corto"
+                      % (huella, w, h))
+    if anc < 1.50:
+        avisos.append("tramos de %.2f m de ancho (la Guia pide 1.50 minimo)"
+                      % anc)
 
-    z = base
-    for i in range(n1):                              # sube
-        bloque(0.0, fw, i * huella, (i + 1) * huella, base, z + contra)
-        z += contra
-    v0 = n1 * huella
-    bloque(0.0, w, v0, v0 + desc, z - LOSA, z)       # descanso
-    for i in range(n2):                              # vuelve
-        v = v0 + desc - (i + 1) * huella
-        bloque(w - fw, w, max(0.0, v), v + huella, base, z + contra)
-        z += contra
-    return n, huella, contra, fw, avisos
+    def bloque(u0, u1, v0, v1, zb):
+        if e["hacia"] > 0:
+            cajas.append((x + u0, y + v0, base, x + u1, y + v1, zb, mat))
+        else:
+            cajas.append((x + u0, y + h - v1, base, x + u1, y + h - v0, zb,
+                          mat))
+
+    for i in range(n1):                                   # tramo de subida
+        bloque(0.0, anc, i * huella, (i + 1) * huella,
+               base + (i + 1) * contra)
+    bloque(0.0, w, run, h, base + n1 * contra)            # descanso
+    for j in range(n2):                                   # tramo de vuelta
+        bloque(anc + ojo, w, run - (j + 1) * huella, run - j * huella,
+               base + (n1 + j + 1) * contra)
+    return n, huella, contra, anc, avisos
 
 
 def casa_maquinas(s, z0, cajas, alto=2.60, t=0.20):
@@ -275,8 +258,11 @@ def leer(reg):
             d = dict(orient=r["orient"], u0=u0, u1=u0 + largo, c=c,
                      zb=zb, zt=zt, clase=t)
             (puertas if t == "puerta" else ventanas).append(d)
-        elif t == "escalera":
+        elif t == "escalera2":
             escaleras.append(dict(x=r["x"], y=r["y"], w=r["w"], h=r["h"],
+                                  anc=r["anc"], ojo=r["ojo"],
+                                  descanso=r["descanso"], n1=r["n1"],
+                                  n2=r["n2"],
                                   hacia=1 if r["sube"] == "n" else -1,
                                   etiqueta=r["etiqueta"]))
         elif t == "ascensor":

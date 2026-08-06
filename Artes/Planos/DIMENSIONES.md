@@ -67,9 +67,9 @@ Todas las medidas en **metros**.
 | N0 | CARGA Y DESCARGA | 33.10 | 12.00 | no jugable |
 | N1 | ESCULTURA | 15.00 | 18.00 | jugable |
 | N1 | PINTURA | 14.00 | 18.00 | jugable |
-| N1 | NUCLEO | 8.00 | 18.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 18.00 | nucleo |
 | N1 | GRABADO | 12.00 | 18.00 | jugable |
-| N1 | BANOS | 9.80 | 18.00 | jugable |
+| N1 | BANOS | 8.00 | 18.00 | jugable |
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | VACIO SOBRE EL TEATRO | 30.00 | 22.60 | no jugable |
 | N1 | CABINA DE ILUMINACION | 10.00 | 22.60 | jugable |
@@ -77,9 +77,9 @@ Todas las medidas en **metros**.
 | N1 | DEPOSITO | 10.95 | 22.60 | no jugable |
 | N2 | SALA DE EXPOSICIONES | 20.00 | 14.00 | jugable |
 | N2 | AULA DE HISTORIA DEL ARTE | 12.00 | 14.00 | jugable |
-| N2 | NUCLEO | 8.00 | 14.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 14.00 | nucleo |
 | N2 | AULA DE DIBUJO | 12.00 | 14.00 | jugable |
-| N2 | BANOS | 6.80 | 14.00 | jugable |
+| N2 | BANOS | 5.00 | 14.00 | jugable |
 | N2 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N2 | DIRECCION | 12.00 | 26.60 | jugable |
 | N2 | SALA DE JUNTAS | 10.00 | 26.60 | jugable |

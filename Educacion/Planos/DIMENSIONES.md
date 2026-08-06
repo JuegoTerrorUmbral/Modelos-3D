@@ -60,9 +60,9 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N0 | AULA 3 | 8.00 | 9.00 | jugable |
 | N0 | AULA 4 | 8.00 | 9.00 | jugable |
-| N0 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N0 | LABORATORIO PEDAGOGICO | 10.00 | 9.00 | jugable |
-| N0 | DEPOSITO | 14.80 | 9.00 | no jugable |
+| N0 | DEPOSITO | 13.00 | 9.00 | no jugable |
 | N0 | PASILLO PARANORMAL  2.20 m | — | 2.20 | circulacion |
 | N0 | ARCHIVO | 8.00 | 10.10 | jugable |
 | N0 | AULA 5 | 8.00 | 10.10 | jugable |
@@ -77,9 +77,9 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | AULA 11 | 8.00 | 9.00 | jugable |
 | N1 | AULA 12 | 8.00 | 9.00 | jugable |
-| N1 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N1 | BANOS | 8.00 | 9.00 | jugable |
-| N1 | AULA 13 | 16.80 | 9.00 | jugable |
+| N1 | AULA 13 | 15.00 | 9.00 | jugable |
 | N1 | PASILLO PARANORMAL  2.20 m | — | 2.20 | circulacion |
 | N1 | AULA 14 | 8.00 | 10.10 | jugable |
 | N1 | AULA 15 | 8.00 | 10.10 | jugable |
@@ -94,9 +94,9 @@ Todas las medidas en **metros**.
 | N2 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N2 | DEPARTAMENTO A | 10.00 | 9.00 | jugable |
 | N2 | DEPARTAMENTO B | 8.00 | 9.00 | jugable |
-| N2 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N2 | BANOS | 8.00 | 9.00 | jugable |
-| N2 | SECRETARIA | 14.80 | 9.00 | jugable |
+| N2 | SECRETARIA | 13.00 | 9.00 | jugable |
 | N2 | PASILLO PARANORMAL  2.20 m | — | 2.20 | circulacion |
 | N2 | OFICINA 1 | 4.00 | 10.10 | jugable |
 | N2 | OFICINA 2 | 4.00 | 10.10 | jugable |
@@ -111,9 +111,9 @@ Todas las medidas en **metros**.
 | N3 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N3 | ADMINISTRACION | 12.00 | 9.00 | jugable |
 | N3 | CONTABILIDAD | 8.00 | 9.00 | jugable |
-| N3 | NUCLEO | 8.00 | 9.00 | nucleo |
+| N3 | NUCLEO | 9.80 | 9.00 | nucleo |
 | N3 | BANOS | 8.00 | 9.00 | jugable |
-| N3 | ESPERA | 12.80 | 9.00 | jugable |
+| N3 | ESPERA | 11.00 | 9.00 | jugable |
 | N3 | PASILLO PARANORMAL  2.20 m | — | 2.20 | circulacion |
 | N3 | BIBLIOTECA DE FACULTAD | 14.00 | 10.10 | jugable |
 | N3 | SALA DE COMPUTO | 10.00 | 10.10 | jugable |

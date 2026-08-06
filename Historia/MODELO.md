@@ -4,9 +4,9 @@ Envolvente arquitectonica generada desde `Planos/historia_planos.py`.
 
 | Nivel | Lamina | Cota | Altura | Envolvente | Cajas | Caras |
 |---|---|---:|---:|---:|---:|---:|
-| `N0` | PLANTA BAJA | +0.00 | 4.50 | 50.00 × 40.00 | 193 | 1158 |
-| `N1` | PISO 1 | +4.50 | 4.50 | 50.00 × 40.00 | 186 | 1116 |
-| `N2` | PISO 2 | +9.00 | 4.50 | 50.00 × 40.00 | 199 | 1194 |
+| `N0` | PLANTA BAJA | +0.00 | 4.50 | 50.00 × 40.00 | 194 | 1164 |
+| `N1` | PISO 1 | +4.50 | 4.50 | 50.00 × 40.00 | 187 | 1122 |
+| `N2` | PISO 2 | +9.00 | 4.50 | 50.00 × 40.00 | 200 | 1200 |
 | `NT` | CUBIERTA | +13.50 | 0.00 | 50.00 × 40.00 | 15 | 90 |
 
 Archivo: `SM_Building_History_A.blend` · un FBX por nivel (`SM_Building_History_<nivel>_A.fbx`).
@@ -48,13 +48,18 @@ el plano, cambia en el `.blend` sin tocar nada mas.
   no centrado en ella, para que la dimension exterior sea exactamente
   la de la Guia §17 y la cara interior caiga en I0 = 0.30 como usan los
   propios planos.
-- **Escaleras.** El plano fija donde esta la escalera y cuanto mide de
-  ancho, no el numero de contrahuellas. Manda la Guia §5: contrahuella
-  0.17 y huella 0.30. Con eso sale el numero de peldanos y la longitud
-  del tramo: si cabe recto en el cajon dibujado va recto, y si no se
-  pliega en dos tramos con descanso, que es lo que un cajon de 2.20 ×
-  6.90 m para 4.50 m de altura significa en un plano. Cada tramo queda
-  anotado abajo con su medida real.
+- **Escaleras.** Van en dos tramos con descanso, y el plano ya trae el
+  reparto exacto: el modelo no deduce nada, coloca los peldanos. El
+  cajon lo dimensiona la altura de piso con los valores de la Guia §5
+  (huella 0.30, contrahuella 0.17, descanso 2.20), no al reves; un
+  tramo recto para 4.50 m necesitaria 7.80 m de desarrollo y ningun
+  nucleo tiene ese fondo. Cada tramo queda anotado abajo con su medida
+  real.
+- **Sin escalera de servicio.** Una segunda escalera reglamentaria pide
+  3.20 m de ancho mas, que el nucleo no tiene. Antes se dibujaba en un
+  cajon de 1.70 × 3.40 m, donde solo cabia con 0.18 m de huella: eso no
+  es una escalera. La principal y los ascensores conectan todos los
+  niveles.
 - **Casa de maquinas.** El plano de techo la anota en sus notas pero
   solo la Biblioteca la dibuja; en el resto se deduce del nucleo del
   ultimo piso, con 0.60 m de margen.
@@ -100,4 +105,4 @@ pasan la comprobacion.
 - `N0` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
 - `N1` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
 - `N2` — ESC. PRINCIPAL 2.20: 26 contrahuellas de 0.173, huella 0.300, tramo de 2.20 m de ancho
-- `NT` — casa de maquinas 8.30 x 12.60 sobre el nucleo
+- `NT` — casa de maquinas 10.40 x 7.30 sobre el nucleo

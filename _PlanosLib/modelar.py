@@ -174,6 +174,10 @@ def verificar(informe):
     for r in informe:
         z, geo = r["z"], r["geom"]
         for s in r["salas"]:
+            if s["nombre"] and min(s["w"], s["h"]) < 1.50:
+                fallos.append("%s: la sala '%s' queda en %.2f x %.2f m; algo "
+                              "la ha aplastado" % (r["clave"], s["nombre"],
+                                                   s["w"], s["h"]))
             if not s["nombre"] or not s["jugable"] or s["uso"]:
                 continue
             c = (s["x"] + s["w"] / 2.0, s["y"] + s["h"] / 2.0, z + 1.60)
@@ -305,13 +309,18 @@ def documentar(carpeta, cod, archivo, resultado):
     A("  no centrado en ella, para que la dimension exterior sea exactamente")
     A("  la de la Guia §17 y la cara interior caiga en I0 = 0.30 como usan los")
     A("  propios planos.")
-    A("- **Escaleras.** El plano fija donde esta la escalera y cuanto mide de")
-    A("  ancho, no el numero de contrahuellas. Manda la Guia §5: contrahuella")
-    A("  0.17 y huella 0.30. Con eso sale el numero de peldanos y la longitud")
-    A("  del tramo: si cabe recto en el cajon dibujado va recto, y si no se")
-    A("  pliega en dos tramos con descanso, que es lo que un cajon de 2.20 ×")
-    A("  6.90 m para 4.50 m de altura significa en un plano. Cada tramo queda")
-    A("  anotado abajo con su medida real.")
+    A("- **Escaleras.** Van en dos tramos con descanso, y el plano ya trae el")
+    A("  reparto exacto: el modelo no deduce nada, coloca los peldanos. El")
+    A("  cajon lo dimensiona la altura de piso con los valores de la Guia §5")
+    A("  (huella 0.30, contrahuella 0.17, descanso 2.20), no al reves; un")
+    A("  tramo recto para 4.50 m necesitaria 7.80 m de desarrollo y ningun")
+    A("  nucleo tiene ese fondo. Cada tramo queda anotado abajo con su medida")
+    A("  real.")
+    A("- **Sin escalera de servicio.** Una segunda escalera reglamentaria pide")
+    A("  3.20 m de ancho mas, que el nucleo no tiene. Antes se dibujaba en un")
+    A("  cajon de 1.70 × 3.40 m, donde solo cabia con 0.18 m de huella: eso no")
+    A("  es una escalera. La principal y los ascensores conectan todos los")
+    A("  niveles.")
     A("- **Casa de maquinas.** El plano de techo la anota en sus notas pero")
     A("  solo la Biblioteca la dibuja; en el resto se deduce del nucleo del")
     A("  ultimo piso, con 0.60 m de margen.")

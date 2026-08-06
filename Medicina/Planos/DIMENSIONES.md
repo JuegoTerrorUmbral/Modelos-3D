@@ -73,9 +73,9 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N0 | AUDITORIO | 22.00 | 33.10 | jugable |
 | N0 | VESTIBULO DE AUDITORIO | 10.00 | 33.10 | jugable |
-| N0 | NUCLEO | 9.00 | 33.10 | nucleo |
+| N0 | NUCLEO | 9.80 | 33.10 | nucleo |
 | N0 | SALA DE CONFERENCIAS | 16.00 | 33.10 | jugable |
-| N0 | DEPOSITO | 16.80 | 33.10 | no jugable |
+| N0 | DEPOSITO | 16.00 | 33.10 | no jugable |
 | N1 | LABORATORIO 1 | 12.00 | 16.00 | jugable |
 | N1 | LABORATORIO 2 | 12.00 | 16.00 | jugable |
 | N1 | LABORATORIO 3 | 12.00 | 16.00 | jugable |
@@ -84,9 +84,9 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N1 | AULA 1 | 14.00 | 29.10 | jugable |
 | N1 | AULA 2 | 14.00 | 29.10 | jugable |
-| N1 | NUCLEO | 9.00 | 29.10 | nucleo |
+| N1 | NUCLEO | 9.80 | 29.10 | nucleo |
 | N1 | BANOS | 12.00 | 29.10 | jugable |
-| N1 | SALA DE ESTUDIO | 24.80 | 29.10 | jugable |
+| N1 | SALA DE ESTUDIO | 24.00 | 29.10 | jugable |
 | N2 | SIMULACION 1 | 10.00 | 12.00 | jugable |
 | N2 | SIMULACION 2 | 10.00 | 12.00 | jugable |
 | N2 | SIMULACION 3 | 10.00 | 12.00 | jugable |
@@ -96,14 +96,14 @@ Todas las medidas en **metros**.
 | N2 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N2 | SALA DE HABILIDADES | 20.00 | 33.10 | jugable |
 | N2 | SALA DE DEBRIEFING | 14.00 | 33.10 | jugable |
-| N2 | NUCLEO | 9.00 | 33.10 | nucleo |
+| N2 | NUCLEO | 9.80 | 33.10 | nucleo |
 | N2 | ALMACEN CLINICO | 12.00 | 33.10 | no jugable |
-| N2 | SALA DE PROFESORES | 18.80 | 33.10 | jugable |
+| N2 | SALA DE PROFESORES | 18.00 | 33.10 | jugable |
 | N3 | BIBLIOTECA DE FACULTAD | 22.00 | 25.00 | jugable |
 | N3 | HEMEROTECA MEDICA | 14.00 | 25.00 | jugable |
-| N3 | NUCLEO | 9.00 | 25.00 | nucleo |
+| N3 | NUCLEO | 9.80 | 25.00 | nucleo |
 | N3 | SALA DE LECTURA | 16.00 | 25.00 | jugable |
-| N3 | BANOS | 12.80 | 25.00 | jugable |
+| N3 | BANOS | 12.00 | 25.00 | jugable |
 | N3 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N3 | SALA DE COMPUTO | 16.00 | 20.10 | jugable |
 | N3 | CUBICULOS DE ESTUDIO | 16.00 | 20.10 | jugable |
@@ -119,10 +119,10 @@ Todas las medidas en **metros**.
 | N4 | OFICINA 2 | 4.00 | 33.10 | jugable |
 | N4 | OFICINA 3 | 4.00 | 33.10 | jugable |
 | N4 | OFICINA 4 | 4.00 | 33.10 | jugable |
-| N4 | NUCLEO | 9.00 | 33.10 | nucleo |
+| N4 | NUCLEO | 9.80 | 33.10 | nucleo |
 | N4 | LAB. DE INVESTIGACION | 18.00 | 33.10 | jugable |
 | N4 | SALA DE TESIS | 14.00 | 33.10 | jugable |
-| N4 | CUARTO DE EQUIPOS | 16.35 | 33.10 | no jugable |
+| N4 | CUARTO DE EQUIPOS | 15.55 | 33.10 | no jugable |
 
 ## 6. Conversión rápida a Unreal
 

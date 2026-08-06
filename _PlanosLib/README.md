@@ -82,6 +82,21 @@ python documentar.py
 blender --background --python modelar.py -- todos
 ```
 
+## Núcleo de circulación vertical
+
+Mide **9.80 × (fondo de la crujía)** y no es un número redondo por gusto: es lo
+que suman una escalera principal de dos tramos de 2.20 m (cajón de 4.60 m) y
+dos ascensores de 2.00 m en fila.
+
+La escalera va en **dos tramos con descanso** porque un tramo recto para 4.50 m
+de altura de piso necesita 7.80 m de desarrollo y ninguna crujía del campus
+tiene ese fondo. El cajón se dimensiona desde la altura de piso con los valores
+de la Guía §5 —huella 0.30, contrahuella 0.17, descanso 2.20— y no al revés.
+
+No hay escalera de servicio: una segunda escalera reglamentaria pediría 3.20 m
+más de ancho. Antes se dibujaba en un cajón de 1.70 × 3.40 m, donde solo cabía
+con 0.18 m de huella.
+
 ## Convención importante
 
 El **ancho** de cada sala es su medida oficial cuando la documentación la da.

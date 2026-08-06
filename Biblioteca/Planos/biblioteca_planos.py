@@ -17,10 +17,12 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.abspath(os.path.join(AQUI, "..", "..", "_PlanosLib")))
 
 from planos_lib import (Plano, DXF, JUGABLE, NO_JUGABLE, CIRCULACION, VERTICAL,
-                        COTA)
+                        COTA, ANC_PRINCIPAL, ANC_SECUNDARIA, ASC_ANCHO,
+                        ASC_FONDO, OJO, ancho_nucleo, tramos)
 
 PROYECTO = "PROYECTO MEMORIA  ·  Planos de diseno"
 EDIFICIO = "BIBLIOTECA CENTRAL"
+TINTA_ESC = "#666666"
 
 W, H = 55.00, 45.00          # envolvente exterior
 ME, MI = 0.30, 0.15          # espesor de muro exterior / interior
@@ -59,29 +61,54 @@ def marco(nivel, titulo, cota_nivel, notas, w=W, h=H, ejes=True, ox=0.0, oy=0.0)
     return p
 
 
-def nucleo(p, con_servicio=True):
+def nucleo(p, con_servicio=False):
     """Nucleo de circulacion vertical, identico en las 4 plantas sobre rasante.
 
-    Escalera principal 2.20 m de ancho (Guia sec. 5), dos ascensores y una
-    escalera de servicio. Ocupa los ejes 5-6 / C-D.
+    Escalera principal de dos tramos de 2.20 m (Guia sec. 5) y dos ascensores
+    en fila. Ocupa los ejes 5-6 / C-D.
+
+    Un tramo recto para 4.50 m de altura necesita 7.80 m de desarrollo y el
+    nucleo tiene 7.50 m de fondo, de ahi los dos tramos: 13 + 13
+    contrahuellas de 0.173 m, huella 0.30 y descanso de 2.20 m.
+    La escalera de servicio se retiro: reglamentaria necesitaria 3.20 m mas
+    de ancho, que este nucleo no tiene.
     """
-    p.sala(24.00, 18.80, 8.00, 7.50, "", uso="vertical")
-    p.escalera(24.30, 19.10, 2.20, 6.90, sube="n", etiqueta="ESC. PRINCIPAL 2.20")
-    p.muro_v(18.80, 26.30, 26.80, MI)
-    p.ascensor(27.15, 23.00, 2.20, 3.10, "ASC 1")
-    p.ascensor(29.55, 23.00, 2.20, 3.10, "ASC 2")
-    if con_servicio:
-        p.escalera(29.00, 19.10, 1.70, 3.40, sube="s", etiqueta="ESC. SERV.")
-    p.muro_h(24.00, 32.00, 18.80, MI)
-    p.muro_h(24.00, 32.00, 26.30, MI)
-    p.muro_v(18.80, 26.30, 24.00, MI)
-    p.muro_v(18.80, 26.30, 32.00, MI)
-    p.puerta(25.20, 18.80, 1.20, "h", "ni")          # a pasillo sur
-    p.puerta(29.00, 26.30, 1.20, "h", "si")          # a pasillo norte
-    p.texto("textos", 28.00, 27.60, "NUCLEO DE CIRCULACION VERTICAL", size=2.3,
-            weight="700", fill="#2b5f8f")
-    p.texto("textos", 27.60, 21.60, "vestibulo", size=2.0, fill="#5a5a5a")
-    p.texto("textos", 27.60, 20.70, "de ascensores", size=2.0, fill="#5a5a5a")
+    X0, X1 = 23.80, 23.80 + ancho_nucleo(2)       # 23.80 .. 33.60
+    Y0, Y1 = 18.80, 26.30
+    _, N1, N2, _, FONDO, DESC = tramos(H_PISO, Y1 - Y0 - 0.60)
+    EW = 2 * ANC_PRINCIPAL + OJO                  # 4.60
+    p.sala(X0, Y0, X1 - X0, Y1 - Y0, "", uso="vertical")
+    p.escalera_doble(X0 + 0.30, Y1 - 0.30 - FONDO, EW, FONDO, ANC_PRINCIPAL,
+                     DESC, N1, N2, sube="n", etiqueta="ESC. PRINCIPAL 2.20")
+    cx = X0 + 0.30 + EW + 0.40
+    for i in (1, 2):
+        p.ascensor(cx, Y1 - 0.30 - ASC_FONDO, ASC_ANCHO, ASC_FONDO,
+                   "ASC %d" % i)
+        cx += ASC_ANCHO + OJO
+    p.muro_h(X0, X1, Y0, MI)
+    p.muro_h(X0, X1, Y1, MI)
+    p.muro_v(Y0, Y1, X0, MI)
+    p.muro_v(Y0, Y1, X1, MI)
+    p.puerta(25.00, Y0, 1.20, "h", "ni")             # a pasillo sur
+    p.puerta(31.00, Y0, 1.20, "h", "ni")             # al vestibulo de ascensores
+    p.texto("textos", 31.15, Y0 + 2.60, "NUCLEO", size=2.4, weight="700",
+            fill="#2b5f8f")
+    p.texto("textos", 31.15, Y0 + 1.40, "vestibulo de ascensores", size=1.8,
+            fill="#5a5a5a")
+
+
+def escalera_sotanos(p, sube, etiqueta):
+    """Unico tramo que une Sotano 1 y Sotano 2, dibujado igual en las dos
+    laminas. Escalera secundaria de 1.50 m (Guia sec. 5) en dos tramos para
+    los 4.00 m que hay entre sotanos.
+
+    Se situa dentro de COLECCION SELLADA (S1) y en la huella del Sotano 2,
+    que es la franja donde las dos plantas se solapan.
+    """
+    _, n1, n2, _, fondo, desc = tramos(H_SOT)
+    ancho = 2 * ANC_SECUNDARIA + OJO               # 3.20
+    p.escalera_doble(41.20, 24.60, ancho, fondo, ANC_SECUNDARIA, desc,
+                     n1, n2, sube=sube, etiqueta=etiqueta)
 
 
 def pasillos(p):
@@ -144,8 +171,8 @@ def planta_baja():
     p.linea("simbolos", 46.00, 33.00, 47.80, 34.80, stroke="#8a6d3b", sw=0.8)
     p.texto("textos", 46.90, 35.80, "COMPUERTA", size=2.2, weight="700",
             fill="#8a6d3b")
-    p.texto("textos", 46.90, 32.10, "unico acceso a Sotano 1", size=1.9,
-            fill="#8a6d3b")
+    p.texto("textos", 44.90, 32.10, "unico acceso a Sotano 1", size=1.9,
+            fill="#8a6d3b", anchor="start")
 
     # --- muros interiores ---
     for x in (14.00, 20.00, 21.50, 33.50, 35.00, 40.00, 48.30):
@@ -394,7 +421,7 @@ def sotano_1():
            centro=(41.00, 33.50))
 
     # misma caja que la escalera dibujada en el Sotano 2: es el mismo tramo
-    p.escalera(41.60, 24.60, 1.70, 5.00, sube="s", etiqueta="A SOTANO 2")
+    escalera_sotanos(p, sube="s", etiqueta="A SOTANO 2")
     # la misma compuerta de la planta baja, vista desde abajo: mismas
     # coordenadas que en planta_baja(). propia=False porque el hueco esta en
     # la losa de la planta baja, no en la de este nivel.
@@ -404,8 +431,8 @@ def sotano_1():
     p.linea("simbolos", 46.00, 33.00, 47.80, 34.80, stroke="#8a6d3b", sw=0.8)
     p.texto("textos", 46.90, 35.60, "COMPUERTA", size=2.1, weight="700",
             fill="#8a6d3b")
-    p.texto("textos", 46.90, 32.10, "desde coleccion restringida", size=1.8,
-            fill="#8a6d3b")
+    p.texto("textos", 44.90, 32.10, "desde coleccion restringida", size=1.8,
+            fill="#8a6d3b", anchor="start")
 
     for x in (a + 18.15, a + 30.30):
         p.muro_v(c, y_pas0, x, MI)
@@ -449,7 +476,7 @@ def sotano_2():
            size=2.5)
     p.sala(a + 22.30, y_pas1, 12.10, alto_n, "GALERIA SELLADA", size=2.6,
            centro=(38.60, 31.00))
-    p.escalera(41.60, 24.60, 1.70, 5.00, sube="n", etiqueta="A SOTANO 1")
+    escalera_sotanos(p, sube="n", etiqueta="A SOTANO 1")
 
     p.muro_v(c, y_pas0, a + 16.15, MI)
     p.muro_h(a, b, y_pas0, MI)
@@ -485,8 +512,15 @@ def techo():
                           'stroke="#333" stroke-width="0.8"/>'
               % (p.px(x), p.py(y), 0.55 * 22.0))
         p.texto("textos", x, y - 1.5, "sumidero", size=1.9, fill="#555")
-    p.sala(24.00, 18.80, 8.00, 7.50, "CASA DE MAQUINAS", jugable=False, size=2.6)
-    p.escalera(24.30, 19.10, 2.20, 6.90, sube="s", etiqueta="ACCESO CUBIERTA")
+    ancho = ancho_nucleo(2)
+    fondo = tramos(H_PISO, 7.50 - 0.60)[4]
+    p.sala(23.80, 18.80, ancho, 7.50, "CASA DE MAQUINAS", jugable=False,
+           size=2.6)
+    p.rect("simbolos", 24.10, 26.00 - fondo, 2 * ANC_PRINCIPAL + OJO, fondo,
+           fill="none", stroke=TINTA_ESC, sw=0.9,
+           extra='stroke-dasharray="6,4"')
+    p.texto("textos", 26.40, 19.90, "llegada de la escalera", size=1.9,
+            fill="#5a5a5a")
     p.texto("textos", 14.0, 22.0, "pendiente 2 % ->", size=2.3, fill="#666")
     p.texto("textos", 42.0, 22.0, "<- pendiente 2 %", size=2.3, fill="#666")
     return p
@@ -527,16 +561,16 @@ def seccion():
 
     # nucleo de escaleras seccionado
     for z in (0.0, 4.5, 9.0, 13.5):
-        p.rect("simbolos", 24.0, Y(z), 5.0, H_PISO - 0.3, fill="#dfe8f2",
+        p.rect("simbolos", 24.1, Y(z), 4.6, H_PISO - 0.3, fill="#dfe8f2",
                stroke="#666", sw=0.7)
         n = int((H_PISO - 0.3) / 0.17)
         for i in range(1, n, 2):
             yy = Y(z) + i * 0.17
-            p.linea("simbolos", 24.0 + (i / float(n)) * 5.0, yy,
-                    24.0 + ((i + 1) / float(n)) * 5.0, yy, stroke="#777", sw=0.5)
-        p.rect("simbolos", 29.6, Y(z), 2.3, H_PISO - 0.3, fill="#eef4fb",
+            p.linea("simbolos", 24.1 + (i / float(n)) * 4.6, yy,
+                    24.1 + ((i + 1) / float(n)) * 4.6, yy, stroke="#777", sw=0.5)
+        p.rect("simbolos", 29.1, Y(z), 4.2, H_PISO - 0.3, fill="#eef4fb",
                stroke="#666", sw=0.7)
-    p.texto("textos", 26.5, Y(19.2), "nucleo", size=2.2, fill="#555")
+    p.texto("textos", 26.4, Y(19.2), "nucleo", size=2.2, fill="#555")
 
     for etq, z, nom in niveles[:-1]:
         alto = H_SOT if z < 0 else H_PISO
@@ -621,7 +655,7 @@ def dxf_planta_baja(ruta):
              (14.00, ME, 6.00, 8.00, "RECEPCION"),
              (35.00, ME, 5.00, 7.00, "VIGILANCIA"),
              (44.70, 30.70, 10.00, 14.00, "COLECCION RESTRINGIDA"),
-             (24.00, 18.80, 8.00, 7.50, "NUCLEO"),
+             (23.80, 18.80, ancho_nucleo(2), 7.50, "NUCLEO"),
              (ME, 15.30, W - 2 * ME, 3.50, "PASILLO PRINCIPAL")]
     for x, y, w, h, n in salas:
         d.rect(x, y, w, h, "MUROS")

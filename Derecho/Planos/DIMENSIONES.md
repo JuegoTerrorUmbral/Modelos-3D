@@ -59,7 +59,7 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N0 | SALA DE JUICIO | 14.00 | 18.00 | jugable |
 | N0 | SALA DE TESTIGOS | 8.00 | 18.00 | jugable |
-| N0 | NUCLEO | 8.00 | 18.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 18.00 | nucleo |
 | N0 | SALA DE DELIBERACION | 10.00 | 18.00 | jugable |
 | N0 | BOVEDA | 8.00 | 18.00 | jugable |
 | N0 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
@@ -69,9 +69,9 @@ Todas las medidas en **metros**.
 | N0 | CUARTO DE MAQUINAS | 17.95 | 4.80 | no jugable |
 | N1 | ARCHIVO | 15.00 | 20.00 | jugable |
 | N1 | SALA DE CONSULTA | 12.00 | 20.00 | jugable |
-| N1 | NUCLEO | 8.00 | 20.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 20.00 | nucleo |
 | N1 | AULA 3 | 12.00 | 20.00 | jugable |
-| N1 | AULA 4 | 6.80 | 20.00 | jugable |
+| N1 | AULA 4 | 5.00 | 20.00 | jugable |
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | AULA 5 | 12.00 | 15.60 | jugable |
 | N1 | AULA 6 | 12.00 | 15.60 | jugable |
@@ -80,9 +80,9 @@ Todas las medidas en **metros**.
 | N1 | DEPOSITO | 9.80 | 15.60 | no jugable |
 | N2 | SALA DE CONSEJO | 12.00 | 16.00 | jugable |
 | N2 | ANTESALA | 8.00 | 16.00 | jugable |
-| N2 | NUCLEO | 8.00 | 16.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 16.00 | nucleo |
 | N2 | SEMINARIO A | 12.00 | 16.00 | jugable |
-| N2 | SEMINARIO B | 13.80 | 16.00 | jugable |
+| N2 | SEMINARIO B | 12.00 | 16.00 | jugable |
 | N2 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N2 | DEPARTAMENTO DE DERECHO | 14.00 | 19.60 | jugable |
 | N2 | DEPARTAMENTO DE ADMINISTRACION | 14.00 | 19.60 | jugable |
@@ -98,9 +98,9 @@ Todas las medidas en **metros**.
 | N3 | OFICINA 2 | 4.00 | 12.00 | jugable |
 | N3 | OFICINA 3 | 4.00 | 12.00 | jugable |
 | N3 | OFICINA 4 | 4.00 | 12.00 | jugable |
-| N3 | NUCLEO | 8.00 | 12.00 | nucleo |
+| N3 | NUCLEO | 9.80 | 12.00 | nucleo |
 | N3 | BANOS | 8.00 | 12.00 | jugable |
-| N3 | SECRETARIA | 21.50 | 12.00 | jugable |
+| N3 | SECRETARIA | 19.70 | 12.00 | jugable |
 | N3 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N3 | BIBLIOTECA JURIDICA | 18.00 | 8.80 | jugable |
 | N3 | AULA DE POSGRADO | 14.00 | 8.80 | jugable |

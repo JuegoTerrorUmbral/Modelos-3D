@@ -58,9 +58,9 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N0 | MUSEO | 15.00 | 20.00 | jugable |
 | N0 | SALA TEMPORAL | 12.00 | 20.00 | jugable |
-| N0 | NUCLEO | 8.00 | 20.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 20.00 | nucleo |
 | N0 | DEPOSITO DE COLECCION | 10.00 | 20.00 | no jugable |
-| N0 | RESTAURACION | 3.80 | 20.00 | jugable |
+| N0 | RESTAURACION | 2.00 | 20.00 | jugable |
 | N0 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N0 | AULA 1 | 10.00 | 2.80 | jugable |
 | N0 | AULA 2 | 10.00 | 2.80 | jugable |
@@ -68,9 +68,9 @@ Todas las medidas en **metros**.
 | N0 | CUARTO DE MAQUINAS | 16.95 | 2.80 | no jugable |
 | N1 | HEMEROTECA | 15.00 | 18.00 | jugable |
 | N1 | MAPOTECA | 12.00 | 18.00 | jugable |
-| N1 | NUCLEO | 8.00 | 18.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 18.00 | nucleo |
 | N1 | ARCHIVO FOTOGRAFICO | 10.00 | 18.00 | jugable |
-| N1 | SALA DE CONSULTA | 3.80 | 18.00 | jugable |
+| N1 | SALA DE CONSULTA | 2.00 | 18.00 | jugable |
 | N1 | PASILLO PRINCIPAL  3.50 m | — | 3.50 | circulacion |
 | N1 | AULA 3 | 10.00 | 17.60 | jugable |
 | N1 | AULA 4 | 10.00 | 17.60 | jugable |
@@ -85,9 +85,9 @@ Todas las medidas en **metros**.
 | N2 | OFICINA 1 | 4.00 | 12.00 | jugable |
 | N2 | OFICINA 2 | 4.00 | 12.00 | jugable |
 | N2 | OFICINA 3 | 4.00 | 12.00 | jugable |
-| N2 | NUCLEO | 8.00 | 12.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 12.00 | nucleo |
 | N2 | BANOS | 8.00 | 12.00 | jugable |
-| N2 | SECRETARIA | 20.65 | 12.00 | jugable |
+| N2 | SECRETARIA | 18.85 | 12.00 | jugable |
 | N2 | PASILLO NORTE  2.50 m | — | 2.50 | circulacion |
 | N2 | CENTRO DE INVESTIGACION | 16.00 | 10.80 | jugable |
 | N2 | SALA DE TESIS | 12.00 | 10.80 | jugable |

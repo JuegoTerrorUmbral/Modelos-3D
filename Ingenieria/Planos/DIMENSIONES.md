@@ -60,9 +60,9 @@ Todas las medidas en **metros**.
 | N0 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N0 | MATERIALES | 15.00 | 8.00 | jugable |
 | N0 | PROTOTIPOS | 14.00 | 8.00 | jugable |
-| N0 | NUCLEO | 9.00 | 8.00 | nucleo |
+| N0 | NUCLEO | 9.80 | 8.00 | nucleo |
 | N0 | ELECTRONICA | 14.00 | 8.00 | jugable |
-| N0 | BODEGA DE TALLER | 31.80 | 8.00 | no jugable |
+| N0 | BODEGA DE TALLER | 31.00 | 8.00 | no jugable |
 | N0 | PASILLO DE TALLERES  3.50 m | — | 3.50 | circulacion |
 | N0 | TALLER PRINCIPAL | 50.00 | 31.30 | jugable |
 | N0 | TALLER MECANICO | 25.00 | 31.30 | jugable |
@@ -75,9 +75,9 @@ Todas las medidas en **metros**.
 | N1 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N1 | AULA 1 | 12.00 | 8.00 | jugable |
 | N1 | AULA 2 | 12.00 | 8.00 | jugable |
-| N1 | NUCLEO | 9.00 | 8.00 | nucleo |
+| N1 | NUCLEO | 9.80 | 8.00 | nucleo |
 | N1 | AULA 3 | 12.00 | 8.00 | jugable |
-| N1 | SALA DE COMPUTO | 38.80 | 8.00 | jugable |
+| N1 | SALA DE COMPUTO | 38.00 | 8.00 | jugable |
 | N1 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N1 | VACIO SOBRE EL TALLER | 50.00 | 31.30 | no jugable |
 | N1 | GRADA TECNICA | 25.00 | 31.30 | jugable |
@@ -90,9 +90,9 @@ Todas las medidas en **metros**.
 | N2 | PASILLO PRINCIPAL  4.00 m | — | 4.00 | circulacion |
 | N2 | AULA 4 | 12.00 | 12.00 | jugable |
 | N2 | AULA 5 | 12.00 | 12.00 | jugable |
-| N2 | NUCLEO | 9.00 | 12.00 | nucleo |
+| N2 | NUCLEO | 9.80 | 12.00 | nucleo |
 | N2 | AULA 6 | 12.00 | 12.00 | jugable |
-| N2 | AULA 7 | 38.80 | 12.00 | jugable |
+| N2 | AULA 7 | 38.00 | 12.00 | jugable |
 | N2 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N2 | SALA DE DIBUJO | 20.00 | 27.30 | jugable |
 | N2 | SALA DE PROYECTOS | 18.00 | 27.30 | jugable |
@@ -110,10 +110,10 @@ Todas las medidas en **metros**.
 | N3 | OFICINA 3 | 4.00 | 12.00 | jugable |
 | N3 | OFICINA 4 | 4.00 | 12.00 | jugable |
 | N3 | OFICINA 5 | 4.00 | 12.00 | jugable |
-| N3 | NUCLEO | 9.00 | 12.00 | nucleo |
+| N3 | NUCLEO | 9.80 | 12.00 | nucleo |
 | N3 | OFICINA 6 | 4.00 | 12.00 | jugable |
 | N3 | OFICINA 7 | 4.00 | 12.00 | jugable |
-| N3 | SECRETARIA | 46.20 | 12.00 | jugable |
+| N3 | SECRETARIA | 45.40 | 12.00 | jugable |
 | N3 | PASILLO NORTE  3.50 m | — | 3.50 | circulacion |
 | N3 | CENTRO DE INVESTIGACION | 24.00 | 27.30 | jugable |
 | N3 | LAB. DE POSGRADO | 18.00 | 27.30 | jugable |

@@ -23,6 +23,48 @@ import math
 import os
 
 MPP = 22.0          # pixeles por metro en el SVG
+
+# Escaleras (Guia seccion 5). Con estos valores se dimensiona el cajon:
+# ancho = 2 * ANC + OJO ; fondo = ceil(n/2) * HUELLA + DESCANSO
+HUELLA, CONTRAHUELLA = 0.30, 0.17
+OJO, DESCANSO, DESCANSO_MIN = 0.20, 2.20, 2.00
+ANC_PRINCIPAL, ANC_SECUNDARIA = 2.20, 1.50
+
+# Nucleo tipo: escalera de dos tramos de 2.20 (4.60 de cajon) + dos ascensores
+# de 2.00 x 2.80 en fila, con su vestibulo delante.
+ASC_ANCHO, ASC_FONDO = 2.00, 2.80
+
+
+def ancho_nucleo(ascensores=2):
+    """Ancho minimo de un nucleo: escalera de dos tramos + fila de ascensores."""
+    w = 0.30 + (2 * ANC_PRINCIPAL + OJO) + 0.30
+    if ascensores:
+        w += 0.40 + ascensores * ASC_ANCHO + (ascensores - 1) * OJO
+    return w
+
+
+ANCHO_NUCLEO = ancho_nucleo(2)          # 9.80
+
+
+def tramos(altura, fondo_max=None, huella=HUELLA):
+    """Reparte una altura de piso en dos tramos con descanso.
+
+    Devuelve (n, n1, n2, contrahuella, fondo del cajon, descanso). Si se da
+    `fondo_max`, el descanso se recorta hasta el minimo de la Guia (2.00)
+    para intentar caber; si aun asi no cabe, se devuelve el fondo posible y
+    quien lo use vera que la huella no sale.
+    """
+    n = max(2, int(round(altura / CONTRAHUELLA)))
+    while altura / n > 0.18:
+        n += 1
+    while n > 2 and altura / n < 0.16:
+        n -= 1
+    n1, n2 = (n + 1) // 2, n - (n + 1) // 2
+    for desc in (DESCANSO, DESCANSO_MIN):
+        fondo = n1 * huella + desc
+        if fondo_max is None or fondo <= fondo_max + 1e-9:
+            return n, n1, n2, altura / n, fondo, desc
+    return n, n1, n2, altura / n, fondo_max, fondo_max - n1 * huella
 PAPEL = "#ffffff"
 TINTA = "#1b1b1b"
 MURO_EXT = "#1b1b1b"
@@ -239,6 +281,52 @@ class Plano(object):
                   fill=COTA)
         self.texto("textos", cx, y + h / 2.0, etiqueta, size=2.5, rot=-90,
                    weight="600")
+
+    def escalera_doble(self, x, y, w, h, anc, descanso, n1, n2, sube="n",
+                       etiqueta="ESCALERA", ojo=OJO):
+        """Escalera de dos tramos con descanso al fondo.
+
+        (x, y, w, h) es el cajon completo, con w = 2*anc + ojo y
+        h = n1 * huella + descanso. El tramo de subida ocupa la mitad del
+        ancho proxima al arranque; el de vuelta, la otra mitad. El descanso
+        cruza todo el ancho al fondo del cajon.
+
+        Es la unica forma de meter una escalera de 0.30 de huella y 0.17 de
+        contrahuella en un nucleo de 7.50 m de fondo: un tramo recto para
+        4.50 m de altura necesitaria 7.80 m de desarrollo.
+        """
+        self.anotar("escalera2", x=x, y=y, w=w, h=h, anc=anc, ojo=ojo,
+                    descanso=descanso, n1=n1, n2=n2, sube=sube,
+                    etiqueta=etiqueta)
+        run = h - descanso
+        hu = run / float(n1)
+        V = (lambda v: y + v) if sube == "n" else (lambda v: y + h - v)
+
+        self.rect("fondo", x, y, w, h, fill=VERTICAL)
+        self.rect("simbolos", x, y, w, h, fill="none", stroke=TINTA, sw=1.0)
+        for i in range(1, n1):
+            v = V(i * hu)
+            self.linea("simbolos", x, v, x + anc, v, stroke="#666", sw=0.6)
+        for i in range(1, n2):
+            v = V(run - i * hu)
+            self.linea("simbolos", x + anc + ojo, v, x + w, v, stroke="#666",
+                       sw=0.6)
+        a, b = sorted((V(0.0), V(run)))
+        self.rect("huecos", x + anc, a, ojo, b - a, fill=PAPEL)
+        self.rect("simbolos", x + anc, a, ojo, b - a, fill="none",
+                  stroke="#888", sw=0.6)
+        self.linea("simbolos", x, V(run), x + w, V(run), stroke=TINTA, sw=1.0)
+
+        self._flecha(x + anc / 2.0, V(0.5), V(run - 0.4))
+        self._flecha(x + anc + ojo + anc / 2.0, V(run - 0.4), V(0.5))
+        self.texto("textos", x + w / 2.0, V(run / 2.0), etiqueta, size=2.4,
+                   rot=-90, weight="600")
+
+    def _flecha(self, cx, y0, y1):
+        self.linea("simbolos", cx, y0, cx, y1, stroke=COTA, sw=1.4)
+        d = 0.42 if y1 > y0 else -0.42
+        self.poli("simbolos", [(cx, y1), (cx - 0.26, y1 - d),
+                               (cx + 0.26, y1 - d)], fill=COTA)
 
     def ascensor(self, x, y, w, h, etiqueta="ASCENSOR"):
         self.anotar("ascensor", x=x, y=y, w=w, h=h, etiqueta=etiqueta)
