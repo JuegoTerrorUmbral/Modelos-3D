@@ -214,8 +214,8 @@
 <line x1="858.00" y1="565.40" x2="884.40" y2="565.40" stroke="#1b1b1b" stroke-width="1.00" />
 <line x1="858.00" y1="565.40" x2="858.00" y2="591.80" stroke="#1b1b1b" stroke-width="1.60" />
 <path d="M 858.00 591.80 A 26.40 26.40 0 0 0 884.40 565.40" fill="none" stroke="#1b1b1b" stroke-width="0.8" stroke-dasharray="3,3"/>
-<rect x="1295.80" y="396.00" width="39.60" height="39.60" fill="#f3e2c7" stroke="#8a6d3b" stroke-width="1.20" />
-<line x1="1295.80" y1="435.60" x2="1335.40" y2="396.00" stroke="#8a6d3b" stroke-width="0.80" />
+<rect x="1232.00" y="378.40" width="39.60" height="39.60" fill="#f3e2c7" stroke="#8a6d3b" stroke-width="1.20" />
+<line x1="1232.00" y1="418.00" x2="1271.60" y2="378.40" stroke="#8a6d3b" stroke-width="0.80" />
 <line x1="800.80" y1="1137.40" x2="825.00" y2="1137.40" stroke="#1b1b1b" stroke-width="1.00" />
 <line x1="800.80" y1="1137.40" x2="800.80" y2="1113.20" stroke="#1b1b1b" stroke-width="1.60" />
 <path d="M 800.80 1113.20 A 24.20 24.20 0 0 1 825.00 1137.40" fill="none" stroke="#1b1b1b" stroke-width="0.8" stroke-dasharray="3,3"/>
@@ -457,8 +457,8 @@
 <text x="1313.40" y="240.90" font-size="16.89" fill="#1b1b1b" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif">COLECCION RESTRINGIDA</text>
 <text x="1313.40" y="275.00" font-size="13.17" fill="#5a5a5a" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">10.00 x 14.00 m</text>
 <text x="1313.40" y="330.00" font-size="12.81" fill="#8a6d3b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">acceso controlado</text>
-<text x="1315.60" y="374.00" font-size="12.81" fill="#8a6d3b" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">COMPUERTA</text>
-<text x="1315.60" y="455.40" font-size="11.06" fill="#8a6d3b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">unico acceso a Sotano 1</text>
+<text x="1251.80" y="356.40" font-size="12.81" fill="#8a6d3b" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">COMPUERTA</text>
+<text x="1251.80" y="437.80" font-size="11.06" fill="#8a6d3b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">unico acceso a Sotano 1</text>
 <text x="825.00" y="1097.36" font-size="17.47" fill="#fff" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">S</text>
 <text x="825.00" y="1062.60" font-size="12.23" fill="#1f7a34" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif">ACCESO PRINCIPAL</text>
 <text x="255.20" y="775.06" font-size="17.47" fill="#fff" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">S</text>

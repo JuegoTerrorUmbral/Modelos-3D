@@ -117,6 +117,99 @@ class Edificio(object):
         return [i * mejor[2] for i in range(mejor[1] + 1)]
 
     # ------------------------------------------------------------------
+    def resolver(self, nivel):
+        """Devuelve la geometria exacta de un nivel, en metros.
+
+        Usa las MISMAS formulas que lamina(); es la fuente unica para el
+        dibujo 2D y para el modelo 3D, de modo que no puedan divergir.
+        """
+        W, H, me, mi = self.W, self.H, self.me, self.mi
+        w = nivel.w or W
+        h = nivel.h or H
+        ox, oy = (W - w) / 2.0, (H - h) / 2.0
+        I0, I1 = ox + me, ox + w - me
+        J0, J1 = oy + me, oy + h - me
+
+        fijos = sum(f.alto for f in nivel.franjas if f.alto)
+        libres = [f for f in nivel.franjas if not f.alto]
+        resto = (J1 - J0) - fijos - mi * (len(nivel.franjas) - 1)
+        alto_libre = resto / len(libres) if libres else 0.0
+
+        bandas, y = [], J0
+        for f in nivel.franjas:
+            alto = f.alto if f.alto else alto_libre
+            salas = []
+            if f.tipo != "pasillo":
+                anc = sum(s.ancho for s in f.salas if s.ancho)
+                lib = [s for s in f.salas if not s.ancho]
+                r = (I1 - I0) - anc - mi * (len(f.salas) - 1)
+                ancho_libre = r / len(lib) if lib else 0.0
+                x = I0
+                for s in f.salas:
+                    a = s.ancho if s.ancho else ancho_libre
+                    salas.append({"nombre": s.nombre, "x": x, "ancho": a,
+                                  "jugable": s.jugable, "uso": s.uso,
+                                  "nucleo": isinstance(s, Nucleo)})
+                    x += a + mi
+            bandas.append({"tipo": f.tipo, "nombre": f.nombre, "y": y,
+                           "alto": alto, "salas": salas})
+            y += alto + mi
+
+        # muros interiores
+        muros_h, muros_v = [], []
+        for b in bandas[:-1]:
+            muros_h.append({"x0": I0, "x1": I1,
+                            "y": b["y"] + b["alto"] + mi / 2.0})
+        for b in bandas:
+            if b["tipo"] == "pasillo":
+                continue
+            x = I0
+            for s in b["salas"][:-1]:
+                x += s["ancho"] + mi / 2.0
+                muros_v.append({"y0": b["y"], "y1": b["y"] + b["alto"], "x": x})
+                x += mi / 2.0
+
+        # puertas hacia el pasillo, mismo criterio que _puertas()
+        puertas = []
+        for i, b in enumerate(bandas):
+            if b["tipo"] == "pasillo":
+                continue
+            arriba = (i + 1 < len(bandas) and bandas[i + 1]["tipo"] == "pasillo")
+            abajo = (i - 1 >= 0 and bandas[i - 1]["tipo"] == "pasillo")
+            if not (arriba or abajo):
+                continue
+            y_muro = (b["y"] + b["alto"] + mi / 2.0) if arriba else (b["y"] - mi / 2.0)
+            for s in b["salas"]:
+                if s["nucleo"] or s["ancho"] < 1.8:
+                    continue
+                puertas.append({"x": s["x"] + s["ancho"] / 2.0 - 0.60,
+                                "y": y_muro, "ancho": 1.20, "orient": "h",
+                                "sala": s["nombre"]})
+
+        # ventanas en fachada, mismo criterio que _ventanas()
+        ventanas = []
+        if nivel.ventanas:
+            paso = 5.5
+            n = max(2, int((w - 6.0) / paso))
+            for i in range(n):
+                x = ox + 3.0 + i * ((w - 6.0) / max(1, n - 1)) - 1.2
+                ventanas.append({"x": x, "y": oy, "largo": 2.40, "orient": "h"})
+                ventanas.append({"x": x, "y": oy + h, "largo": 2.40,
+                                 "orient": "h"})
+            n = max(2, int((h - 6.0) / paso))
+            for i in range(n):
+                yy = oy + 3.0 + i * ((h - 6.0) / max(1, n - 1)) - 1.2
+                ventanas.append({"x": ox, "y": yy, "largo": 2.40,
+                                 "orient": "v"})
+                ventanas.append({"x": ox + w, "y": yy, "largo": 2.40,
+                                 "orient": "v"})
+
+        return {"ox": ox, "oy": oy, "w": w, "h": h,
+                "I0": I0, "I1": I1, "J0": J0, "J1": J1,
+                "bandas": bandas, "muros_h": muros_h, "muros_v": muros_v,
+                "puertas": puertas, "ventanas": ventanas}
+
+    # ------------------------------------------------------------------
     def lamina(self, nivel):
         W, H, me, mi = self.W, self.H, self.me, self.mi
         w = nivel.w or W

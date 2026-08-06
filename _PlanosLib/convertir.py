@@ -9,6 +9,7 @@ Uso:  python convertir.py <carpeta_planos>
 
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -34,36 +35,51 @@ def convertir(ruta_svg, png=True, pdf=True):
     with open(ruta_svg, encoding="utf-8") as fh:
         svg = fh.read()
     w, h = medidas(svg)
-    base = os.path.splitext(ruta_svg)[0]
+    # absoluta: Chrome resuelve las rutas de salida contra SU directorio de
+    # trabajo, no contra el nuestro
+    base = os.path.splitext(os.path.abspath(ruta_svg))[0]
     tmp = os.path.join(tempfile.gettempdir(),
                        "plano_%s.html" % os.path.basename(base))
     with open(tmp, "w", encoding="utf-8") as fh:
         fh.write(HTML.format(w=int(w), h=int(h), svg=svg))
     url = "file:///" + tmp.replace("\\", "/")
+    # perfil propio: si no, Chrome se conecta a la instancia que el usuario ya
+    # tenga abierta, no hace nada y deja el archivo viejo en su sitio
+    perfil = tempfile.mkdtemp(prefix="planos_chrome_")
     comunes = ["--headless=new", "--disable-gpu", "--no-sandbox",
                "--hide-scrollbars", "--force-device-scale-factor=1",
-               "--virtual-time-budget=4000"]
+               "--virtual-time-budget=4000",
+               "--user-data-dir=" + perfil]
+
+    def correr(out, extra):
+        antes = os.path.getmtime(out) if os.path.exists(out) else None
+        subprocess.run([CHROME] + comunes + extra + [url],
+                       capture_output=True, timeout=120)
+        if not os.path.exists(out):
+            return None
+        if antes is not None and os.path.getmtime(out) == antes:
+            return None          # Chrome no lo reescribio: no es un exito
+        return out
+
     hechos = []
     if png:
-        out = base + ".png"
-        subprocess.run([CHROME] + comunes +
-                       ["--window-size=%d,%d" % (int(w), int(h)),
-                        "--screenshot=" + out, url],
-                       capture_output=True, timeout=120)
-        if os.path.exists(out):
-            hechos.append(out)
+        r = correr(base + ".png",
+                   ["--window-size=%d,%d" % (int(w), int(h)),
+                    "--screenshot=" + base + ".png"])
+        if r:
+            hechos.append(r)
     if pdf:
-        out = base + ".pdf"
-        subprocess.run([CHROME] + comunes +
-                       ["--print-to-pdf-no-header", "--no-pdf-header-footer",
-                        "--print-to-pdf=" + out, url],
-                       capture_output=True, timeout=120)
-        if os.path.exists(out):
-            hechos.append(out)
-    try:
-        os.remove(tmp)
-    except OSError:
-        pass
+        r = correr(base + ".pdf",
+                   ["--print-to-pdf-no-header", "--no-pdf-header-footer",
+                    "--print-to-pdf=" + base + ".pdf"])
+        if r:
+            hechos.append(r)
+    for f in (tmp,):
+        try:
+            os.remove(f)
+        except OSError:
+            pass
+    shutil.rmtree(perfil, ignore_errors=True)
     return hechos
 
 

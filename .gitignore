@@ -5,3 +5,7 @@
 
 # Configuracion local de Claude Code (no se sincroniza entre equipos)
 .claude/settings.local.json
+
+# Cache de Python de los programas de planos
+__pycache__/
+*.pyc

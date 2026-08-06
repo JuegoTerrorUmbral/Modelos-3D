@@ -51,11 +51,27 @@ interior de **Definitivo §10.x**. Ninguna medida exterior fue inventada.
 
 | Archivo | Función |
 |---|---|
-| `planos_lib.py` | Primitivas SVG en metros: muros, puertas con arco de barrido, ventanas, escaleras, ascensores, cotas, retícula, norte, escala gráfica, cajetín. Escritor DXF R12. |
+| `planos_lib.py` | Primitivas SVG en metros: muros, puertas con arco de barrido, ventanas, escaleras, ascensores, cotas, retícula, norte, escala gráfica, cajetín. Escritor DXF R12. Cada primitiva además **anota su medida real** en `Plano.reg`. |
 | `edificio.py` | Motor declarativo: cada edificio describe sus bandas y salas; el motor resuelve muros, puertas hacia el pasillo, ventanas, cotas y láminas derivadas. |
 | `convertir.py` | SVG → PDF y PNG con Chrome headless (no hace falta Inkscape). |
 | `convertir_todo.py` | Lo mismo para todas las carpetas `Planos`. |
 | `documentar.py` | Genera `README.md` y `DIMENSIONES.md` leyendo el propio programa de cada edificio, para que la documentación no pueda desviarse del dibujo. |
+| `blender_modelo.py` | Levanta la geometría 3D leyendo `Plano.reg`: losas, muros con sus huecos, vidrios, escaleras, fosos de ascensor, pretiles y casetas de cubierta. |
+| `modelar.py` | Orquesta el modelado: recorre los edificios, guarda un `.blend` por volumen, exporta un FBX por nivel, verifica el resultado y escribe `MODELO.md`. |
+
+## Del plano al modelo
+
+El `.blend` **no transcribe** el plano: vuelve a ejecutar el programa que lo
+dibuja y lee el registro métrico que deja cada lámina. La misma llamada
+`p.muro_h(24.00, 32.00, 18.80, 0.15)` que pinta el muro en el SVG produce la
+caja en Blender. No hay una segunda fuente de medidas que pueda desviarse.
+
+Cada edificio deja en su carpeta:
+
+- `SM_Building_<Activo>_A.blend` — un objeto por nivel, transformadas aplicadas.
+- `SM_Building_<Activo>_<Nivel>_A.fbx` — un FBX por nivel (Guía §26).
+- `SM_Building_<Activo>_A.py` — el script que lo reproduce.
+- `MODELO.md` — niveles, criterios, supuestos, verificación y avisos.
 
 ## Regenerar todo
 
@@ -63,6 +79,7 @@ interior de **Definitivo §10.x**. Ninguna medida exterior fue inventada.
 for /d %e in (..\*) do python %e\Planos\*_planos.py
 python convertir_todo.py
 python documentar.py
+blender --background --python modelar.py -- todos
 ```
 
 ## Convención importante

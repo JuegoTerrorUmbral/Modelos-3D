@@ -134,13 +134,17 @@ def planta_baja():
            centro=(49.70, 40.50))
     p.texto("textos", 49.70, 37.00, "acceso controlado", size=2.2, fill="#8a6d3b")
 
-    # compuerta al sotano 1 (unico acceso)
-    p.rect("simbolos", 48.90, 32.20, 1.80, 1.80, fill="#f3e2c7", stroke="#8a6d3b",
+    # compuerta al sotano 1 (unico acceso). Posicion COMPARTIDA con la lamina
+    # S1: la huella del sotano solo llega a x=49.70, asi que la compuerta se
+    # situa en la franja donde COLECCION RESTRINGIDA (N0) y COLECCION SELLADA
+    # (S1) se solapan.
+    p.compuerta(46.00, 33.00, 1.80, 1.80)
+    p.rect("simbolos", 46.00, 33.00, 1.80, 1.80, fill="#f3e2c7", stroke="#8a6d3b",
            sw=1.2)
-    p.linea("simbolos", 48.90, 32.20, 50.70, 34.00, stroke="#8a6d3b", sw=0.8)
-    p.texto("textos", 49.80, 35.00, "COMPUERTA", size=2.2, weight="700",
+    p.linea("simbolos", 46.00, 33.00, 47.80, 34.80, stroke="#8a6d3b", sw=0.8)
+    p.texto("textos", 46.90, 35.80, "COMPUERTA", size=2.2, weight="700",
             fill="#8a6d3b")
-    p.texto("textos", 49.80, 31.30, "unico acceso a Sotano 1", size=1.9,
+    p.texto("textos", 46.90, 32.10, "unico acceso a Sotano 1", size=1.9,
             fill="#8a6d3b")
 
     # --- muros interiores ---
@@ -389,13 +393,18 @@ def sotano_1():
     p.sala(a + 26.30, y_pas1, 18.10, alto_n, "COLECCION SELLADA", size=2.8,
            centro=(41.00, 33.50))
 
-    p.escalera(46.20, 24.20, 1.70, 5.00, sube="s", etiqueta="A SOTANO 2")
-    p.rect("simbolos", 34.20, 24.60, 1.80, 1.80, fill="#f3e2c7",
+    # misma caja que la escalera dibujada en el Sotano 2: es el mismo tramo
+    p.escalera(41.60, 24.60, 1.70, 5.00, sube="s", etiqueta="A SOTANO 2")
+    # la misma compuerta de la planta baja, vista desde abajo: mismas
+    # coordenadas que en planta_baja(). propia=False porque el hueco esta en
+    # la losa de la planta baja, no en la de este nivel.
+    p.compuerta(46.00, 33.00, 1.80, 1.80, propia=False)
+    p.rect("simbolos", 46.00, 33.00, 1.80, 1.80, fill="#f3e2c7",
            stroke="#8a6d3b", sw=1.2)
-    p.linea("simbolos", 34.20, 24.60, 36.00, 26.40, stroke="#8a6d3b", sw=0.8)
-    p.texto("textos", 35.10, 27.20, "COMPUERTA", size=2.1, weight="700",
+    p.linea("simbolos", 46.00, 33.00, 47.80, 34.80, stroke="#8a6d3b", sw=0.8)
+    p.texto("textos", 46.90, 35.60, "COMPUERTA", size=2.1, weight="700",
             fill="#8a6d3b")
-    p.texto("textos", 35.10, 23.70, "desde coleccion restringida", size=1.8,
+    p.texto("textos", 46.90, 32.10, "desde coleccion restringida", size=1.8,
             fill="#8a6d3b")
 
     for x in (a + 18.15, a + 30.30):

@@ -59,6 +59,15 @@ class Plano(object):
         self.total_h = alto_m + margen_inf + margen_sup
         self.capas = {"fondo": [], "muros": [], "huecos": [], "simbolos": [],
                       "textos": [], "cotas": [], "ejes": [], "cajetin": []}
+        # Registro metrico de la lamina: cada elemento arquitectonico anota
+        # aqui sus medidas reales en metros, ademas de dibujarse. El modelo 3D
+        # se construye leyendo esto, asi que el .blend no puede desviarse del
+        # plano: son la misma llamada.
+        self.reg = []
+
+    def anotar(self, tipo, **kw):
+        kw["tipo"] = tipo
+        self.reg.append(kw)
 
     # ---------- transformacion metros -> pixeles ----------
     def px(self, x):
@@ -103,10 +112,14 @@ class Plano(object):
     # ---------- elementos arquitectonicos ----------
     def muro_h(self, x1, x2, y, t, ext=False):
         """Muro horizontal centrado en y."""
+        self.anotar("muro", orient="h", a=min(x1, x2), b=max(x1, x2), c=y,
+                    t=t, ext=ext)
         self.rect("muros", min(x1, x2), y - t / 2.0, abs(x2 - x1), t,
                   fill=MURO_EXT if ext else MURO_INT)
 
     def muro_v(self, y1, y2, x, t, ext=False):
+        self.anotar("muro", orient="v", a=min(y1, y2), b=max(y1, y2), c=x,
+                    t=t, ext=ext)
         self.rect("muros", x - t / 2.0, min(y1, y2), t, abs(y2 - y1),
                   fill=MURO_EXT if ext else MURO_INT)
 
@@ -119,6 +132,8 @@ class Plano(object):
 
     def sala(self, x, y, w, h, nombre, uso="", jugable=True, size=3.1,
              centro=None, dim=True):
+        self.anotar("sala", x=x, y=y, w=w, h=h, nombre=nombre, uso=uso,
+                    jugable=jugable)
         color = JUGABLE if jugable else NO_JUGABLE
         if uso == "circulacion":
             color = CIRCULACION
@@ -149,6 +164,8 @@ class Plano(object):
                 'ei','ed','oi','od' para 'v'.
         (x, y) es el extremo inicial del hueco.
         """
+        self.anotar("puerta", x=x, y=y, ancho=ancho, orient=orient, t=t,
+                    doble=doble, emergencia=emergencia)
         col = "#a33" if emergencia else TINTA
         if orient == "h":
             self.hueco(x, y - t / 2.0 - 0.02, ancho, t + 0.04)
@@ -190,6 +207,7 @@ class Plano(object):
                             self.px(x), self.py(ey), col))
 
     def ventana(self, x, y, largo, orient="h", t=0.30):
+        self.anotar("ventana", x=x, y=y, largo=largo, orient=orient, t=t)
         if orient == "h":
             self.hueco(x, y - t / 2.0 - 0.02, largo, t + 0.04)
             self.rect("simbolos", x, y - t / 2.0, largo, t, fill="#dbe9f6",
@@ -203,6 +221,9 @@ class Plano(object):
 
     def escalera(self, x, y, w, h, n=None, sube="n", etiqueta="ESCALERA"):
         """Escalera recta con peldanos y flecha de subida."""
+        self.anotar("escalera", x=x, y=y, w=w, h=h,
+                    n=n or max(2, int(h / 0.30)), sube=sube,
+                    etiqueta=etiqueta)
         self.rect("fondo", x, y, w, h, fill=VERTICAL)
         self.rect("simbolos", x, y, w, h, fill="none", stroke=TINTA, sw=1.0)
         huella = 0.30
@@ -220,6 +241,7 @@ class Plano(object):
                    weight="600")
 
     def ascensor(self, x, y, w, h, etiqueta="ASCENSOR"):
+        self.anotar("ascensor", x=x, y=y, w=w, h=h, etiqueta=etiqueta)
         self.rect("fondo", x, y, w, h, fill=VERTICAL)
         self.rect("simbolos", x, y, w, h, fill="none", stroke=TINTA, sw=1.0)
         self.linea("simbolos", x, y, x + w, y + h, stroke="#888", sw=0.7)
@@ -227,7 +249,17 @@ class Plano(object):
         self.texto("textos", x + w / 2.0, y + h / 2.0 - 0.3, etiqueta, size=2.2,
                    weight="600")
 
+    def compuerta(self, x, y, w, h, propia=True):
+        """Anota una compuerta en el forjado. No dibuja: el simbolo lo pone
+        cada lamina con su propia rotulacion. Sirve para que el modelo 3D
+        perfore la losa en el sitio exacto.
+
+        propia=False cuando la lamina la dibuja solo como referencia porque el
+        hueco esta en la losa del nivel de arriba."""
+        self.anotar("compuerta", x=x, y=y, w=w, h=h, propia=propia)
+
     def salida(self, x, y, texto="SALIDA", dy=-1.9, anchor="middle"):
+        self.anotar("salida", x=x, y=y, texto=texto)
         self.add("simbolos", '<circle cx="%.2f" cy="%.2f" r="%.2f" fill="#1f7a34" '
                              'opacity="0.9"/>'
                  % (self.px(x), self.py(y), 0.62 * MPP))
