@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2266" height="1056" viewBox="0 0 2266 1056">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id='fondo'>
+<rect x="374.00" y="220.00" width="1320.00" height="330.00" fill="#f7f9fc" stroke="none" stroke-width="0.00" />
+</g>
+<g id='ejes'>
+</g>
+<g id='muros'>
+<rect x="374.00" y="546.70" width="1320.00" height="6.60" fill="#1b1b1b" stroke="none" stroke-width="0.00" />
+<rect x="374.00" y="436.70" width="1320.00" height="6.60" fill="#1b1b1b" stroke="none" stroke-width="0.00" />
+<rect x="374.00" y="326.70" width="1320.00" height="6.60" fill="#1b1b1b" stroke="none" stroke-width="0.00" />
+<rect x="374.00" y="216.70" width="1320.00" height="6.60" fill="#1b1b1b" stroke="none" stroke-width="0.00" />
+<rect x="370.70" y="220.00" width="6.60" height="330.00" fill="#1b1b1b" stroke="none" stroke-width="0.00" />
+<rect x="1690.70" y="220.00" width="6.60" height="330.00" fill="#1b1b1b" stroke="none" stroke-width="0.00" />
+</g>
+<g id='huecos'>
+</g>
+<g id='simbolos'>
+<line x1="341.00" y1="550.00" x2="1727.00" y2="550.00" stroke="#555" stroke-width="1.00" />
+<line x1="341.00" y1="440.00" x2="1727.00" y2="440.00" stroke="#555" stroke-width="1.00" />
+<line x1="341.00" y1="330.00" x2="1727.00" y2="330.00" stroke="#555" stroke-width="1.00" />
+<line x1="341.00" y1="220.00" x2="1727.00" y2="220.00" stroke="#555" stroke-width="1.00" />
+</g>
+<g id='cotas'>
+<line x1="231.00" y1="550.00" x2="231.00" y2="440.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="221.76" y1="550.00" x2="240.24" y2="550.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="221.76" y1="440.00" x2="240.24" y2="440.00" stroke="#b03030" stroke-width="0.90" />
+<text x="220.00" y="495.00" font-size="13.98" fill="#b03030" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif" transform="rotate(-90 220.00 495.00)">5.00</text>
+<line x1="231.00" y1="440.00" x2="231.00" y2="330.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="221.76" y1="440.00" x2="240.24" y2="440.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="221.76" y1="330.00" x2="240.24" y2="330.00" stroke="#b03030" stroke-width="0.90" />
+<text x="220.00" y="385.00" font-size="13.98" fill="#b03030" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif" transform="rotate(-90 220.00 385.00)">5.00</text>
+<line x1="231.00" y1="330.00" x2="231.00" y2="220.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="221.76" y1="330.00" x2="240.24" y2="330.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="221.76" y1="220.00" x2="240.24" y2="220.00" stroke="#b03030" stroke-width="0.90" />
+<text x="220.00" y="275.00" font-size="13.98" fill="#b03030" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif" transform="rotate(-90 220.00 275.00)">5.00</text>
+<line x1="165.00" y1="550.00" x2="165.00" y2="220.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="155.76" y1="550.00" x2="174.24" y2="550.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="155.76" y1="220.00" x2="174.24" y2="220.00" stroke="#b03030" stroke-width="0.90" />
+<text x="154.00" y="385.00" font-size="15.72" fill="#b03030" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif" transform="rotate(-90 154.00 385.00)">15.00  (sobre rasante)</text>
+<line x1="374.00" y1="605.00" x2="1694.00" y2="605.00" stroke="#b03030" stroke-width="0.90" />
+<line x1="374.00" y1="614.24" x2="374.00" y2="595.76" stroke="#b03030" stroke-width="0.90" />
+<line x1="1694.00" y1="614.24" x2="1694.00" y2="595.76" stroke="#b03030" stroke-width="0.90" />
+<text x="1034.00" y="595.10" font-size="17.47" fill="#b03030" text-anchor="middle" font-weight="600" font-family="Segoe UI, Arial, sans-serif">60.00</text>
+</g>
+<g id='textos'>
+<text x="325.60" y="542.30" font-size="14.56" fill="#1b1b1b" text-anchor="end" font-weight="600" font-family="Segoe UI, Arial, sans-serif">+0.00</text>
+<text x="1749.00" y="514.80" font-size="12.81" fill="#555" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">PLANTA BAJA</text>
+<text x="325.60" y="432.30" font-size="14.56" fill="#1b1b1b" text-anchor="end" font-weight="600" font-family="Segoe UI, Arial, sans-serif">+5.00</text>
+<text x="1749.00" y="404.80" font-size="12.81" fill="#555" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">PISO 1</text>
+<text x="325.60" y="322.30" font-size="14.56" fill="#1b1b1b" text-anchor="end" font-weight="600" font-family="Segoe UI, Arial, sans-serif">+10.00</text>
+<text x="1749.00" y="294.80" font-size="12.81" fill="#555" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">PISO 2</text>
+<text x="325.60" y="212.30" font-size="14.56" fill="#1b1b1b" text-anchor="end" font-weight="600" font-family="Segoe UI, Arial, sans-serif">+15.00</text>
+<text x="1749.00" y="184.80" font-size="12.81" fill="#555" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">CUBIERTA</text>
+<text x="1034.00" y="165.00" font-size="20.96" fill="#1b1b1b" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">SECCION A-A</text>
+</g>
+<g id='cajetin'>
+<rect x="1738.00" y="132.00" width="484.00" height="919.60" fill="#fbfbfb" stroke="#1b1b1b" stroke-width="1.1"/>
+<text x="1755.60" y="176.00" font-size="14.56" fill="#1b1b1b" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">PROYECTO MEMORIA  ·  Planos de diseno</text>
+<text x="1755.60" y="220.00" font-size="16.89" fill="#2b5f8f" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">FACULTAD DE ARTES</text>
+<line x1="1751.20" y1="246.40" x2="2208.80" y2="246.40" stroke="#bbb" stroke-width="0.90" />
+<text x="1755.60" y="294.80" font-size="15.72" fill="#1b1b1b" text-anchor="start" font-weight="600" font-family="Segoe UI, Arial, sans-serif">SECCION A-A</text>
+<text x="1755.60" y="343.20" font-size="11.94" fill="#444" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Altura de piso 5.00 m</text>
+<text x="1755.60" y="377.30" font-size="11.94" fill="#444" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Sobre rasante 15.00 m</text>
+<line x1="1751.20" y1="429.00" x2="2208.80" y2="429.00" stroke="#e0e0e0" stroke-width="0.70" />
+<circle cx="1980.00" cy="521.40" r="44.00" fill="none" stroke="#1b1b1b" stroke-width="1.1"/>
+<polygon points="1980.00,480.92 1965.04,536.80 1980.00,526.68" fill="#1b1b1b" stroke="none" stroke-width="0.00"/>
+<polygon points="1980.00,480.92 1994.96,536.80 1980.00,526.68" fill="#fff" stroke="#1b1b1b" stroke-width="0.90"/>
+<text x="1980.00" y="466.40" font-size="17.47" fill="#1b1b1b" text-anchor="middle" font-weight="700" font-family="Segoe UI, Arial, sans-serif">N</text>
+<line x1="1751.20" y1="609.40" x2="2208.80" y2="609.40" stroke="#e0e0e0" stroke-width="0.70" />
+<text x="1755.60" y="649.00" font-size="16.31" fill="#1b1b1b" text-anchor="start" font-weight="700" font-family="Segoe UI, Arial, sans-serif">LEYENDA</text>
+<rect x="1755.60" y="676.50" width="33.00" height="22.00" fill="#eef4fb" stroke="#999" stroke-width="0.60" />
+<text x="1799.60" y="694.10" font-size="13.39" fill="#1b1b1b" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Espacio jugable</text>
+<rect x="1755.60" y="718.30" width="33.00" height="22.00" fill="#e6e2da" stroke="#999" stroke-width="0.60" />
+<text x="1799.60" y="735.90" font-size="13.39" fill="#1b1b1b" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Espacio no jugable</text>
+<rect x="1755.60" y="760.10" width="33.00" height="22.00" fill="#f6f1e3" stroke="#999" stroke-width="0.60" />
+<text x="1799.60" y="777.70" font-size="13.39" fill="#1b1b1b" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Pasillo / circulacion</text>
+<rect x="1755.60" y="801.90" width="33.00" height="22.00" fill="#dfe8f2" stroke="#999" stroke-width="0.60" />
+<text x="1799.60" y="819.50" font-size="13.39" fill="#1b1b1b" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Circulacion vertical</text>
+<line x1="1751.20" y1="851.40" x2="2208.80" y2="851.40" stroke="#e0e0e0" stroke-width="0.70" />
+<rect x="1755.60" y="906.40" width="44.00" height="11.00" fill="#1b1b1b" stroke="#1b1b1b" stroke-width="0.70" />
+<text x="1755.60" y="940.50" font-size="12.81" fill="#1b1b1b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">0</text>
+<rect x="1799.60" y="906.40" width="44.00" height="11.00" fill="#fff" stroke="#1b1b1b" stroke-width="0.70" />
+<text x="1799.60" y="940.50" font-size="12.81" fill="#1b1b1b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">2</text>
+<rect x="1843.60" y="906.40" width="44.00" height="11.00" fill="#1b1b1b" stroke="#1b1b1b" stroke-width="0.70" />
+<text x="1843.60" y="940.50" font-size="12.81" fill="#1b1b1b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">4</text>
+<rect x="1887.60" y="906.40" width="44.00" height="11.00" fill="#fff" stroke="#1b1b1b" stroke-width="0.70" />
+<text x="1887.60" y="940.50" font-size="12.81" fill="#1b1b1b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">6</text>
+<rect x="1931.60" y="906.40" width="44.00" height="11.00" fill="#1b1b1b" stroke="#1b1b1b" stroke-width="0.70" />
+<text x="1931.60" y="940.50" font-size="12.81" fill="#1b1b1b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">8</text>
+<text x="1975.60" y="940.50" font-size="12.81" fill="#1b1b1b" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">10</text>
+<text x="1865.60" y="894.30" font-size="12.81" fill="#555" text-anchor="middle" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">escala grafica  ·  metros</text>
+<text x="1755.60" y="979.00" font-size="12.23" fill="#666" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">Cotas en metros</text>
+<text x="1755.60" y="1012.00" font-size="12.23" fill="#666" text-anchor="start" font-weight="normal" font-family="Segoe UI, Arial, sans-serif">1 m = 1 u Blender = 100 uu Unreal</text>
+</g>
+</svg>
