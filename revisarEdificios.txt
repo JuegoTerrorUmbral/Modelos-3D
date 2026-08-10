@@ -22,35 +22,35 @@ Vestibulo:
 [check] SM_Bench_LibraryLobby_A.blend           - Bancas de espera
 [check] SM_DirectorySign_Library_A.blend        - Cartel/directorio del edificio
 [check] SM_Door_LibraryMain_A.blend             - Puerta principal doble (v3: panos fijos del mismo ancho que las hojas)
-[ ]     SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m; hueco frontal ensanchado a 3.72 m por la puerta v3)
+[check]     SM_VestibuloBlockout_Library_A.blend    - Blockout arquitectonico (12x15 m; hueco frontal ensanchado a 3.72 m por la puerta v3)
 
 Recepcion:
 [check] SM_Desk_LibraryGuard_A.blend            - Mostrador de guardas
 [check] SM_Chair_LibraryGuard_A.blend             - Silla de guarda (NUEVO, ver nota abajo)
 [check] SM_Phone_LibraryReception_A.blend       - Telefono de recepcion
 [check] SM_LogBook_LibraryReception_A.blend     - Libro de registro de entradas
-[ ]     SM_RecepcionBlockout_Library_A.blend    - Blockout arquitectonico (6x8 m)
+[check]     SM_RecepcionBlockout_Library_A.blend    - Blockout arquitectonico (6x8 m)
 
 Cuarto de vigilancia:
 [check] SM_Desk_LibrarySurveillance_A.blend     - Escritorio de vigilancia
 (usa la misma SM_Chair_LibraryGuard_A.blend de arriba para la silla, no hay archivo separado)
 [check] SM_MonitorSet_LibrarySurveillance_A.blend - Set de 4 monitores
 [check] SM_Console_LibrarySurveillance_A.blend  - Consola/panel de control
-[ ]     SM_VigilanciaBlockout_Library_A.blend   - Blockout arquitectonico (5x7 m)
+[check]     SM_VigilanciaBlockout_Library_A.blend   - Blockout arquitectonico (5x7 m)
 
 Coleccion restringida:
 [check] SM_Bookshelf_Library_A.blend            - Estanteria alta estandar (repetible)
 [check] SM_BookRow_Library_A.blend              - Set de libros
 [check] SM_Bookshelf_Door_A.blend               - Estanteria con mecanismo oculto (interactiva)
 [check] SM_Hatch_Library_A.blend                - Compuerta oculta hacia el sotano
-[ ]     SM_ColeccionRestringidaBlockout_Library_A.blend - Blockout arquitectonico (10x14 m)
+[check]     SM_ColeccionRestringidaBlockout_Library_A.blend - Blockout arquitectonico (10x14 m)
 
 Sotano 1:
 [check] SM_HangingBulb_Library_A.blend          - Bombilla colgante vieja
 [check] SM_MetalShelf_LibraryBasement_A.blend   - Estante de metal industrial
 [check] SM_Manuscript_ForbiddenHistories_Library.blend - Manuscrito (hero asset)
 [check] SM_Door_LibraryBasement_A.blend         - Puerta metalica pesada
-[ ]     SM_Sotano1Blockout_Library_A.blend      - Blockout arquitectonico (45x35 m)
+[check]     SM_Sotano1Blockout_Library_A.blend      - Blockout arquitectonico (45x35 m)
 [check] SM_Photo_Expositor_Library_A.blend       - Fotografia del Expositor (NUEVO, ver nota abajo)
 [check] SM_DeathRecord_Library_A.blend           - Registro de su muerte misteriosa (NUEVO, ver nota abajo)
 
@@ -59,10 +59,10 @@ Salida lateral:
 [check] SM_ExitSign_Library_A.blend             - Senalizacion de salida de emergencia
 
 Ampliacion de Fase 1 (salas antes excluidas, ver nota abajo):
-[ ]     SM_SalaLecturaBlockout_Library_A.blend      - Blockout sala de lectura (14x16 m)
-[ ]     SM_SalaComputadorasBlockout_Library_A.blend - Blockout sala de computadoras (8x10 m)
-[ ]     SM_SalaGrupalBlockout_Library_A.blend       - Blockout sala grupal, modulo repetible (4x5 m)
-[ ]     SM_Sotano2Blockout_Library_A.blend          - Blockout Sotano 2 (35x30 m)
+[ check]     SM_SalaLecturaBlockout_Library_A.blend      - Blockout sala de lectura (14x16 m)
+[check ]     SM_SalaComputadorasBlockout_Library_A.blend - Blockout sala de computadoras (8x10 m)
+[ check]     SM_SalaGrupalBlockout_Library_A.blend       - Blockout sala grupal, modulo repetible (4x5 m)
+[check ]     SM_Sotano2Blockout_Library_A.blend          - Blockout Sotano 2 (35x30 m)
 (los 4 aprobados en bloque el 2026-07-26: son solo blockouts de
 arquitectura, sin mucho que revisar segun el usuario)
 
@@ -75,7 +75,7 @@ Mobiliario nuevo para esas salas:
 PLAZA CENTRAL
 =====================================
 
-[ ]     SM_PlazaFloorBlockout_A.blend           - Piso base de la plaza (45x45 m)
+[ check]     SM_PlazaFloorBlockout_A.blend           - Piso base de la plaza (45x45 m)
 [check] SM_Fountain_PlazaCentral_A.blend        - Fuente central (provisional: sin escultura central a proposito, ver nota abajo)
 [check] SM_Bench_PlazaCentral_A.blend           - Bancas de la plaza
 [check] SM_Lamppost_PlazaCentral_A.blend        - Farolas (poste en L) (provisional, marcada por el usuario, ver nota abajo)
@@ -91,13 +91,13 @@ ESTUDIOS GENERALES
 =====================================
 
 Vestibulo / circulacion:
-[ ]     SM_VestibuloBlockout_Generales_A.blend  - Blockout del vestibulo (14x12 m)
+[check ]     SM_VestibuloBlockout_Generales_A.blend  - Blockout del vestibulo (14x12 m)
 [check] SM_Stairs_Generales_A.blend             - Escaleras principales en U (provisional: escalones tipo losa, ver nota abajo)
 [check] SM_Facade_Generales_A.blend             - Fachada principal, 21x13.5 m (provisional: area del Arbol del Conocimiento es un panel placeholder sin talla, ver nota abajo)
 [check] SM_Mirror_Generales_A.blend               - Espejo con mensajes (NUEVO, ver nota abajo)
 
 Soda:
-[ ]     SM_SodaBlockout_Generales_A.blend       - Blockout de la Soda (15x12 m)
+[ check]     SM_SodaBlockout_Generales_A.blend       - Blockout de la Soda (15x12 m)
 [check] SM_DiningSet_Soda_A.blend                - Mesas y sillas de comedor
 [check] SM_Counter_Soda_A.blend                  - Mostrador de cocina/caja
 [check] SM_TraySet_Soda_A.blend                  - Bandejas de "personas ausentes"
@@ -105,7 +105,7 @@ Soda:
 [check] SM_OrderSpeaker_Soda_A.blend              - Altavoz con pedidos (NUEVO, ver nota abajo)
 
 Aula (cuarto piso):
-[ ]     SM_AulaBlockout_Generales_A.blend       - Blockout del aula (8x10 m)
+[ check]     SM_AulaBlockout_Generales_A.blend       - Blockout del aula (8x10 m)
 [check] SM_Desk_Teacher_Aula_A.blend             - Escritorio del profesor
 [check] SM_Blackboard_Aula_A.blend               - Pizarra
 
@@ -120,10 +120,10 @@ EDUCACION (NUEVO, Capitulo 3)
 =====================================
 
 Primer lote de arquitectura de este edificio (ver nota abajo):
-[ ]     SM_AulaBlockout_Educacion_A.blend            - Blockout de un aula (8x9 m)
-[ ]     SM_ArchivoBlockout_Educacion_A.blend         - Blockout del archivo (8x12 m)
-[ ]     SM_LabPedagogicoBlockout_Educacion_A.blend   - Blockout del laboratorio pedagogico (10x12 m)
-[ ]     SM_CorridorParanormalBlockout_Educacion_A.blend - Pasillo paranormal en estado normal (2.20x15 m, abierto en los extremos)
+[check]     SM_AulaBlockout_Educacion_A.blend            - Blockout de un aula (8x9 m)
+[ check]     SM_ArchivoBlockout_Educacion_A.blend         - Blockout del archivo (8x12 m)
+[ check]     SM_LabPedagogicoBlockout_Educacion_A.blend   - Blockout del laboratorio pedagogico (10x12 m)
+[ check]     SM_CorridorParanormalBlockout_Educacion_A.blend - Pasillo paranormal en estado normal (2.20x15 m, abierto en los extremos)
 
 Props (NUEVO, ver nota abajo):
 [check] SM_Map_Educacion_A.blend                  - Mapa hacia Mantenimiento e Ingenieria (pista del capitulo)
@@ -142,10 +142,10 @@ Generales, sin diseno propio distinto. Ver nota de Generales arriba.)
 MANTENIMIENTO (NUEVO, Capitulo 4 -- cierra la Noche 1)
 =====================================
 
-[ ]     SM_TallerBlockout_Mantenimiento_A.blend      - Blockout del taller (20x20 m, puerta industrial 4x4 m)
-[ ]     SM_BodegaBlockout_Mantenimiento_A.blend      - Blockout de la bodega (10x15 m)
-[ ]     SM_GarajeBlockout_Mantenimiento_A.blend      - Blockout del garaje (12x15 m, puerta industrial 4x4 m)
-[ ]     SM_CuartoLlavesBlockout_Mantenimiento_A.blend - Blockout del cuarto de llaves (5x8 m)
+[check ]     SM_TallerBlockout_Mantenimiento_A.blend      - Blockout del taller (20x20 m, puerta industrial 4x4 m)
+[ check]     SM_BodegaBlockout_Mantenimiento_A.blend      - Blockout de la bodega (10x15 m)
+[ check]     SM_GarajeBlockout_Mantenimiento_A.blend      - Blockout del garaje (12x15 m, puerta industrial 4x4 m)
+[ check]     SM_CuartoLlavesBlockout_Mantenimiento_A.blend - Blockout del cuarto de llaves (5x8 m)
 
 Mobiliario/equipo (NUEVO, ver nota abajo):
 [check] SM_Workbench_Mantenimiento_A.blend          - Banco de trabajo (taller, modulo repetible)
@@ -157,13 +157,13 @@ Mobiliario/equipo (NUEVO, ver nota abajo):
 INGENIERIA (NUEVO, Capitulo 5 -- abre la Noche 2)
 =====================================
 
-[ ]     SM_TallerBlockout_Ingenieria_A.blend         - Blockout del taller (50x35 m, puerta industrial 4x4 m)
-[ ]     SM_TallerMecanicoBlockout_Ingenieria_A.blend - Blockout del taller mecanico (25x30 m, puerta industrial 4x4 m)
-[ ]     SM_MaterialesBlockout_Ingenieria_A.blend     - Blockout de la sala de materiales (15x18 m)
-[ ]     SM_ElectricaBlockout_Ingenieria_A.blend      - Blockout del laboratorio de electrica (16x20 m)
-[ ]     SM_ElectronicaBlockout_Ingenieria_A.blend    - Blockout del laboratorio de electronica (14x18 m)
-[ ]     SM_RoboticaBlockout_Ingenieria_A.blend       - Blockout del laboratorio de robotica (18x22 m)
-[ ]     SM_PrototiposBlockout_Ingenieria_A.blend     - Blockout de la sala de prototipos (14x18 m)
+[check ]     SM_TallerBlockout_Ingenieria_A.blend         - Blockout del taller (50x35 m, puerta industrial 4x4 m)
+[check ]     SM_TallerMecanicoBlockout_Ingenieria_A.blend - Blockout del taller mecanico (25x30 m, puerta industrial 4x4 m)
+[check ]     SM_MaterialesBlockout_Ingenieria_A.blend     - Blockout de la sala de materiales (15x18 m)
+[ check]     SM_ElectricaBlockout_Ingenieria_A.blend      - Blockout del laboratorio de electrica (16x20 m)
+[check ]     SM_ElectronicaBlockout_Ingenieria_A.blend    - Blockout del laboratorio de electronica (14x18 m)
+[check ]     SM_RoboticaBlockout_Ingenieria_A.blend       - Blockout del laboratorio de robotica (18x22 m)
+[ check]     SM_PrototiposBlockout_Ingenieria_A.blend     - Blockout de la sala de prototipos (14x18 m)
 
 Mobiliario/equipo (NUEVO, ver nota abajo):
 [check] SM_Workbench_Ingenieria_A.blend             - Banco de trabajo (taller, modulo repetible)
@@ -180,12 +180,12 @@ punta de los postes. Verificado por render.)
 CIENCIAS (NUEVO, Capitulo 6)
 =====================================
 
-[ ]     SM_InvernaderoBlockout_Ciencias_A.blend      - Blockout del invernadero (25x18 m)
-[ ]     SM_FisicaBlockout_Ciencias_A.blend           - Blockout del laboratorio de fisica (14x18 m)
-[ ]     SM_OpticaBlockout_Ciencias_A.blend           - Blockout del laboratorio de optica (12x16 m)
-[ ]     SM_QuimicaBlockout_Ciencias_A.blend          - Blockout del laboratorio de quimica (14x18 m)
-[ ]     SM_BiologiaBlockout_Ciencias_A.blend         - Blockout del laboratorio de biologia (15x20 m)
-[ ]     SM_HerbarioBlockout_Ciencias_A.blend         - Blockout del herbario (10x14 m)
+[ check]     SM_InvernaderoBlockout_Ciencias_A.blend      - Blockout del invernadero (25x18 m)
+[check ]     SM_FisicaBlockout_Ciencias_A.blend           - Blockout del laboratorio de fisica (14x18 m)
+[check ]     SM_OpticaBlockout_Ciencias_A.blend           - Blockout del laboratorio de optica (12x16 m)
+[check ]     SM_QuimicaBlockout_Ciencias_A.blend          - Blockout del laboratorio de quimica (14x18 m)
+[ check]     SM_BiologiaBlockout_Ciencias_A.blend         - Blockout del laboratorio de biologia (15x20 m)
+[ check]     SM_HerbarioBlockout_Ciencias_A.blend         - Blockout del herbario (10x14 m)
 [check] SM_GreenhouseTable_Ciencias_A.blend          - Mesa de siembra con 5 macetas y plantas (invernadero)
 [check] SM_PipeSystem_Ciencias_A.blend               - Sistema de tuberias de riego en pared (invernadero)
 [check] SM_PendulumStand_Ciencias_A.blend            - Soporte de pendulo de demostracion (fisica)
@@ -201,7 +201,7 @@ CIENCIAS (NUEVO, Capitulo 6)
 AUTOBUS (NUEVO, Capitulo 7)
 =====================================
 
-[ ]     SM_BusStopBlockout_Exteriores_A.blend        - Parada principal (plataforma 25x5 m + refugio con banca)
+[ check]     SM_BusStopBlockout_Exteriores_A.blend        - Parada principal (plataforma 25x5 m + refugio con banca)
 [check] SM_Bus_Exteriores_A.blend                    - Autobus interno (10x2.50x3.15 m)
 [check] SM_BusSeatRow_Exteriores_A.blend             - Fila de asientos del interior del autobus (banca de 2, modulo repetible; CORREGIDO: se quito el divisor/apoyabrazos central, ver nota abajo -- vuelve a revision)
 (CORREGIDO: estaban guardados por error en Modelos-3D/Plaza/ en vez de
@@ -214,10 +214,10 @@ ahi.)
 MEDICINA (NUEVO, Capitulo 8)
 =====================================
 
-[ ]     SM_BibliotecaBlockout_Medicina_A.blend       - Blockout de la biblioteca de Medicina (22x25 m)
-[ ]     SM_LaboratoriosBlockout_Medicina_A.blend     - Blockout de laboratorios (12x16 m)
-[ ]     SM_SimulacionBlockout_Medicina_A.blend       - Blockout de la sala de simulacion (10x12 m)
-[ ]     SM_AuditorioBlockout_Medicina_A.blend        - Blockout del auditorio (18x22 m)
+[ check]     SM_BibliotecaBlockout_Medicina_A.blend       - Blockout de la biblioteca de Medicina (22x25 m)
+[ check]     SM_LaboratoriosBlockout_Medicina_A.blend     - Blockout de laboratorios (12x16 m)
+[ check]     SM_SimulacionBlockout_Medicina_A.blend       - Blockout de la sala de simulacion (10x12 m)
+[ check]     SM_AuditorioBlockout_Medicina_A.blend        - Blockout del auditorio (18x22 m)
 [check] SM_LabTable_Medicina_A.blend                 - Mesa de laboratorio con bandeja de tubos de muestra
 [check] SM_Centrifuge_Medicina_A.blend               - Centrifuga de laboratorio
 [check] SM_SimulationBed_Medicina_A.blend            - Camilla/cama de simulacion con ruedas
@@ -230,10 +230,10 @@ MEDICINA (NUEVO, Capitulo 8)
 PSICOLOGIA (NUEVO, Capitulo 9 -- cierra la Noche 2)
 =====================================
 
-[ ]     SM_EntrevistasBlockout_Psicologia_A.blend    - Blockout de la sala de entrevistas (4x5 m)
-[ ]     SM_CamaraGesellBlockout_Psicologia_A.blend   - Blockout de la Camara de Gesell (7x9 m)
-[ ]     SM_PercepcionBlockout_Psicologia_A.blend     - Blockout del laboratorio de percepcion (10x14 m)
-[ ]     SM_ArchivoBlockout_Psicologia_A.blend        - Blockout del archivo (8x10 m)
+[ check]     SM_EntrevistasBlockout_Psicologia_A.blend    - Blockout de la sala de entrevistas (4x5 m)
+[check ]     SM_CamaraGesellBlockout_Psicologia_A.blend   - Blockout de la Camara de Gesell (7x9 m)
+[check ]     SM_PercepcionBlockout_Psicologia_A.blend     - Blockout del laboratorio de percepcion (10x14 m)
+[ check]     SM_ArchivoBlockout_Psicologia_A.blend        - Blockout del archivo (8x10 m)
 [check] SM_InterviewTable_Psicologia_A.blend         - Mesa de entrevistas con carpeta de documentos
 [check] SM_OneWayMirror_Psicologia_A.blend           - Espejo unidireccional empotrado (Camara de Gesell)
 [check] SM_ReactionTestStation_Psicologia_A.blend    - Consola de pruebas de percepcion y reflejos
@@ -243,9 +243,9 @@ PSICOLOGIA (NUEVO, Capitulo 9 -- cierra la Noche 2)
 INFORMATICA (NUEVO, Capitulo 10 -- abre la Noche 3)
 =====================================
 
-[ ]     SM_LaboratoriosBlockout_Informatica_A.blend  - Blockout de laboratorios (12x16 m)
-[ ]     SM_ServidoresBlockout_Informatica_A.blend    - Blockout de la sala de servidores (15x20 m)
-[ ]     SM_MonitoreoBlockout_Informatica_A.blend     - Blockout de la sala de monitoreo (12x14 m)
+[ check]     SM_LaboratoriosBlockout_Informatica_A.blend  - Blockout de laboratorios (12x16 m)
+[ check]     SM_ServidoresBlockout_Informatica_A.blend    - Blockout de la sala de servidores (15x20 m)
+[ check]     SM_MonitoreoBlockout_Informatica_A.blend     - Blockout de la sala de monitoreo (12x14 m)
 [check] SM_ComputerDesk_Informatica_A.blend          - Escritorio de computadora con monitor, teclado y torre
 [check] SM_ServerRack_Informatica_A.blend            - Rack de servidores con luces indicadoras
 [check] SM_MonitorWall_Informatica_A.blend           - Muro de 6 monitores de vigilancia
@@ -255,10 +255,10 @@ INFORMATICA (NUEVO, Capitulo 10 -- abre la Noche 3)
 ARTES (NUEVO, Capitulo 11)
 =====================================
 
-[ ]     SM_TeatroExperimentalBlockout_Artes_A.blend  - Blockout del teatro experimental (30x35 m)
-[ ]     SM_EscenarioBlockout_Artes_A.blend           - Blockout del escenario (18x12 m)
-[ ]     SM_GaleriaBlockout_Artes_A.blend             - Blockout de la galeria (15x20 m)
-[ ]     SM_EsculturaBlockout_Artes_A.blend           - Blockout del taller de escultura (15x18 m)
+[ check]     SM_TeatroExperimentalBlockout_Artes_A.blend  - Blockout del teatro experimental (30x35 m)
+[ check]     SM_EscenarioBlockout_Artes_A.blend           - Blockout del escenario (18x12 m)
+[ check]     SM_GaleriaBlockout_Artes_A.blend             - Blockout de la galeria (15x20 m)
+[ check]     SM_EsculturaBlockout_Artes_A.blend           - Blockout del taller de escultura (15x18 m)
 [check] SM_FountainArtes_A.blend                     - Fuente de Artes, 10 m de diametro (provisional, ver nota abajo)
 [check] SM_MannequinActor_Artes_A.blend              - Maniqui/estatua humana de pie, repetible
 [check] SM_TheaterSeatRow_Artes_A.blend               - Fila de butacas de teatro (5 asientos)
@@ -271,8 +271,8 @@ ARTES (NUEVO, Capitulo 11)
 AUDITORIO CENTRAL (NUEVO, Capitulo 12)
 =====================================
 
-[ ]     SM_SalaBlockout_AuditorioCentral_A.blend     - Blockout de la sala principal (30x32 m)
-[ ]     SM_EscenarioBlockout_AuditorioCentral_A.blend - Blockout del escenario (18x12 m)
+[ check]     SM_SalaBlockout_AuditorioCentral_A.blend     - Blockout de la sala principal (30x32 m)
+[ check]     SM_EscenarioBlockout_AuditorioCentral_A.blend - Blockout del escenario (18x12 m)
 [check] SM_AuditoriumSeatRow_AuditorioCentral_A.blend - Fila de butacas de la Sala (6 asientos)
 [check] SM_Podium_AuditorioCentral_A.blend            - Podio/atril del Escenario
 [check] SM_DecisionSign_AuditorioCentral_A.blend      - Cartel de pie con panel en blanco
@@ -281,10 +281,10 @@ AUDITORIO CENTRAL (NUEVO, Capitulo 12)
 HISTORIA (NUEVO, Capitulo 13)
 =====================================
 
-[ ]     SM_HemerotecaBlockout_Historia_A.blend       - Blockout de la hemeroteca (15x18 m)
-[ ]     SM_MapotecaBlockout_Historia_A.blend         - Blockout de la mapoteca (12x15 m)
-[ ]     SM_ArchivoFotograficoBlockout_Historia_A.blend - Blockout del archivo fotografico (10x12 m)
-[ ]     SM_MuseoBlockout_Historia_A.blend            - Blockout del museo (15x20 m)
+[ check]     SM_HemerotecaBlockout_Historia_A.blend       - Blockout de la hemeroteca (15x18 m)
+[check ]     SM_MapotecaBlockout_Historia_A.blend         - Blockout de la mapoteca (12x15 m)
+[check ]     SM_ArchivoFotograficoBlockout_Historia_A.blend - Blockout del archivo fotografico (10x12 m)
+[ check]     SM_MuseoBlockout_Historia_A.blend            - Blockout del museo (15x20 m)
 [check] SM_NewspaperRack_Historia_A.blend            - Estanteria de periodicos encuadernados (con "periodico futuro")
 [check] SM_MapTable_Historia_A.blend                 - Mueble de mapas con gavetas planas
 [check] SM_MuseumDisplayCase_Historia_A.blend        - Vitrina de evidencia con objeto placeholder
@@ -293,10 +293,10 @@ HISTORIA (NUEVO, Capitulo 13)
 DERECHO Y ADMINISTRACION (NUEVO, Capitulo 13)
 =====================================
 
-[ ]     SM_SalaJuicioBlockout_Derecho_A.blend        - Blockout de la sala de juicio (14x18 m)
-[ ]     SM_ArchivoBlockout_Derecho_A.blend           - Blockout del archivo (15x20 m)
-[ ]     SM_ConsejoBlockout_Derecho_A.blend           - Blockout de la sala del Consejo (12x16 m)
-[ ]     SM_BovedaBlockout_Derecho_A.blend            - Blockout de la boveda (8x12 m)
+[ check]     SM_SalaJuicioBlockout_Derecho_A.blend        - Blockout de la sala de juicio (14x18 m)
+[check ]     SM_ArchivoBlockout_Derecho_A.blend           - Blockout del archivo (15x20 m)
+[check ]     SM_ConsejoBlockout_Derecho_A.blend           - Blockout de la sala del Consejo (12x16 m)
+[check ]     SM_BovedaBlockout_Derecho_A.blend            - Blockout de la boveda (8x12 m)
 [check] SM_JudgeBench_Derecho_A.blend                - Estrado del juez
 [check] SM_WitnessStand_Derecho_A.blend              - Estrado de testigos
 [check] SM_CouncilTable_Derecho_A.blend              - Mesa de reuniones del Consejo con carpetas
@@ -306,9 +306,9 @@ DERECHO Y ADMINISTRACION (NUEVO, Capitulo 13)
 GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
 =====================================
 
-[ ]     SM_GimnasioBlockout_Gimnasio_A.blend         - Blockout de la nave principal (65x45 m, puerta industrial)
-[ ]     SM_PiscinaCubiertaBlockout_Gimnasio_A.blend  - Blockout de la nave de la piscina cubierta (40x25 m, puerta industrial)
-[ ]     SM_VestidoresBlockout_Gimnasio_A.blend       - Blockout de los vestidores (10x12 m)
+[check ]     SM_GimnasioBlockout_Gimnasio_A.blend         - Blockout de la nave principal (65x45 m, puerta industrial)
+[ check]     SM_PiscinaCubiertaBlockout_Gimnasio_A.blend  - Blockout de la nave de la piscina cubierta (40x25 m, puerta industrial)
+[ check]     SM_VestidoresBlockout_Gimnasio_A.blend       - Blockout de los vestidores (10x12 m)
 [check] SM_CanchaFloor_Gimnasio_A.blend              - Piso marcado de la cancha, dentro de la nave principal (40x20 m)
 [check] SM_Piscina_Gimnasio_A.blend                  - Piscina con basin hundido y superficie de agua (25x12.5 m, 1.80 m de profundo)
 [check] SM_Graderias_Gimnasio_A.blend                - Graderias de 6 escalones (40x10 m)
@@ -322,11 +322,11 @@ GIMNASIO (NUEVO, Capitulo 14 -- cierra la Noche 3)
 RESIDENCIAS (NUEVO, Capitulo 15 -- abre la Noche 4)
 =====================================
 
-[ ]     SM_HabitacionIndividualBlockout_Residencias_A.blend - Blockout de habitacion individual (3.5x4.5 m, modulo repetible; CORREGIDO: se le agrego un nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
-[ ]     SM_HabitacionDobleBlockout_Residencias_A.blend      - Blockout de habitacion doble (4.5x5 m, modulo repetible; CORREGIDO: se le agrego el mismo nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
-[ ]     SM_CocinaBlockout_Residencias_A.blend               - Blockout de la cocina comun (8x10 m)
-[ ]     SM_SalaBlockout_Residencias_A.blend                 - Blockout de la sala comun (10x12 m)
-[ ]     SM_LavanderiaBlockout_Residencias_A.blend          - Blockout de la lavanderia (6x8 m)
+[ check]     SM_HabitacionIndividualBlockout_Residencias_A.blend - Blockout de habitacion individual (3.5x4.5 m, modulo repetible; CORREGIDO: se le agrego un nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
+[ check]     SM_HabitacionDobleBlockout_Residencias_A.blend      - Blockout de habitacion doble (4.5x5 m, modulo repetible; CORREGIDO: se le agrego el mismo nicho de bano privado con ducha, ver nota abajo -- vuelve a revision)
+[check ]     SM_CocinaBlockout_Residencias_A.blend               - Blockout de la cocina comun (8x10 m)
+[check ]     SM_SalaBlockout_Residencias_A.blend                 - Blockout de la sala comun (10x12 m)
+[check ]     SM_LavanderiaBlockout_Residencias_A.blend          - Blockout de la lavanderia (6x8 m)
 [check] SM_FountainResidencial_A.blend                      - Fuente Residencial, 10 m de diametro (provisional, ver nota abajo)
 [check] SM_Bed_Individual_Residencias_A.blend               - Cama individual con almohada (en la doble se usan 2 instancias separadas, ver nota abajo)
 (SM_Bed_Doble_Residencias_A.blend ELIMINADO por tu rechazo: "no deben
@@ -346,8 +346,8 @@ con el detalle completo de la correccion.)
 RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
 =====================================
 
-[ ]     SM_NucleoBlockout_Rectoria_A.blend           - Blockout del Nucleo (35x35 m, techo de 10 m)
-[ ]     SM_TorreBlockout_Rectoria_A.blend            - Blockout de la Torre (10x10 m de base, 40 m de alto)
+[ check]     SM_NucleoBlockout_Rectoria_A.blend           - Blockout del Nucleo (35x35 m, techo de 10 m)
+[ check]     SM_TorreBlockout_Rectoria_A.blend            - Blockout de la Torre (10x10 m de base, 40 m de alto)
 [check] SM_Terminal_Rectoria_A.blend                 - Terminal/nodo vertical repetible (uno de los "ocho terminales")
 [check] SM_ProtectionConsole_Rectoria_A.blend        - Consola central de proteccion
 [check] SM_CableBundle_Rectoria_A.blend              - Haz de cables con abrazaderas, modulo repetible
@@ -357,17 +357,17 @@ RECTORIA Y TORRE (NUEVO, Capitulo 17 -- climax del guion)
 SODA (EDIFICIO INDEPENDIENTE, NUEVO -- seccion 10.14)
 =====================================
 
-[ ]     SM_ComedorBlockout_Soda_A.blend              - Blockout del comedor (20x18 m)
-[ ]     SM_CocinaBlockout_Soda_A.blend               - Blockout de la cocina (10x12 m)
-[ ]     SM_BodegaBlockout_Soda_A.blend               - Blockout de la bodega (6x8 m)
+[check ]     SM_ComedorBlockout_Soda_A.blend              - Blockout del comedor (20x18 m)
+[check ]     SM_CocinaBlockout_Soda_A.blend               - Blockout de la cocina (10x12 m)
+[check ]     SM_BodegaBlockout_Soda_A.blend               - Blockout de la bodega (6x8 m)
 [check] SM_IndustrialKitchenCounter_Soda_A.blend     - Linea de cocina industrial con 4 hornillas, campana y olla
 
 =====================================
 CENTRO CULTURAL Y MEMORIAL (NUEVO -- seccion 10.18, Capitulo 12 / Dia 3)
 =====================================
 
-[ ]     SM_SalaInvestigacionBlockout_CentroCultural_A.blend - Blockout de la sala de investigacion diurna (12x10 m)
-[ ]     SM_PlazaMemorialFloorBlockout_A.blend               - Piso de la plaza memorial (25x20 m)
+[ check]     SM_SalaInvestigacionBlockout_CentroCultural_A.blend - Blockout de la sala de investigacion diurna (12x10 m)
+[check ]     SM_PlazaMemorialFloorBlockout_A.blend               - Piso de la plaza memorial (25x20 m)
 [check] SM_MemorialMonument_CentroCultural_A.blend          - Monumento del memorial con superficie de nombres
 [check] SM_RadioWorkbench_CentroCultural_A.blend            - Mesa con radio, detector, baterias y linterna UV
 [check] SM_InvestigationTable_CentroCultural_A.blend        - Mesa de investigacion con 8 pilas de documentos (Ocho Nodos)
